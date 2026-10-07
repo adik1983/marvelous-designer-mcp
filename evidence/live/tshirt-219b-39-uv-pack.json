@@ -1,0 +1,290 @@
+{
+  "operation_id": "tshirt-219b-39-uv-pack",
+  "arguments_hash": "9a0b72ce0ecffd0c7063dda31f29943ceb050b44abcd9719924c2898999a097f",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "status": "succeeded",
+  "created_at": 1791303866988,
+  "updated_at": 1791303867338,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "9a0b72ce0ecffd0c7063dda31f29943ceb050b44abcd9719924c2898999a097f",
+      "completed_at": 1791303867.288082,
+      "operation_id": "tshirt-219b-39-uv-pack",
+      "result": {
+        "advanced_search": true,
+        "all_patterns": true,
+        "all_uvs_within_unit_tile": true,
+        "exported_uv_range": {
+          "available": true,
+          "export_options": "garment only, unwelded, thin, bUnifiedUVCoordinates and bClothUnifiedUVCoordinates true, no fabric/bake",
+          "u_range": [
+            0.004,
+            0.996
+          ],
+          "v_range": [
+            0.004,
+            0.964683
+          ],
+          "vt_count": 72136,
+          "within_unit_tile": true
+        },
+        "fidelity": 3,
+        "fix_scale_ratio": true,
+        "native_operation": "UVPacking",
+        "native_returned": true,
+        "padding_native": 0.004,
+        "patterns": [
+          {
+            "back_uv_expansion": false,
+            "index": 0,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 649.5235595703125,
+                "width": 492.06329345703125,
+                "x": 4,
+                "y": 315.1590270996094
+              },
+              "native": {
+                "bbox": {
+                  "height": 649.5235595703125,
+                  "width": 492.06329345703125,
+                  "x": 4,
+                  "y": 315.1590270996094
+                },
+                "patternIndex": 0,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 1,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 649.5235595703125,
+                "width": 492.06329345703125,
+                "x": 503.93670654296875,
+                "y": 315.1589050292969
+              },
+              "native": {
+                "bbox": {
+                  "height": 649.5235595703125,
+                  "width": 492.06329345703125,
+                  "x": 503.93670654296875,
+                  "y": 315.1589050292969
+                },
+                "patternIndex": 1,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 2,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 305.0792236328125,
+                "width": 393.650634765625,
+                "x": 4.1233062744140625,
+                "y": 3.9999847412109375
+              },
+              "native": {
+                "bbox": {
+                  "height": 305.0792236328125,
+                  "width": 393.650634765625,
+                  "x": 4.1233062744140625,
+                  "y": 3.9999847412109375
+                },
+                "patternIndex": 2,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 3,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 305.0792236328125,
+                "width": 393.650634765625,
+                "x": 405.5823974609375,
+                "y": 7.1159515380859375
+              },
+              "native": {
+                "bbox": {
+                  "height": 305.0792236328125,
+                  "width": 393.650634765625,
+                  "x": 405.5823974609375,
+                  "y": 7.1159515380859375
+                },
+                "patternIndex": 3,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "preserved_core_sha256": "0fefb365ed344a73a5869d4e141b85dc9e8ad427d362ad81dd506ec4bb51a90b",
+        "rotation_angles_deg": [
+          0,
+          90
+        ],
+        "texture_bytes_compared": true,
+        "uv_range_basis": "staged garment-only OBJ export with unified garment UVs (vt records); authoritative for exported UVs",
+        "uv_space_bbox_check": {
+          "center_within_unit_tile": false,
+          "evaluated": true,
+          "max_abs_value": 996,
+          "min_corner_within_unit_tile": false,
+          "semantics": "undocumented (GetPatternUVSpace: tile + bbox x/y/width/height); heuristic only",
+          "tile_relative_min_corner_within_unit_tile": false,
+          "values_look_normalized": false
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_and_readback",
+        "checks": [
+          "native_uvpacking_returned_true",
+          "observed_core_preserved",
+          "native_uv_space_readback",
+          "exported_obj_vt_range_read",
+          "exported_obj_uvs_within_unit_tile"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "packing efficiency/texel density",
+          "overlap-free layout",
+          "GetPatternUVSpace bbox units/origin (undocumented; reported as heuristics, not used for pass/fail)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303867041,
+  "command_kinds": [
+    "uv.pack"
+  ],
+  "step_count": 1
+}

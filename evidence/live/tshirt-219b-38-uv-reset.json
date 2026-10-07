@@ -1,0 +1,384 @@
+{
+  "operation_id": "tshirt-219b-38-uv-reset",
+  "arguments_hash": "6fc1730c4b7821ab40119549772b2ec08fd44db3071967904ca7d564b8d20b99",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "status": "succeeded",
+  "created_at": 1791303866514,
+  "updated_at": 1791303866670,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "6fc1730c4b7821ab40119549772b2ec08fd44db3071967904ca7d564b8d20b99",
+      "completed_at": 1791303866.6195562,
+      "operation_id": "tshirt-219b-38-uv-reset",
+      "result": {
+        "native_operation": "ResetUVTo2DArrangement",
+        "patterns_after": [
+          {
+            "back_uv_expansion": false,
+            "index": 0,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 660,
+                "width": 500,
+                "x": -250,
+                "y": 0
+              },
+              "native": {
+                "bbox": {
+                  "height": 660,
+                  "width": 500,
+                  "x": -250,
+                  "y": 0
+                },
+                "patternIndex": 0,
+                "status": "success",
+                "tile": {
+                  "x": -1,
+                  "y": 0
+                },
+                "uvSpace": -1
+              },
+              "tile": [
+                -1,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 1,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 660,
+                "width": 500,
+                "x": 450,
+                "y": 0
+              },
+              "native": {
+                "bbox": {
+                  "height": 660,
+                  "width": 500,
+                  "x": 450,
+                  "y": 0
+                },
+                "patternIndex": 1,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 2,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 310,
+                "width": 400,
+                "x": 1200,
+                "y": -0.0000152587890625
+              },
+              "native": {
+                "bbox": {
+                  "height": 310,
+                  "width": 400,
+                  "x": 1200,
+                  "y": -0.0000152587890625
+                },
+                "patternIndex": 2,
+                "status": "success",
+                "tile": {
+                  "x": 1,
+                  "y": -1
+                },
+                "uvSpace": 1
+              },
+              "tile": [
+                1,
+                -1
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 3,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 310,
+                "width": 400,
+                "x": 1700,
+                "y": -0.0000152587890625
+              },
+              "native": {
+                "bbox": {
+                  "height": 310,
+                  "width": 400,
+                  "x": 1700,
+                  "y": -0.0000152587890625
+                },
+                "patternIndex": 3,
+                "status": "success",
+                "tile": {
+                  "x": 1,
+                  "y": -1
+                },
+                "uvSpace": 1
+              },
+              "tile": [
+                1,
+                -1
+              ]
+            }
+          }
+        ],
+        "patterns_before": [
+          {
+            "back_uv_expansion": false,
+            "index": 0,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 660,
+                "width": 500,
+                "x": -250,
+                "y": 0
+              },
+              "native": {
+                "bbox": {
+                  "height": 660,
+                  "width": 500,
+                  "x": -250,
+                  "y": 0
+                },
+                "patternIndex": 0,
+                "status": "success",
+                "tile": {
+                  "x": -1,
+                  "y": 0
+                },
+                "uvSpace": -1
+              },
+              "tile": [
+                -1,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 1,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 660,
+                "width": 500,
+                "x": 450,
+                "y": 0
+              },
+              "native": {
+                "bbox": {
+                  "height": 660,
+                  "width": 500,
+                  "x": 450,
+                  "y": 0
+                },
+                "patternIndex": 1,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 2,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 310,
+                "width": 400,
+                "x": 1200,
+                "y": -0.0000152587890625
+              },
+              "native": {
+                "bbox": {
+                  "height": 310,
+                  "width": 400,
+                  "x": 1200,
+                  "y": -0.0000152587890625
+                },
+                "patternIndex": 2,
+                "status": "success",
+                "tile": {
+                  "x": 1,
+                  "y": -1
+                },
+                "uvSpace": 1
+              },
+              "tile": [
+                1,
+                -1
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 3,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 310,
+                "width": 400,
+                "x": 1700,
+                "y": -0.0000152587890625
+              },
+              "native": {
+                "bbox": {
+                  "height": 310,
+                  "width": 400,
+                  "x": 1700,
+                  "y": -0.0000152587890625
+                },
+                "patternIndex": 3,
+                "status": "success",
+                "tile": {
+                  "x": 1,
+                  "y": -1
+                },
+                "uvSpace": 1
+              },
+              "tile": [
+                1,
+                -1
+              ]
+            }
+          }
+        ],
+        "preserved_core_sha256": "0fefb365ed344a73a5869d4e141b85dc9e8ad427d362ad81dd506ec4bb51a90b"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_and_readback",
+        "checks": [
+          "native_returned",
+          "observed_core_preserved",
+          "native_uv_space_readback"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "UV islands match the 2D arrangement"
+        ]
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303866583,
+  "command_kinds": [
+    "uv.reset_2d"
+  ],
+  "step_count": 1
+}

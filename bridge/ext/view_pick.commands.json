@@ -1,0 +1,23 @@
+[
+  {
+    "kind": "pattern.pick",
+    "description": "Which pattern lies at a position of MD's live 3D or 2D view (GetPatternIndexFrom3DView/2DView), read-only. Coordinates are the live view's own units, not millimetres: 3D = viewport units with y up, 2D = window points of the 2D pattern view with y down; both change with MD's window size, zoom and camera. points: index and name per point (null = none). scan: samples a rectangle on a grid (step >= 2) and returns per pattern its bounding box and centroid in view units, to locate pieces in the current camera (e.g. after md_view_capture3d with final_view).",
+    "mutating": false,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.pick"},
+        "view": {"type": "string", "enum": ["3d", "2d"], "description": "Allowed: 3d, 2d."},
+        "points": {"type": "array", "minItems": 1, "maxItems": 200, "items": {"type": "object", "additionalProperties": false, "properties": {"x": {"type": "number", "minimum": -100000, "maximum": 100000}, "y": {"type": "number", "minimum": -100000, "maximum": 100000}}, "required": ["x", "y"]}},
+        "scan": {"type": "object", "additionalProperties": false, "properties": {"x_from": {"type": "number", "minimum": -100000, "maximum": 100000}, "x_to": {"type": "number", "minimum": -100000, "maximum": 100000}, "y_from": {"type": "number", "minimum": -100000, "maximum": 100000}, "y_to": {"type": "number", "minimum": -100000, "maximum": 100000}, "step": {"type": "number", "minimum": 2, "maximum": 1000, "default": 20}}, "required": ["x_from", "x_to", "y_from", "y_to"]}
+      },
+      "required": ["kind", "view"]
+    },
+    "api_symbols": [
+      "pattern_api.GetPatternIndexFrom3DView", "pattern_api.GetPatternIndexFrom2DView",
+      "pattern_api.GetPatternPieceName"
+    ],
+    "verification": "native_return_only"
+  }
+]

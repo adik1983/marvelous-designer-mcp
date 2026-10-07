@@ -1,0 +1,240 @@
+{
+  "operation_id": "tshirt-219b-36-sim-2",
+  "arguments_hash": "ce89589f28175706bc1052916dfd504118663189724a18f55157ce07f58ab0c0",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "timeout_ms": 120000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "status": "succeeded",
+  "created_at": 1791303847793,
+  "updated_at": 1791303865264,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "ce89589f28175706bc1052916dfd504118663189724a18f55157ce07f58ab0c0",
+      "completed_at": 1791303865.223064,
+      "operation_id": "tshirt-219b-36-sim-2",
+      "result": {
+        "calibration_chunk_steps": 10,
+        "cancellation": "between native chunks only",
+        "chunk_count": 11,
+        "chunk_steps": 150,
+        "chunks": [
+          {
+            "index": 0,
+            "probed": false,
+            "seconds": 0.2328,
+            "steps": 10,
+            "steps_completed_total": 10
+          },
+          {
+            "index": 1,
+            "max_displacement_mm": 29.711515779075654,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 1.6034,
+            "steps": 150,
+            "steps_completed_total": 160,
+            "vertex_count": 72944
+          },
+          {
+            "index": 2,
+            "probed": false,
+            "seconds": 1.587,
+            "steps": 150,
+            "steps_completed_total": 310
+          },
+          {
+            "index": 3,
+            "max_displacement_mm": 20.33630804281772,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 1.5783,
+            "steps": 150,
+            "steps_completed_total": 460,
+            "vertex_count": 72944
+          },
+          {
+            "index": 4,
+            "probed": false,
+            "seconds": 1.5756,
+            "steps": 150,
+            "steps_completed_total": 610
+          },
+          {
+            "index": 5,
+            "max_displacement_mm": 11.844357415169373,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 1.548,
+            "steps": 150,
+            "steps_completed_total": 760,
+            "vertex_count": 72944
+          },
+          {
+            "index": 6,
+            "probed": false,
+            "seconds": 1.5964,
+            "steps": 150,
+            "steps_completed_total": 910
+          },
+          {
+            "index": 7,
+            "max_displacement_mm": 4.3664292664660085,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 1.5721,
+            "steps": 150,
+            "steps_completed_total": 1060,
+            "vertex_count": 72944
+          },
+          {
+            "index": 8,
+            "probed": false,
+            "seconds": 1.5911,
+            "steps": 150,
+            "steps_completed_total": 1210
+          },
+          {
+            "index": 9,
+            "max_displacement_mm": 3.4904498724461064,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 1.5559,
+            "steps": 150,
+            "steps_completed_total": 1360,
+            "vertex_count": 72944
+          },
+          {
+            "index": 10,
+            "max_displacement_mm": 5.720191446430531,
+            "probe_interval_chunks": 1,
+            "probed": true,
+            "seconds": 1.4788,
+            "steps": 140,
+            "steps_completed_total": 1500,
+            "vertex_count": 72944
+          }
+        ],
+        "cloth_positions_binding": "GetClothPositions(List[float]) -> None never fills the caller's list in MD 2026.1.149 (pybind copy); OBJ probe is the fallback",
+        "converged": false,
+        "convergence_observable": true,
+        "convergence_probe_requested": "auto",
+        "convergence_probe_used": "obj_export",
+        "convergence_rule": "max vertex displacement between consecutive probes (each probe interval spans probe_every_chunks full chunks, conservative) stays below settle_threshold_mm for settle_chunks probes",
+        "displacement_units": "cloth_positions: native mm; obj_export: OBJ units at scale 1.0 (expected mm, host unit audit pending)",
+        "elapsed_seconds": 17.3402,
+        "garment_quality_verified": false,
+        "last_max_displacement_mm": 5.720191446430531,
+        "min_steps": 450,
+        "probe_every_chunks": 2,
+        "probe_unavailable_reasons": {
+          "cloth_positions": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149"
+        },
+        "probes_run": 7,
+        "quality": null,
+        "requested_steps": 1500,
+        "settle_chunks": 2,
+        "settle_threshold_mm": 1,
+        "simulate_returned_true_per_chunk": true,
+        "steps_completed": 1500,
+        "stop_reason": "completed"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_and_probe_measurement",
+        "checks": [
+          "native_simulate_returned_true_per_chunk",
+          "exact_completed_step_count",
+          "max_vertex_displacement_between_chunks_measured_by_obj_export"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "garment fit and drape quality",
+          "solver internal residuals",
+          "OBJ probe unit scale equals millimetres"
+        ]
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303847866,
+  "command_kinds": [
+    "simulation.run"
+  ],
+  "step_count": 1
+}

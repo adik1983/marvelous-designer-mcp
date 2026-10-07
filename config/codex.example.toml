@@ -1,0 +1,11 @@
+# Merge this explicit server entry into your Codex configuration when ready.
+# The project does not modify a global client configuration automatically.
+[mcp_servers.marvelous_designer]
+command = "/Users/adrian/Desktop/Marvelous API/bin/marvelous-mcp"
+startup_timeout_sec = 10
+tool_timeout_sec = 130
+
+# No env block on purpose: Codex and Claude share ONE broker, and environment variables of
+# whichever client starts it first would override config/local.json (helper_mode, persistent_autostart,
+# helper_dispatch, blender_path). Machine settings belong in config/local.json only
+# (docs/setup/persistent-bridge.md).

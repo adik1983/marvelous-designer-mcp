@@ -1,0 +1,190 @@
+{
+  "operation_id": "coverage-core-2-21-graphic-add",
+  "arguments_hash": "4d93324fbae78c035a1234460485249c442764c9258eba13943323ea08d9df0e",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "requested_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "status": "succeeded",
+  "created_at": 1791309354906,
+  "updated_at": 1791309355259,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "4d93324fbae78c035a1234460485249c442764c9258eba13943323ea08d9df0e",
+      "completed_at": 1791309355.2432,
+      "operation_id": "coverage-core-2-21-graphic-add",
+      "result": {
+        "checks": {
+          "placed_on_pattern": {
+            "actual": [
+              0
+            ],
+            "expected": 0,
+            "status": "matched"
+          }
+        },
+        "frame": "pattern_bbox",
+        "frame_conversion": {
+          "bbox_abs": {
+            "maxX": 300,
+            "maxY": 400,
+            "minX": 0,
+            "minY": 0
+          },
+          "bbox_center_offset_mm": 0,
+          "centroid_abs": [
+            150,
+            200
+          ],
+          "centroid_basis": "area centroid of the sampled outline (approximates MD's mesh centroid)",
+          "curved_outline": false,
+          "native_frame": "pseudo-bounding-box: mm, X right, Y down, origin = mesh centroid - half bbox extents (CLO docs)",
+          "origin_top_y_abs": 400,
+          "origin_x_abs": 0,
+          "outline_basis": "GetPatternLineInfo start/mid points"
+        },
+        "graphic_style_count": 1,
+        "graphic_style_index": 0,
+        "landing": {
+          "distance_to_outline_mm": 150,
+          "inside_outline": true,
+          "on_pattern": true,
+          "point_abs": [
+            150,
+            200
+          ],
+          "tolerance_mm": 3
+        },
+        "native_arguments": {
+          "angle_deg": 0,
+          "face": 0,
+          "graphic_style_index": 0,
+          "height_mm": 100,
+          "pattern_index": 0,
+          "width_mm": 100,
+          "x_mm": 150,
+          "y_mm": 200,
+          "z_offset_native": 0
+        },
+        "native_calls": [
+          "AddGraphicStyleFromImageFile",
+          "AddGraphicStyleToPatternV2"
+        ],
+        "native_placement_result": {
+          "message": "Graphic applied successfully. The graphic is fully contained with in the pattern.",
+          "status": "success"
+        },
+        "observations": {
+          "center_2d": {
+            "actual": [
+              0,
+              0
+            ],
+            "expected_native": [
+              150,
+              200
+            ],
+            "note": "GetGraphicStylePlacementPoints reports 2D 'pattern-local' coordinates; identity with the pseudo-bounding-box frame is unverified",
+            "status": "differs"
+          },
+          "dimensions_mm": {
+            "actual": [
+              100,
+              100
+            ],
+            "expected": [
+              100,
+              100
+            ],
+            "status": "matched"
+          },
+          "name": {
+            "actual": "Probe_Graphic",
+            "expected": "Probe_Graphic",
+            "status": "matched"
+          }
+        },
+        "placement": {
+          "center_2d": [
+            0,
+            0
+          ],
+          "corners_2d": [
+            [
+              -50,
+              -50
+            ],
+            [
+              50,
+              -50
+            ],
+            [
+              50,
+              50
+            ],
+            [
+              -50,
+              50
+            ]
+          ],
+          "dimensions_mm": [
+            100,
+            100
+          ],
+          "instance_locked": false,
+          "pattern_index": 0,
+          "unavailable": {}
+        },
+        "source_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+        "source_sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_add_returned_true",
+          "graphic_style_count_increment",
+          "native_placement_status_success",
+          "graphic_pattern_membership_readback"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "rendered print appearance",
+          "AddGraphicStyleToPatternV2 pattern index space (CLO: pattern_api variant counts buttons/bindings)",
+          "z_offset native unit",
+          "observation center_2d: differs"
+        ]
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309354969,
+  "command_kinds": [
+    "graphic.add"
+  ],
+  "step_count": 1
+}

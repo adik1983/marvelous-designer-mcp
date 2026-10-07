@@ -1,0 +1,111 @@
+{
+  "operation_id": "tshirt-219b-22-fab-0",
+  "arguments_hash": "0345306359f83c65accf3937c57716cfd2cae55c359cba1a011c828fa570a18c",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-4a1a0898a21d077244d13cb1cefb0f77",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-12c2ff03ff751793d9e3e214beeba216",
+  "status": "succeeded",
+  "created_at": 1791303832111,
+  "updated_at": 1791303832262,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "0345306359f83c65accf3937c57716cfd2cae55c359cba1a011c828fa570a18c",
+      "completed_at": 1791303832.214145,
+      "operation_id": "tshirt-219b-22-fab-0",
+      "result": {
+        "colorway_scope": "current",
+        "fabric_index": 1,
+        "pattern_index": 0
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-12c2ff03ff751793d9e3e214beeba216",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-4a1a0898a21d077244d13cb1cefb0f77",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303832178,
+  "command_kinds": [
+    "fabric.assign"
+  ],
+  "step_count": 1
+}

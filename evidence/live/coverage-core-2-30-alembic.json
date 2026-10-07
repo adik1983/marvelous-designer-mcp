@@ -1,0 +1,108 @@
+{
+  "operation_id": "coverage-core-2-30-alembic",
+  "arguments_hash": "54bda7b80ae3fdca189d491b4c506af96b506e1da583bddb9d4a1eb08a968849",
+  "document_id": "doc-07bc63162723e99c951d935a",
+  "expected_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-07bc63162723e99c951d935a",
+  "requested_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "status": "succeeded",
+  "created_at": 1791309360465,
+  "updated_at": 1791309360625,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "54bda7b80ae3fdca189d491b4c506af96b506e1da583bddb9d4a1eb08a968849",
+      "completed_at": 1791309360.578377,
+      "operation_id": "coverage-core-2-30-alembic",
+      "result": {
+        "artifact": {
+          "bytes": 2267778,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/probe.abc",
+          "sha256": "7b5fc39d6a2b7dd09fb12332485f138e445d906925d70a6c9c8875b362234525"
+        },
+        "artifacts": [
+          {
+            "bytes": 2267778,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/probe.abc",
+            "sha256": "7b5fc39d6a2b7dd09fb12332485f138e445d906925d70a6c9c8875b362234525"
+          }
+        ],
+        "companion_files": 0,
+        "content_summary": {},
+        "file_format": {
+          "backend": "ogawa",
+          "format": "alembic",
+          "magic": "Ogawa"
+        },
+        "format": "alembic",
+        "resource_note": "Companion files are published at their staged relative layout; embedded absolute texture paths inside binary formats are not rewritten.",
+        "resource_paths_rewritten": false,
+        "returned_files": [
+          "probe.abc"
+        ],
+        "scale": 1,
+        "source_options": {
+          "bClothUnifiedUVCoordinates": false,
+          "bCreateUnifiedTexture": false,
+          "bExportAvatar": false,
+          "bExportFabric": true,
+          "bExportGarment": true,
+          "bIncludeHiddenObject": false,
+          "bSingleObject": false,
+          "bThin": true,
+          "bUnifiedUVCoordinates": false,
+          "scale": 1,
+          "weldType": "fully_unwelded"
+        },
+        "texture_bake_maps_requested": null,
+        "texture_bake_requested": false,
+        "units": "native export scale; FBX UnitScaleFactor reported when parsed; independent unit audit required"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "file_verified",
+        "checks": [
+          "native_returned_file_list_within_staging",
+          "format_magic_bytes",
+          "artifact_size_and_sha256"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "axis/unit conventions in the target engine",
+          "texture and material fidelity",
+          "garment quality",
+          "scene content beyond format magic bytes"
+        ]
+      },
+      "before": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309360536,
+  "command_kinds": [
+    "export.alembic"
+  ],
+  "step_count": 1
+}

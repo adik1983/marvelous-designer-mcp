@@ -1,0 +1,138 @@
+{
+  "operation_id": "coverage-core-2-22-graphic-list",
+  "arguments_hash": "6a7567d2f50d74cacae6ff3e1ab630a38e9bd09a2244e3e9862ab5a8986f79c2",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791309355360,
+  "updated_at": 1791309355516,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "6a7567d2f50d74cacae6ff3e1ab630a38e9bd09a2244e3e9862ab5a8986f79c2",
+      "completed_at": 1791309355.4403908,
+      "operation_id": "coverage-core-2-22-graphic-list",
+      "result": {
+        "colorway_index": 0,
+        "graphic_style_count": 1,
+        "index_scope": "graphic style list of the current colorway; pattern-local placement frame per CLO docs",
+        "style_list_native": [
+          {
+            "index": 0,
+            "name": "Probe_Graphic",
+            "native": {
+              "Index": 0,
+              "Name": "Probe_Graphic"
+            }
+          }
+        ],
+        "styles": [
+          {
+            "color_rgba_255": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "color_scale": "0..255",
+            "name": "Probe_Graphic",
+            "pattern_indices": [
+              0
+            ],
+            "placements": [
+              {
+                "center_2d": [
+                  0,
+                  0
+                ],
+                "corners_2d": [
+                  [
+                    -50,
+                    -50
+                  ],
+                  [
+                    50,
+                    -50
+                  ],
+                  [
+                    50,
+                    50
+                  ],
+                  [
+                    -50,
+                    50
+                  ]
+                ],
+                "dimensions_mm": [
+                  100,
+                  100
+                ],
+                "instance_locked": false,
+                "pattern_index": 0,
+                "unavailable": {}
+              }
+            ],
+            "positions_2d_native": {
+              "0": [
+                [
+                  151.0850830078125,
+                  204.39279174804688
+                ]
+              ]
+            },
+            "style_dimensions_mm": [
+              100,
+              100
+            ],
+            "style_index": 0,
+            "style_locked": false,
+            "unavailable": {}
+          }
+        ],
+        "total_graphic_items": 1,
+        "units": "mm (CLO docs); GetGraphicStyleDimensionsOnPattern width/height 'measured from the center outward' (full vs half extent unverified)"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_graphic_getters"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "placement frame of GetGraphicStylePlacementPoints",
+          "colorway semantics beyond colorway_index"
+        ]
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309355425,
+  "command_kinds": [
+    "graphic.list"
+  ],
+  "step_count": 1
+}

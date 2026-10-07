@@ -1,0 +1,5892 @@
+{
+"ExportZPac": [
+[
+"Export",
+"0x10",
+"0x2b6b07c",
+"impl"
+],
+[
+"Export",
+"0x18",
+"0x2b6b23c",
+"impl"
+]
+],
+"ExportZPacW": [
+[
+"Export",
+"0x20",
+"0x2b6b3b8",
+"impl"
+]
+],
+"ExportZPrj": [
+[
+"Export",
+"0x28",
+"0x2b6b54c",
+"impl"
+],
+[
+"Export",
+"0x30",
+"0x2b6b744",
+"impl"
+],
+[
+"Export",
+"0x38",
+"0x2b6b8c4",
+"impl"
+]
+],
+"ExportZPrjW": [
+[
+"Export",
+"0x40",
+"0x2b6ba4c",
+"impl"
+]
+],
+"ExportOBJ": [
+[
+"Export",
+"0x48",
+"0x2b6bbd4",
+"impl"
+],
+[
+"Export",
+"0x50",
+"0x2b6c0ec",
+"impl"
+],
+[
+"Export",
+"0x58",
+"0x2b6c58c",
+"impl"
+],
+[
+"Export",
+"0x60",
+"0x2b6c94c",
+"impl"
+]
+],
+"ExportOBJW": [
+[
+"Export",
+"0x68",
+"0x2b6ccb0",
+"impl"
+]
+],
+"ExportAlembic": [
+[
+"Export",
+"0x80",
+"0x2b6d6f0",
+"impl"
+]
+],
+"ExportAlembicW": [
+[
+"Export",
+"0x88",
+"0x2b6da4c",
+"impl"
+]
+],
+"ExportThumbnail3D": [
+[
+"Export",
+"0xd0",
+"0x2b6ee84",
+"impl"
+],
+[
+"Export",
+"0xd8",
+"0x2b6f078",
+"impl"
+]
+],
+"ExportThumbnail3DW": [
+[
+"Export",
+"0xe0",
+"0x2b6f1f4",
+"impl"
+]
+],
+"ExportSnapshot3D": [
+[
+"Export",
+"0xf0",
+"0x2b6f970",
+"impl"
+],
+[
+"Export",
+"0xf8",
+"0x2b6fde4",
+"impl"
+]
+],
+"ExportSnapshot3DW": [
+[
+"Export",
+"0x100",
+"0x2b702dc",
+"impl"
+]
+],
+"ExportCustomViewSnapshot": [
+[
+"Export",
+"0x108",
+"0x2b7074c",
+"impl"
+]
+],
+"ExportCustomViewSnapshotW": [
+[
+"Export",
+"0x110",
+"0x2b70af0",
+"impl"
+]
+],
+"ExportTurntableVideo": [
+[
+"Export",
+"0x1d0",
+"0x2b73b84",
+"impl"
+],
+[
+"Export",
+"0x1d8",
+"0x2b73dbc",
+"impl"
+]
+],
+"ExportTurntableVideoW": [
+[
+"Export",
+"0x1e0",
+"0x2b73f34",
+"impl"
+]
+],
+"ExportAnimationVideo": [
+[
+"Export",
+"0x1e8",
+"0x2b740ac",
+"impl"
+],
+[
+"Export",
+"0x1f0",
+"0x2b742c8",
+"impl"
+],
+[
+"Export",
+"0x200",
+"0x2b74618",
+"impl"
+],
+[
+"Export",
+"0x208",
+"0x2b7481c",
+"impl"
+]
+],
+"ExportAnimationVideoW": [
+[
+"Export",
+"0x1f8",
+"0x2b74470",
+"impl"
+],
+[
+"Export",
+"0x210",
+"0x2b749bc",
+"impl"
+]
+],
+"GetAvatarCount": [
+[
+"Export",
+"0x238",
+"0x2b75414",
+"impl"
+]
+],
+"GetAvatarNameList": [
+[
+"Export",
+"0x240",
+"0x2b757dc",
+"impl"
+]
+],
+"GetAvatarNameListW": [
+[
+"Export",
+"0x248",
+"0x2b75d80",
+"impl"
+]
+],
+"GetAvatarGenderList": [
+[
+"Export",
+"0x250",
+"0x2b76324",
+"impl"
+]
+],
+"ExportTurntableImages": [
+[
+"Export",
+"0x258",
+"0x2b767fc",
+"impl"
+],
+[
+"Export",
+"0x260",
+"0x2b76c90",
+"impl"
+]
+],
+"ExportTurntableImagesW": [
+[
+"Export",
+"0x268",
+"0x2b77124",
+"impl"
+]
+],
+"ExportPose": [
+[
+"Export",
+"0x300",
+"0x2b79e8c",
+"impl"
+],
+[
+"Export",
+"0x308",
+"0x2b7a078",
+"impl"
+]
+],
+"ExportPoseW": [
+[
+"Export",
+"0x310",
+"0x2b7a1f0",
+"impl"
+]
+],
+"ExportFBX": [
+[
+"Export",
+"0x318",
+"0x2b7a368",
+"impl"
+],
+[
+"Export",
+"0x320",
+"0x2b7a530",
+"impl"
+]
+],
+"ExportFBXW": [
+[
+"Export",
+"0x328",
+"0x2b7a894",
+"impl"
+]
+],
+"ExportAVT": [
+[
+"Export",
+"0x330",
+"0x2b7abfc",
+"impl"
+]
+],
+"ExportAVTW": [
+[
+"Export",
+"0x338",
+"0x2b7ad74",
+"impl"
+]
+],
+"ExportStdViewImage": [
+[
+"Export",
+"0x350",
+"0x2b7b334",
+"impl"
+]
+],
+"ExportUSD": [
+[
+"Export",
+"0x390",
+"0x2b7c7b0",
+"impl"
+],
+[
+"Export",
+"0x398",
+"0x2b7cb80",
+"impl"
+]
+],
+"ExportUSDW": [
+[
+"Export",
+"0x3a0",
+"0x2b7ceec",
+"impl"
+]
+],
+"ExportZCMR": [
+[
+"Export",
+"0x3a8",
+"0x2b7d268",
+"impl"
+]
+],
+"GenerateZcmrFrom3DWindow": [
+[
+"Export",
+"0x3b0",
+"0x2b7d3ec",
+"impl"
+]
+],
+"ExportSnapshot2D": [
+[
+"Export",
+"0x3b8",
+"0x2b7d8d0",
+"impl"
+]
+],
+"ExportTopStitchStyle": [
+[
+"Export",
+"0x3c0",
+"0x2b7d994",
+"impl"
+]
+],
+"ExportRenderingImageForCustomView": [
+[
+"Export",
+"0x3c8",
+"0x2b7dcac",
+"impl"
+],
+[
+"Export",
+"0x3d0",
+"0x2b7de2c",
+"impl"
+]
+],
+"ExportRenderingImageForZcmrFile": [
+[
+"Export",
+"0x3d8",
+"0x2b7e018",
+"impl"
+]
+],
+"GetFabricCount": [
+[
+"Fabric",
+"0x10",
+"0x2b7e39c",
+"impl"
+]
+],
+"GetCurrentFabricIndex": [
+[
+"Fabric",
+"0x20",
+"0x2b7e960",
+"impl"
+]
+],
+"ExportZFab": [
+[
+"Fabric",
+"0x28",
+"0x2b7eb64",
+"impl"
+],
+[
+"Fabric",
+"0x30",
+"0x2b7edc4",
+"impl"
+],
+[
+"Fabric",
+"0x38",
+"0x2b7f014",
+"impl"
+]
+],
+"ExportZFabW": [
+[
+"Fabric",
+"0x48",
+"0x2b7f3d8",
+"impl"
+]
+],
+"ExportFabric": [
+[
+"Fabric",
+"0x58",
+"0x2b7f7a0",
+"impl"
+],
+[
+"Fabric",
+"0x60",
+"0x2b7f9e0",
+"impl"
+]
+],
+"ExportFabricW": [
+[
+"Fabric",
+"0x70",
+"0x2b7fda4",
+"impl"
+]
+],
+"AddFabric": [
+[
+"Fabric",
+"0x80",
+"0x2b80170",
+"impl"
+]
+],
+"ReplaceFabric": [
+[
+"Fabric",
+"0x88",
+"0x2b80464",
+"impl"
+]
+],
+"AddFabricW": [
+[
+"Fabric",
+"0x90",
+"0x2b805b0",
+"impl"
+]
+],
+"GetFirstFabricTextureName": [
+[
+"Fabric",
+"0x98",
+"0x2b808a0",
+"impl"
+]
+],
+"GetFirstFabricTextureNameW": [
+[
+"Fabric",
+"0xa0",
+"0x2b809fc",
+"impl"
+]
+],
+"AssignFabricToPattern": [
+[
+"Fabric",
+"0xd8",
+"0x2b81530",
+"impl"
+]
+],
+"DeleteFabric": [
+[
+"Fabric",
+"0x128",
+"0x2b827ec",
+"impl"
+]
+],
+"GetFabricIndexForPattern": [
+[
+"Fabric",
+"0x198",
+"0x2b84118",
+"impl"
+]
+],
+"GetFabricIndex": [
+[
+"Fabric",
+"0x1a8",
+"0x2b848fc",
+"impl"
+]
+],
+"GetFabricIndexW": [
+[
+"Fabric",
+"0x1b8",
+"0x2b84f80",
+"impl"
+]
+],
+"GetFabricName": [
+[
+"Fabric",
+"0x1c8",
+"0x2b8560c",
+"impl"
+]
+],
+"GetFabricNameW": [
+[
+"Fabric",
+"0x1d0",
+"0x2b857d4",
+"impl"
+]
+],
+"GetFabricInfo": [
+[
+"Fabric",
+"0x1e8",
+"0x2b85d4c",
+"impl"
+]
+],
+"GetFabricInfoW": [
+[
+"Fabric",
+"0x1f0",
+"0x2b85ef4",
+"impl"
+]
+],
+"GetAPIMetaDataFromFile": [
+[
+"Fabric",
+"0x208",
+"0x2b8640c",
+"impl"
+]
+],
+"GetAPIMetaDataFromFileW": [
+[
+"Fabric",
+"0x210",
+"0x2b8666c",
+"impl"
+]
+],
+"SetFabricInformation": [
+[
+"Fabric",
+"0x218",
+"0x2b868f8",
+"impl"
+]
+],
+"SetFabricInformationW": [
+[
+"Fabric",
+"0x220",
+"0x2b86ba8",
+"impl"
+]
+],
+"GetFabricInformation": [
+[
+"Fabric",
+"0x238",
+"0x2b873d4",
+"impl"
+]
+],
+"GetFabricInformationW": [
+[
+"Fabric",
+"0x240",
+"0x2b876f8",
+"impl"
+]
+],
+"SetCustomImage": [
+[
+"Fabric",
+"0x258",
+"0x2b881fc",
+"impl"
+]
+],
+"SetCustomImageW": [
+[
+"Fabric",
+"0x260",
+"0x2b883cc",
+"impl"
+]
+],
+"GetPrimaryFabric": [
+[
+"Fabric",
+"0x278",
+"0x2b88964",
+"impl"
+]
+],
+"SetFabricName": [
+[
+"Fabric",
+"0x280",
+"0x2b8931c",
+"impl"
+],
+[
+"Fabric",
+"0x2a0",
+"0x2b89a0c",
+"impl"
+]
+],
+"SetFabricNameW": [
+[
+"Fabric",
+"0x288",
+"0x2b894cc",
+"impl"
+]
+],
+"GetFabricStyleNameList": [
+[
+"Fabric",
+"0x2a8",
+"0x2b89c6c",
+"impl"
+]
+],
+"ImportSubstanceFile": [
+[
+"Fabric",
+"0x2b0",
+"0x2b8a038",
+"impl"
+]
+],
+"ImportSubstanceFileW": [
+[
+"Fabric",
+"0x2b8",
+"0x2b8a218",
+"impl"
+]
+],
+"GetFabricLength": [
+[
+"Fabric",
+"0x2f0",
+"0x2b8afd4",
+"impl"
+]
+],
+"SetTextureMapping": [
+[
+"Fabric",
+"0x300",
+"0x2b8b354",
+"impl"
+]
+],
+"SetSubstancePreset": [
+[
+"Fabric",
+"0x310",
+"0x2b8b698",
+"impl"
+]
+],
+"SetSubstanceResolution": [
+[
+"Fabric",
+"0x320",
+"0x2b8b9f4",
+"impl"
+]
+],
+"ImportSubstanceFileAsFaceType": [
+[
+"Fabric",
+"0x330",
+"0x2b8bd54",
+"impl"
+]
+],
+"ImportSubstanceFileAsFaceTypeW": [
+[
+"Fabric",
+"0x340",
+"0x2b8c100",
+"impl"
+]
+],
+"SetUseSameMaterialAsFront": [
+[
+"Fabric",
+"0x350",
+"0x2b8c4ac",
+"impl"
+]
+],
+"GetUseSameMaterialAsFront": [
+[
+"Fabric",
+"0x360",
+"0x2b8ca9c",
+"impl"
+]
+],
+"SetUseSameColorAsFront": [
+[
+"Fabric",
+"0x370",
+"0x2b8cf44",
+"impl"
+]
+],
+"GetUseSameColorAsFront": [
+[
+"Fabric",
+"0x380",
+"0x2b8d2a0",
+"impl"
+]
+],
+"SetFabricPBRMaterialBaseColor": [
+[
+"Fabric",
+"0x390",
+"0x2b8d89c",
+"impl"
+],
+[
+"Fabric",
+"0x3a0",
+"0x2b8dce0",
+"impl"
+]
+],
+"GetFabricPBRMaterialBaseColor": [
+[
+"Fabric",
+"0x3b0",
+"0x2b8e490",
+"impl"
+]
+],
+"SetCurrentFabricIndex": [
+[
+"Fabric",
+"0x3c0",
+"0x2b8e84c",
+"impl"
+]
+],
+"CreateZfabFromTextures": [
+[
+"Fabric",
+"0x3d0",
+"0x2b8edf4",
+"impl"
+]
+],
+"CombineZfab": [
+[
+"Fabric",
+"0x3d8",
+"0x2b8fe74",
+"impl"
+]
+],
+"GetRoughnessType": [
+[
+"Fabric",
+"0x3e0",
+"0x2b908dc",
+"impl"
+]
+],
+"SetRoughnessType": [
+[
+"Fabric",
+"0x3f0",
+"0x2b90d1c",
+"impl"
+]
+],
+"GetRoughnessValueIntensity": [
+[
+"Fabric",
+"0x400",
+"0x2b91070",
+"impl"
+]
+],
+"SetRoughnessValueIntensity": [
+[
+"Fabric",
+"0x410",
+"0x2b914b0",
+"impl"
+]
+],
+"GetRoughnessValueMapIntensity": [
+[
+"Fabric",
+"0x420",
+"0x2b918bc",
+"impl"
+]
+],
+"SetRoughnessValueMapIntensity": [
+[
+"Fabric",
+"0x430",
+"0x2b91cf8",
+"impl"
+]
+],
+"IsRoughnessValueMapInvert": [
+[
+"Fabric",
+"0x440",
+"0x2b920f4",
+"impl"
+]
+],
+"SetRoughnessValueMapInvert": [
+[
+"Fabric",
+"0x450",
+"0x2b92534",
+"impl"
+]
+],
+"SetPBRMaterialDisplacementMap": [
+[
+"Fabric",
+"0x460",
+"0x2b92890",
+"impl"
+]
+],
+"GetPBRMaterialDisplacementMapValue": [
+[
+"Fabric",
+"0x470",
+"0x2b92bf4",
+"impl"
+]
+],
+"SetPBRMaterialDisplacementMapValue": [
+[
+"Fabric",
+"0x480",
+"0x2b92f50",
+"impl"
+]
+],
+"GetReflectionRoughness": [
+[
+"Fabric",
+"0x490",
+"0x2b93398",
+"impl"
+]
+],
+"SetReflectionRoughness": [
+[
+"Fabric",
+"0x4a0",
+"0x2b93838",
+"impl"
+]
+],
+"GetReflectionIntensity": [
+[
+"Fabric",
+"0x4b0",
+"0x2b93f68",
+"impl"
+]
+],
+"SetReflectionIntensity": [
+[
+"Fabric",
+"0x4c0",
+"0x2b94408",
+"impl"
+]
+],
+"GetMetalness": [
+[
+"Fabric",
+"0x4d0",
+"0x2b94b38",
+"impl"
+]
+],
+"SetMetalness": [
+[
+"Fabric",
+"0x4e0",
+"0x2b94fcc",
+"impl"
+]
+],
+"GetNormalMapIntensity": [
+[
+"Fabric",
+"0x4f0",
+"0x2b956ec",
+"impl"
+]
+],
+"SetNormalMapIntensity": [
+[
+"Fabric",
+"0x500",
+"0x2b95b78",
+"impl"
+]
+],
+"GetMaterialType": [
+[
+"Fabric",
+"0x510",
+"0x2b96298",
+"impl"
+]
+],
+"SetMaterialType": [
+[
+"Fabric",
+"0x520",
+"0x2b96714",
+"impl"
+]
+],
+"GetOpacityIntensity": [
+[
+"Fabric",
+"0x530",
+"0x2b96d38",
+"impl"
+]
+],
+"SetOpacityIntensity": [
+[
+"Fabric",
+"0x540",
+"0x2b971b8",
+"impl"
+]
+],
+"GetBaseTextureMapImageFilePath": [
+[
+"Fabric",
+"0x550",
+"0x2b978fc",
+"impl"
+],
+[
+"Fabric",
+"0x5b0",
+"0x2b98f1c",
+"impl"
+],
+[
+"Fabric",
+"0x790",
+"0x2b9ffc8",
+"impl"
+]
+],
+"GetNormalMapImageFilePath": [
+[
+"Fabric",
+"0x558",
+"0x2b97ab8",
+"impl"
+],
+[
+"Fabric",
+"0x5c0",
+"0x2b9933c",
+"impl"
+],
+[
+"Fabric",
+"0x798",
+"0x2ba020c",
+"impl"
+]
+],
+"GetDisplacementMapImageFilePath": [
+[
+"Fabric",
+"0x560",
+"0x2b97c74",
+"impl"
+],
+[
+"Fabric",
+"0x5d0",
+"0x2b99754",
+"impl"
+],
+[
+"Fabric",
+"0x7a0",
+"0x2ba0450",
+"impl"
+]
+],
+"GetOpacityMapImageFilePath": [
+[
+"Fabric",
+"0x568",
+"0x2b97e30",
+"impl"
+],
+[
+"Fabric",
+"0x5e0",
+"0x2b99b78",
+"impl"
+],
+[
+"Fabric",
+"0x7a8",
+"0x2ba0694",
+"impl"
+]
+],
+"GetRoughnessMapImageFilePath": [
+[
+"Fabric",
+"0x570",
+"0x2b97fec",
+"impl"
+],
+[
+"Fabric",
+"0x5f0",
+"0x2b99f90",
+"impl"
+],
+[
+"Fabric",
+"0x7b0",
+"0x2ba08d8",
+"impl"
+]
+],
+"GetMetalnessMapImageFilePath": [
+[
+"Fabric",
+"0x578",
+"0x2b981a8",
+"impl"
+],
+[
+"Fabric",
+"0x600",
+"0x2b9a3a8",
+"impl"
+],
+[
+"Fabric",
+"0x7b8",
+"0x2ba0b1c",
+"impl"
+]
+],
+"GetBaseTextureMapImageFilePathW": [
+[
+"Fabric",
+"0x580",
+"0x2b98364",
+"impl"
+],
+[
+"Fabric",
+"0x610",
+"0x2b9a7c0",
+"impl"
+]
+],
+"GetNormalMapImageFilePathW": [
+[
+"Fabric",
+"0x588",
+"0x2b98558",
+"impl"
+],
+[
+"Fabric",
+"0x620",
+"0x2b9ab94",
+"impl"
+]
+],
+"GetDisplacementMapImageFilePathW": [
+[
+"Fabric",
+"0x590",
+"0x2b9874c",
+"impl"
+],
+[
+"Fabric",
+"0x630",
+"0x2b9af5c",
+"impl"
+]
+],
+"GetOpacityMapImageFilePathW": [
+[
+"Fabric",
+"0x598",
+"0x2b98940",
+"impl"
+],
+[
+"Fabric",
+"0x640",
+"0x2b9b32c",
+"impl"
+]
+],
+"GetRoughnessMapImageFilePathW": [
+[
+"Fabric",
+"0x5a0",
+"0x2b98b34",
+"impl"
+],
+[
+"Fabric",
+"0x650",
+"0x2b9b6f4",
+"impl"
+]
+],
+"GetMetalnessMapImageFilePathW": [
+[
+"Fabric",
+"0x5a8",
+"0x2b98d28",
+"impl"
+],
+[
+"Fabric",
+"0x660",
+"0x2b9bac4",
+"impl"
+]
+],
+"SetBaseTextureMapImageGivenFilePath": [
+[
+"Fabric",
+"0x670",
+"0x2b9be94",
+"impl"
+],
+[
+"Fabric",
+"0x6d0",
+"0x2b9d218",
+"impl"
+],
+[
+"Fabric",
+"0x7c0",
+"0x2ba0d60",
+"impl"
+]
+],
+"SetNormalMapImageGivenFilePath": [
+[
+"Fabric",
+"0x678",
+"0x2b9c034",
+"impl"
+],
+[
+"Fabric",
+"0x6e0",
+"0x2b9d5ec",
+"impl"
+],
+[
+"Fabric",
+"0x7c8",
+"0x2ba1770",
+"impl"
+]
+],
+"SetDisplacementMapImageGivenFilePath": [
+[
+"Fabric",
+"0x680",
+"0x2b9c1d8",
+"impl"
+],
+[
+"Fabric",
+"0x6f0",
+"0x2b9d9bc",
+"impl"
+],
+[
+"Fabric",
+"0x7d0",
+"0x2ba217c",
+"impl"
+]
+],
+"SetOpacityMapImageGivenFilePath": [
+[
+"Fabric",
+"0x688",
+"0x2b9c378",
+"impl"
+],
+[
+"Fabric",
+"0x700",
+"0x2b9dd90",
+"impl"
+],
+[
+"Fabric",
+"0x7d8",
+"0x2ba2b8c",
+"impl"
+]
+],
+"SetRoughnessMapImageGivenFilePath": [
+[
+"Fabric",
+"0x690",
+"0x2b9c518",
+"impl"
+],
+[
+"Fabric",
+"0x710",
+"0x2b9e160",
+"impl"
+],
+[
+"Fabric",
+"0x7e0",
+"0x2ba359c",
+"impl"
+]
+],
+"SetMetalnessMapImageGivenFilePath": [
+[
+"Fabric",
+"0x698",
+"0x2b9c6b8",
+"impl"
+],
+[
+"Fabric",
+"0x720",
+"0x2b9e52c",
+"impl"
+],
+[
+"Fabric",
+"0x7e8",
+"0x2ba3fb0",
+"impl"
+]
+],
+"SetBaseTextureMapImageGivenFilePathW": [
+[
+"Fabric",
+"0x6a0",
+"0x2b9c858",
+"impl"
+],
+[
+"Fabric",
+"0x730",
+"0x2b9e8f8",
+"impl"
+]
+],
+"SetNormalMapImageGivenFilePathW": [
+[
+"Fabric",
+"0x6a8",
+"0x2b9c9f8",
+"impl"
+],
+[
+"Fabric",
+"0x740",
+"0x2b9ecc0",
+"impl"
+]
+],
+"SetDisplacementMapImageGivenFilePathW": [
+[
+"Fabric",
+"0x6b0",
+"0x2b9cb98",
+"impl"
+],
+[
+"Fabric",
+"0x750",
+"0x2b9f088",
+"impl"
+]
+],
+"SetOpacityMapImageGivenFilePathW": [
+[
+"Fabric",
+"0x6b8",
+"0x2b9cd38",
+"impl"
+],
+[
+"Fabric",
+"0x760",
+"0x2b9f454",
+"impl"
+]
+],
+"SetRoughnessMapImageGivenFilePathW": [
+[
+"Fabric",
+"0x6c0",
+"0x2b9ced8",
+"impl"
+],
+[
+"Fabric",
+"0x770",
+"0x2b9f820",
+"impl"
+]
+],
+"SetMetalnessMapImageGivenFilePathW": [
+[
+"Fabric",
+"0x6c8",
+"0x2b9d078",
+"impl"
+],
+[
+"Fabric",
+"0x780",
+"0x2b9fbf4",
+"impl"
+]
+],
+"GetFabricItemNo": [
+[
+"Fabric",
+"0x850",
+"0x2ba6568",
+"impl"
+]
+],
+"GetFabricItemNoW": [
+[
+"Fabric",
+"0x860",
+"0x2ba68fc",
+"impl"
+]
+],
+"SetFabricItemNo": [
+[
+"Fabric",
+"0x870",
+"0x2ba6c84",
+"impl"
+]
+],
+"SetFabricItemNoW": [
+[
+"Fabric",
+"0x880",
+"0x2ba6ff0",
+"impl"
+]
+],
+"GetFabricTextureMappingType": [
+[
+"Fabric",
+"0x898",
+"0x2ba7c04",
+"impl"
+]
+],
+"AutoGenerateFabricNormalMap": [
+[
+"Fabric",
+"0x8a0",
+"0x2ba7cbc",
+"impl"
+]
+],
+"DeleteFabricNormalMap": [
+[
+"Fabric",
+"0x8a8",
+"0x2ba7e44",
+"impl"
+]
+],
+"AutoGenerateFabricOpacityMap": [
+[
+"Fabric",
+"0x8b0",
+"0x2ba7fcc",
+"impl"
+]
+],
+"DeleteFabricOpacityMap": [
+[
+"Fabric",
+"0x8b8",
+"0x2ba8154",
+"impl"
+]
+],
+"AutoGenerateFabricRoughnessMap": [
+[
+"Fabric",
+"0x8c0",
+"0x2ba82e0",
+"impl"
+]
+],
+"DeleteFabricRoughnessMap": [
+[
+"Fabric",
+"0x8c8",
+"0x2ba8468",
+"impl"
+]
+],
+"AutoGenerateFabricDisplacementMap": [
+[
+"Fabric",
+"0x8d0",
+"0x2ba85f0",
+"impl"
+]
+],
+"DeleteFabricDisplacementMap": [
+[
+"Fabric",
+"0x8d8",
+"0x2ba8778",
+"impl"
+]
+],
+"TransformAOPOnFabric": [
+[
+"Fabric",
+"0x8e0",
+"0x2ba8900",
+"impl"
+]
+],
+"AddTextureToPatterns": [
+[
+"Fabric",
+"0x8e8",
+"0x2badacc",
+"impl"
+]
+],
+"ImportFile": [
+[
+"Import",
+"0x10",
+"0x2bb0fa0",
+"impl"
+],
+[
+"Import",
+"0xd0",
+"0x2bb508c",
+"impl"
+]
+],
+"ImportFileW": [
+[
+"Import",
+"0x18",
+"0x2bb1564",
+"impl"
+],
+[
+"Import",
+"0xd8",
+"0x2bb5310",
+"impl"
+]
+],
+"ImportZprj": [
+[
+"Import",
+"0x20",
+"0x2bb1bb0",
+"impl"
+]
+],
+"ImportZprjW": [
+[
+"Import",
+"0x28",
+"0x2bb1f18",
+"impl"
+]
+],
+"ImportOBJ": [
+[
+"Import",
+"0x50",
+"0x2bb2e10",
+"impl"
+]
+],
+"ImportOBJW": [
+[
+"Import",
+"0x58",
+"0x2bb3094",
+"impl"
+]
+],
+"ImportGraphicStyleFromImage": [
+[
+"Import",
+"0xb0",
+"0x2bb473c",
+"impl"
+],
+[
+"Import",
+"0xb8",
+"0x2bb4928",
+"impl"
+]
+],
+"ImportFBX": [
+[
+"Import",
+"0xe0",
+"0x2bb5590",
+"impl"
+]
+],
+"ImportFBXW": [
+[
+"Import",
+"0xe8",
+"0x2bb5814",
+"impl"
+]
+],
+"ImportSMP": [
+[
+"Import",
+"0x100",
+"0x2bb5f98",
+"impl"
+]
+],
+"ImportSMPW": [
+[
+"Import",
+"0x108",
+"0x2bb6398",
+"impl"
+]
+],
+"ImportAsGraphic": [
+[
+"Import",
+"0x110",
+"0x2bb6798",
+"impl"
+]
+],
+"ImportAsGraphicW": [
+[
+"Import",
+"0x118",
+"0x2bb6930",
+"impl"
+]
+],
+"ImportTrim": [
+[
+"Import",
+"0x120",
+"0x2bb6ac8",
+"impl"
+]
+],
+"ImportAvatar": [
+[
+"Import",
+"0x130",
+"0x2bb7114",
+"impl"
+]
+],
+"ImportMeasurement": [
+[
+"Import",
+"0x138",
+"0x2bb7488",
+"impl"
+]
+],
+"ImportPose": [
+[
+"Import",
+"0x140",
+"0x2bb7750",
+"impl"
+],
+[
+"Import",
+"0x150",
+"0x2bb82d4",
+"impl"
+]
+],
+"ImportPoseW": [
+[
+"Import",
+"0x148",
+"0x2bb7d10",
+"impl"
+],
+[
+"Import",
+"0x158",
+"0x2bb869c",
+"impl"
+]
+],
+"ImportAlembic": [
+[
+"Import",
+"0x160",
+"0x2bb8a64",
+"impl"
+]
+],
+"ImportZpac": [
+[
+"Import",
+"0x168",
+"0x2bb8d9c",
+"impl"
+]
+],
+"GetPatternIndex": [
+[
+"Pattern",
+"0x8",
+"0x2bb92d4",
+"impl"
+]
+],
+"GetPatternIndexW": [
+[
+"Pattern",
+"0x10",
+"0x2bb942c",
+"impl"
+]
+],
+"GetPatternIndexFrom2DView": [
+[
+"Pattern",
+"0x18",
+"0x2bb9588",
+"impl"
+]
+],
+"GetPatternIndexFrom3DView": [
+[
+"Pattern",
+"0x20",
+"0x2bb998c",
+"impl"
+]
+],
+"GetPatternInformation": [
+[
+"Pattern",
+"0x28",
+"0x2bb9cd0",
+"impl"
+]
+],
+"GetPatternInformationW": [
+[
+"Pattern",
+"0x30",
+"0x2bb9ebc",
+"impl"
+]
+],
+"GetPatternCount": [
+[
+"Pattern",
+"0x38",
+"0x2bba0b0",
+"impl"
+]
+],
+"GetPatternInputInformation": [
+[
+"Pattern",
+"0x40",
+"0x2bba1d0",
+"impl"
+],
+[
+"Pattern",
+"0x50",
+"0x2bba4a0",
+"impl"
+]
+],
+"GetPatternInputInformationW": [
+[
+"Pattern",
+"0x48",
+"0x2bba338",
+"impl"
+],
+[
+"Pattern",
+"0x58",
+"0x2bba5f0",
+"impl"
+]
+],
+"GetPatternPieceArea": [
+[
+"Pattern",
+"0x60",
+"0x2bba744",
+"impl"
+]
+],
+"GetLineLength": [
+[
+"Pattern",
+"0x68",
+"0x2bba904",
+"impl"
+],
+[
+"Pattern",
+"0x70",
+"0x2bbabc0",
+"impl"
+]
+],
+"GetParticleDistanceOfPattern": [
+[
+"Pattern",
+"0x78",
+"0x2bbae88",
+"impl"
+],
+[
+"Pattern",
+"0x80",
+"0x2bbafb4",
+"impl"
+]
+],
+"GetParticleDistanceOfPatternW": [
+[
+"Pattern",
+"0x88",
+"0x2bbb124",
+"impl"
+]
+],
+"GetMeshCountByType": [
+[
+"Pattern",
+"0x90",
+"0x2bbb29c",
+"impl"
+],
+[
+"Pattern",
+"0x98",
+"0x2bbb3d0",
+"impl"
+]
+],
+"GetMeshCountByTypeW": [
+[
+"Pattern",
+"0xa0",
+"0x2bbb53c",
+"impl"
+]
+],
+"GetShrinkagePercentage": [
+[
+"Pattern",
+"0xa8",
+"0x2bbb6a8",
+"impl"
+],
+[
+"Pattern",
+"0xb0",
+"0x2bbb7dc",
+"impl"
+]
+],
+"GetShrinkagePercentageW": [
+[
+"Pattern",
+"0xb8",
+"0x2bbb948",
+"impl"
+]
+],
+"GetBoundingBoxOfPattern": [
+[
+"Pattern",
+"0xc0",
+"0x2bbbab4",
+"impl"
+],
+[
+"Pattern",
+"0xc8",
+"0x2bbbe20",
+"impl"
+],
+[
+"Pattern",
+"0xd0",
+"0x2bbbf54",
+"impl"
+]
+],
+"GetBoundingBoxOfPatternW": [
+[
+"Pattern",
+"0xd8",
+"0x2bbc0c8",
+"impl"
+]
+],
+"SetParticleDistanceOfPattern": [
+[
+"Pattern",
+"0xe0",
+"0x2bbc23c",
+"impl"
+]
+],
+"SetParticleDistanceOfPatterns": [
+[
+"Pattern",
+"0xe8",
+"0x2bbc4e0",
+"impl"
+]
+],
+"SetMeshType": [
+[
+"Pattern",
+"0xf0",
+"0x2bbc7b8",
+"impl"
+]
+],
+"SetMeshTypeW": [
+[
+"Pattern",
+"0xf8",
+"0x2bbcaf0",
+"impl"
+]
+],
+"SetWidthShrinkagePercentage": [
+[
+"Pattern",
+"0x100",
+"0x2bbce18",
+"impl"
+]
+],
+"SetHeightShrinkagePercentage": [
+[
+"Pattern",
+"0x108",
+"0x2bbcfbc",
+"impl"
+]
+],
+"GetArrangementList": [
+[
+"Pattern",
+"0x110",
+"0x2bbd160",
+"impl"
+]
+],
+"GetArrangementOfPattern": [
+[
+"Pattern",
+"0x118",
+"0x2bbd5b0",
+"impl"
+],
+[
+"Pattern",
+"0x120",
+"0x2bbd7b4",
+"impl"
+],
+[
+"Pattern",
+"0x128",
+"0x2bbd8ec",
+"impl"
+]
+],
+"GetArrangementOfPatternW": [
+[
+"Pattern",
+"0x130",
+"0x2bbda5c",
+"impl"
+]
+],
+"SetArrangementShapeStyle": [
+[
+"Pattern",
+"0x138",
+"0x2bbdbcc",
+"impl"
+]
+],
+"SetArrangementShapeStyleW": [
+[
+"Pattern",
+"0x140",
+"0x2bbdde0",
+"impl"
+]
+],
+"SetArrangementPosition": [
+[
+"Pattern",
+"0x148",
+"0x2bbdffc",
+"impl"
+]
+],
+"SetArrangementOrientation": [
+[
+"Pattern",
+"0x150",
+"0x2bbe294",
+"impl"
+]
+],
+"SetArrangement": [
+[
+"Pattern",
+"0x158",
+"0x2bbe428",
+"impl"
+]
+],
+"CopyPatternPiecePos": [
+[
+"Pattern",
+"0x160",
+"0x2bbe8bc",
+"impl"
+]
+],
+"CopyPatternPieceMove": [
+[
+"Pattern",
+"0x168",
+"0x2bbeba4",
+"impl"
+]
+],
+"DeletePatternPiece": [
+[
+"Pattern",
+"0x170",
+"0x2bbeea0",
+"impl"
+]
+],
+"DeleteLine": [
+[
+"Pattern",
+"0x178",
+"0x2bbf148",
+"impl"
+]
+],
+"DeletePoint": [
+[
+"Pattern",
+"0x180",
+"0x2bbf4f4",
+"impl"
+]
+],
+"FlipPatternPiece": [
+[
+"Pattern",
+"0x188",
+"0x2bbf8a0",
+"impl"
+]
+],
+"LayerClonePatternPiecePos": [
+[
+"Pattern",
+"0x190",
+"0x2bbfb5c",
+"impl"
+]
+],
+"LayerClonePatternPieceMove": [
+[
+"Pattern",
+"0x198",
+"0x2bbfe28",
+"impl"
+]
+],
+"OffsetAsInternalLine": [
+[
+"Pattern",
+"0x1a0",
+"0x2bc0108",
+"impl"
+]
+],
+"UnfoldPatternPiece": [
+[
+"Pattern",
+"0x1a8",
+"0x2bc052c",
+"impl"
+]
+],
+"UnfoldPatternPieceWithPatternName": [
+[
+"Pattern",
+"0x1b0",
+"0x2bc0948",
+"impl"
+]
+],
+"SymmetryPatternPiece": [
+[
+"Pattern",
+"0x1b8",
+"0x2bc0d90",
+"impl"
+]
+],
+"InstancePatternPiece": [
+[
+"Pattern",
+"0x1c0",
+"0x2bc0fec",
+"impl"
+]
+],
+"SymmetryPatternPieceWithPatternName": [
+[
+"Pattern",
+"0x1c8",
+"0x2bc123c",
+"impl"
+]
+],
+"InstancePatternPieceWithPatternName": [
+[
+"Pattern",
+"0x1d0",
+"0x2bc14c4",
+"impl"
+]
+],
+"GetPatternPieceName": [
+[
+"Pattern",
+"0x1d8",
+"0x2bc173c",
+"impl"
+]
+],
+"SetPatternPieceName": [
+[
+"Pattern",
+"0x1e0",
+"0x2bc1900",
+"impl"
+]
+],
+"GetPatternPieceFabricIndex": [
+[
+"Pattern",
+"0x1e8",
+"0x2bc1bf0",
+"impl"
+]
+],
+"SetPatternPieceFabricIndex": [
+[
+"Pattern",
+"0x1f0",
+"0x2bc1d84",
+"impl"
+]
+],
+"GetPatternPieceGrainDirection": [
+[
+"Pattern",
+"0x1f8",
+"0x2bc201c",
+"impl"
+]
+],
+"SetPatternPieceGrainDirection": [
+[
+"Pattern",
+"0x200",
+"0x2bc21b8",
+"impl"
+]
+],
+"GetPatternPieceCategory": [
+[
+"Pattern",
+"0x218",
+"0x2bc2880",
+"impl"
+]
+],
+"SetPatternPieceCategory": [
+[
+"Pattern",
+"0x220",
+"0x2bc2a04",
+"impl"
+]
+],
+"GetPatternPieceClassification": [
+[
+"Pattern",
+"0x228",
+"0x2bc2c9c",
+"impl"
+]
+],
+"SetPatternPieceClassification": [
+[
+"Pattern",
+"0x230",
+"0x2bc2e6c",
+"impl"
+]
+],
+"IsPatternPieceSolidify": [
+[
+"Pattern",
+"0x238",
+"0x2bc3158",
+"impl"
+]
+],
+"SetPatternPieceSolidify": [
+[
+"Pattern",
+"0x240",
+"0x2bc32dc",
+"impl"
+]
+],
+"GetPatternPieceSolidifyStrengthen": [
+[
+"Pattern",
+"0x248",
+"0x2bc3574",
+"impl"
+]
+],
+"SetPatternPieceSolidifyStrengthen": [
+[
+"Pattern",
+"0x250",
+"0x2bc3710",
+"impl"
+]
+],
+"ConvertToBaseLine": [
+[
+"Pattern",
+"0x258",
+"0x2bc39b4",
+"impl"
+]
+],
+"ConvertToInternalLine": [
+[
+"Pattern",
+"0x260",
+"0x2bc3ff0",
+"impl"
+]
+],
+"DistribueInternalLinesbetweenSegments": [
+[
+"Pattern",
+"0x268",
+"0x2bc4654",
+"impl"
+]
+],
+"GetPatternPiecePos": [
+[
+"Pattern",
+"0x270",
+"0x2bc4b9c",
+"impl"
+]
+],
+"SetPatternPiecePos": [
+[
+"Pattern",
+"0x278",
+"0x2bc4cd0",
+"impl"
+]
+],
+"SetPatternPieceMove": [
+[
+"Pattern",
+"0x280",
+"0x2bc4fcc",
+"impl"
+]
+],
+"SetPatternPieceElastic": [
+[
+"Pattern",
+"0x288",
+"0x2bc5288",
+"impl"
+]
+],
+"SetPatternPieceElasticStrength": [
+[
+"Pattern",
+"0x290",
+"0x2bc55a8",
+"impl"
+]
+],
+"SetPatternPieceElasticStrengthRatio": [
+[
+"Pattern",
+"0x298",
+"0x2bc58d4",
+"impl"
+]
+],
+"SetPatternPieceElasticSegmentLength": [
+[
+"Pattern",
+"0x2a0",
+"0x2bc5bfc",
+"impl"
+]
+],
+"SetPatternPieceElasticTotalLength": [
+[
+"Pattern",
+"0x2a8",
+"0x2bc5f24",
+"impl"
+]
+],
+"SetPatternPieceShirring": [
+[
+"Pattern",
+"0x2b0",
+"0x1fd28",
+"STUB: ret"
+]
+],
+"SetPatternPieceShirringInterval": [
+[
+"Pattern",
+"0x2b8",
+"0x1fd28",
+"STUB: ret"
+]
+],
+"SetPatternPieceShirringHeight": [
+[
+"Pattern",
+"0x2c0",
+"0x1fd28",
+"STUB: ret"
+]
+],
+"SetPatternPieceShirringExtend": [
+[
+"Pattern",
+"0x2c8",
+"0x1fd28",
+"STUB: ret"
+]
+],
+"SetPatternPieceSeamtaping": [
+[
+"Pattern",
+"0x2d0",
+"0x2bc61f8",
+"impl"
+]
+],
+"SetPatternPieceSametapingWidth": [
+[
+"Pattern",
+"0x2d8",
+"0x2bc651c",
+"impl"
+]
+],
+"CreatePatternWithPoints": [
+[
+"Pattern",
+"0x2e0",
+"0x2bc684c",
+"impl"
+]
+],
+"CreateInternalShapeWithPoints": [
+[
+"Pattern",
+"0x2e8",
+"0x2bc6a78",
+"impl"
+]
+],
+"CreateBaseShapeWithPoints": [
+[
+"Pattern",
+"0x2f0",
+"0x2bc6d88",
+"impl"
+]
+],
+"SetPatternLayer": [
+[
+"Pattern",
+"0x2f8",
+"0x2bc709c",
+"impl"
+]
+],
+"GetPatternLayer": [
+[
+"Pattern",
+"0x300",
+"0x2bc7228",
+"impl"
+]
+],
+"SetPatternFreeze": [
+[
+"Pattern",
+"0x308",
+"0x2bc73ac",
+"impl"
+]
+],
+"SetPatternStrengthen": [
+[
+"Pattern",
+"0x310",
+"0x2bc764c",
+"impl"
+]
+],
+"SetPatternLock": [
+[
+"Pattern",
+"0x318",
+"0x2bc78ec",
+"impl"
+]
+],
+"SetPatternHide3D": [
+[
+"Pattern",
+"0x320",
+"0x2bc7ae8",
+"impl"
+]
+],
+"AddSegmentTopstitch": [
+[
+"Pattern",
+"0x328",
+"0x2bc7d84",
+"impl"
+]
+],
+"AddSeamlineTopstitch": [
+[
+"Pattern",
+"0x330",
+"0x2bc8234",
+"impl"
+]
+],
+"GetTopstitchStyleList": [
+[
+"Pattern",
+"0x338",
+"0x2bc849c",
+"impl"
+]
+],
+"GetPatternAssignedTopstitchCount": [
+[
+"Pattern",
+"0x340",
+"0x2bc87a8",
+"impl"
+]
+],
+"GetPatternAssignedTopstitchStyle": [
+[
+"Pattern",
+"0x348",
+"0x2bc8a70",
+"impl"
+]
+],
+"GetPatternAssignedTopstitch": [
+[
+"Pattern",
+"0x350",
+"0x2bc8fd4",
+"impl"
+]
+],
+"GetPatternAssignedTopstitchStyleIndex": [
+[
+"Pattern",
+"0x358",
+"0x2bc9560",
+"impl"
+]
+],
+"SetPatternAssignedTopstitchStyle": [
+[
+"Pattern",
+"0x360",
+"0x2bc98ec",
+"impl"
+]
+],
+"IsPatternAssignedTopstitchExtendStart": [
+[
+"Pattern",
+"0x368",
+"0x2bc9dc0",
+"impl"
+]
+],
+"SetPatternAssignedTopstitchExtendStart": [
+[
+"Pattern",
+"0x370",
+"0x2bca038",
+"impl"
+]
+],
+"IsPatternAssignedTopstitchExtendEnd": [
+[
+"Pattern",
+"0x378",
+"0x2bca3b8",
+"impl"
+]
+],
+"SetPatternAssignedTopstitchExtendEnd": [
+[
+"Pattern",
+"0x380",
+"0x2bca628",
+"impl"
+]
+],
+"IsPatternAssignedTopstitchCurved": [
+[
+"Pattern",
+"0x388",
+"0x2bca9a8",
+"impl"
+]
+],
+"SetPatternAssignedTopstitchCurved": [
+[
+"Pattern",
+"0x390",
+"0x2bcac14",
+"impl"
+]
+],
+"GetPatternAssignedTopstitchCurvedLength": [
+[
+"Pattern",
+"0x398",
+"0x2bcaf94",
+"impl"
+]
+],
+"SetPatternAssignedTopstitchCurvedLength": [
+[
+"Pattern",
+"0x3a0",
+"0x2bcb20c",
+"impl"
+]
+],
+"IsPatternAssignedTopstitchCurvedRightAngled": [
+[
+"Pattern",
+"0x3a8",
+"0x2bcb58c",
+"impl"
+]
+],
+"SetPatternAssignedTopstitchCurvedRightAngled": [
+[
+"Pattern",
+"0x3b0",
+"0x2bcb800",
+"impl"
+]
+],
+"GetPatternAssignedTopstitchZOffset": [
+[
+"Pattern",
+"0x3b8",
+"0x2bcbb78",
+"impl"
+]
+],
+"SetPatternAssignedTopstitchZOffset": [
+[
+"Pattern",
+"0x3c0",
+"0x2bcbde4",
+"impl"
+]
+],
+"ImportTopStitchStyle": [
+[
+"Pattern",
+"0x3c8",
+"0x2bcc164",
+"impl"
+]
+],
+"GetLinkedPatternIndex": [
+[
+"Pattern",
+"0x408",
+"0x2bcd75c",
+"impl"
+]
+],
+"GetTopstitchStyleModelType": [
+[
+"Pattern",
+"0x410",
+"0x2bcde20",
+"impl"
+]
+],
+"SetTopstitchStyleModelType": [
+[
+"Pattern",
+"0x418",
+"0x2bce0ac",
+"impl"
+]
+],
+"ExportObjectBrowserMaterialsList": [
+[
+"Pattern",
+"0x420",
+"0x2bcea50",
+"impl"
+]
+],
+"GetPinListSize": [
+[
+"Pattern",
+"0x428",
+"0x2bcf680",
+"impl"
+]
+],
+"RemovePin": [
+[
+"Pattern",
+"0x430",
+"0x2bcf824",
+"impl"
+]
+],
+"RemoveAllPins": [
+[
+"Pattern",
+"0x438",
+"0x2bcf9c4",
+"impl"
+]
+],
+"GetSeamlinePairGroupListInPattern": [
+[
+"Pattern",
+"0x4a8",
+"0x2bd2510",
+"impl"
+]
+],
+"GetSeamlinePairGroupCount": [
+[
+"Pattern",
+"0x4b0",
+"0x2bd284c",
+"impl"
+]
+],
+"GetSeamlinePairGroupName": [
+[
+"Pattern",
+"0x4b8",
+"0x2bd2850",
+"impl"
+]
+],
+"GetSeamlinePairGroupNameW": [
+[
+"Pattern",
+"0x4c0",
+"0x2bd28a4",
+"impl"
+]
+],
+"GetSeamlinePairGroupIndexFromName": [
+[
+"Pattern",
+"0x4c8",
+"0x2bd28f8",
+"impl"
+]
+],
+"GetSeamlinePairGroupIndexFromNameW": [
+[
+"Pattern",
+"0x4d0",
+"0x2bd2950",
+"impl"
+]
+],
+"ExportPatternJSON": [
+[
+"Pattern",
+"0x4d8",
+"0x2bd29a8",
+"impl"
+]
+],
+"ImportPatternJSON": [
+[
+"Pattern",
+"0x4e0",
+"0x2bd2be4",
+"impl"
+]
+],
+"ExportPatternCPX": [
+[
+"Pattern",
+"0x4e8",
+"0x2bd2e20",
+"impl"
+]
+],
+"ImportPatternCPX": [
+[
+"Pattern",
+"0x4f0",
+"0x2bd2f98",
+"impl"
+]
+],
+"GetAllStitchProperty": [
+[
+"Pattern",
+"0x500",
+"0x2bd32d8",
+"impl"
+]
+],
+"AddSeamlinePairGroup": [
+[
+"Pattern",
+"0x508",
+"0x2bd3e8c",
+"impl"
+],
+[
+"Pattern",
+"0x510",
+"0x2bd42ec",
+"impl"
+],
+[
+"Pattern",
+"0x518",
+"0x2bd4708",
+"impl"
+]
+],
+"GetSelectedPattern": [
+[
+"Pattern",
+"0x538",
+"0x2bd5770",
+"impl"
+]
+],
+"GetSelectedPatternViaIndex": [
+[
+"Pattern",
+"0x540",
+"0x2bd5be4",
+"impl"
+]
+],
+"SelectPatternViaIndex": [
+[
+"Pattern",
+"0x548",
+"0x2bd5eac",
+"impl"
+]
+],
+"SelectPatternViaName": [
+[
+"Pattern",
+"0x550",
+"0x2bd64b0",
+"impl"
+]
+],
+"GetBackUVExpansion": [
+[
+"Pattern",
+"0x558",
+"0x2bd6c9c",
+"impl"
+]
+],
+"SetBackUVExpansion": [
+[
+"Pattern",
+"0x560",
+"0x2bd6f2c",
+"impl"
+]
+],
+"GetSideUVExpansion": [
+[
+"Pattern",
+"0x568",
+"0x2bd71c0",
+"impl"
+]
+],
+"SetSideUVExpansion": [
+[
+"Pattern",
+"0x570",
+"0x2bd7450",
+"impl"
+]
+],
+"FitPatternUVToUDIM": [
+[
+"Pattern",
+"0x578",
+"0x2bd76e4",
+"impl"
+]
+],
+"SetAddlThicknessCollision": [
+[
+"Pattern",
+"0x580",
+"0x2bd7d40",
+"impl"
+]
+],
+"GetAddlThicknessCollisionValue": [
+[
+"Pattern",
+"0x588",
+"0x2bd80cc",
+"impl"
+]
+],
+"MovePatternPoint": [
+[
+"Pattern",
+"0x590",
+"0x2bd8380",
+"impl"
+]
+],
+"GetGradingSizeQuantityMix": [
+[
+"Pattern",
+"0x598",
+"0x2bd877c",
+"impl"
+]
+],
+"SetGradingSizeQuantityMix": [
+[
+"Pattern",
+"0x5a0",
+"0x2bd8bb0",
+"impl"
+]
+],
+"GetGradingSizeTotalQuantity": [
+[
+"Pattern",
+"0x5a8",
+"0x2bd8fd0",
+"impl"
+]
+],
+"AddGraphicStyleToPattern": [
+[
+"Pattern",
+"0x5b0",
+"0x2bd9310",
+"impl"
+]
+],
+"GetLinkedPatternLists": [
+[
+"Pattern",
+"0x5b8",
+"0x2bd98d8",
+"impl"
+]
+],
+"GetPatternComponents": [
+[
+"Pattern",
+"0x5c0",
+"0x2bd9a04",
+"impl"
+]
+],
+"GetPatternGroupsBySeamlineConnectivity": [
+[
+"Pattern",
+"0x5c8",
+"0x2bda9c8",
+"impl"
+]
+],
+"GetPatternsAttachedToAvatarMeasures": [
+[
+"Pattern",
+"0x5d0",
+"0x2bdca44",
+"impl"
+]
+],
+"GetPatternArchiveState": [
+[
+"Pattern",
+"0x5d8",
+"0x2bdd92c",
+"impl"
+]
+],
+"SetPatternArchiveState": [
+[
+"Pattern",
+"0x5e0",
+"0x2bddacc",
+"impl"
+]
+],
+"GetPatternUVSpace": [
+[
+"Pattern",
+"0x5e8",
+"0x2bddcd4",
+"impl"
+]
+],
+"GetPatternOnBodyDetails": [
+[
+"Pattern",
+"0x608",
+"0x2be3d4c",
+"impl"
+]
+],
+"GetPatternLineInfo": [
+[
+"Pattern",
+"0x610",
+"0x2be565c",
+"impl"
+]
+],
+"AttachPatternToAvatarMeasure": [
+[
+"Pattern",
+"0x618",
+"0x2be785c",
+"impl"
+]
+],
+"SetGradingPairedAvatar": [
+[
+"Pattern",
+"0x620",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"GetGraphicGradingScaleRatios": [
+[
+"Pattern",
+"0x628",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"GetGraphicGradingPositionOffsets": [
+[
+"Pattern",
+"0x630",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"SetGraphicGradingScaleRatios": [
+[
+"Pattern",
+"0x638",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"SetGraphicGradingPositionOffsets": [
+[
+"Pattern",
+"0x640",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"AddGradingSize": [
+[
+"Pattern",
+"0x648",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"AddGradingSizeGroup": [
+[
+"Pattern",
+"0x650",
+"0xdc789c",
+"STUB: mov w0, #-0x1; ret"
+]
+],
+"ImportGradeRuleToSizeGroup": [
+[
+"Pattern",
+"0x658",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"SetGradingPairedAvatarSizing": [
+[
+"Pattern",
+"0x660",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"SetGradingPairedAvatarFromFile": [
+[
+"Pattern",
+"0x668",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"CutPatternAlongInternalShapes": [
+[
+"Pattern",
+"0x670",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"MergeSewnPatterns": [
+[
+"Pattern",
+"0x678",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"GetPatternInternalShapePoints": [
+[
+"Pattern",
+"0x680",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"GetPatternBaselinePoints": [
+[
+"Pattern",
+"0x688",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"AddButtonToPattern": [
+[
+"Pattern",
+"0x690",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"AddButtonHoleToPattern": [
+[
+"Pattern",
+"0x698",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"TraceBaselineAsInternalShape": [
+[
+"Pattern",
+"0x6a0",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"GetButtonGradingPositionOffsets": [
+[
+"Pattern",
+"0x6a8",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"SetButtonGradingPositionOffsets": [
+[
+"Pattern",
+"0x6b0",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"GetButtonHoleGradingPositionOffsets": [
+[
+"Pattern",
+"0x6b8",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"SetButtonHoleGradingPositionOffsets": [
+[
+"Pattern",
+"0x6c0",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"ActivateAllPatterns": [
+[
+"Pattern",
+"0x6c8",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"GetPatternOutlinePoints": [
+[
+"Pattern",
+"0x6d0",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"GetPatternPointGradingPositionOffsets": [
+[
+"Pattern",
+"0x6d8",
+"0x1fb98",
+"STUB: stp xzr, xzr, [x8]; str xzr, [x8, #0x10]; ret"
+]
+],
+"SetPatternPointsGradingPositionOffsets": [
+[
+"Pattern",
+"0x6e0",
+"0x1fb90",
+"STUB: mov w0, #0x0; ret"
+]
+],
+"GetUnusedSinglePatterns": [
+[
+"Pattern",
+"0x6e8",
+"0x2be8fe8",
+"impl"
+]
+],
+"GetHiResTolerance": [
+[
+"Pattern",
+"0x6f0",
+"0x2be9790",
+"impl"
+]
+],
+"SetHiResTolerance": [
+[
+"Pattern",
+"0x6f8",
+"0x2be9bdc",
+"impl"
+]
+],
+"GetAllPatternToAvatarMeasures": [
+[
+"Pattern",
+"0x700",
+"0x2bea0b8",
+"impl"
+]
+],
+"GetPatternToAvatarMeasureByAvatar": [
+[
+"Pattern",
+"0x708",
+"0x2bea1f8",
+"impl"
+]
+],
+"GetPatternToAvatarMeasureByPatterns": [
+[
+"Pattern",
+"0x710",
+"0x2bea660",
+"impl"
+]
+],
+"GetPatternToAvatarMeasureByMeasures": [
+[
+"Pattern",
+"0x718",
+"0x2bea818",
+"impl"
+]
+],
+"SetPatternEdgeToAvatarMeasure": [
+[
+"Pattern",
+"0x720",
+"0x2bea9d0",
+"impl"
+]
+],
+"GetPatternEdgeToAvatarMeasureAttachment": [
+[
+"Pattern",
+"0x728",
+"0x2beb148",
+"impl"
+]
+],
+"FlipPatternNormal": [
+[
+"Pattern",
+"0x730",
+"0x2beb6c4",
+"impl"
+]
+],
+"DisplayMessageBox": [
+[
+"Utility",
+"0x10",
+"0x2bee814",
+"impl"
+]
+],
+"DisplayMessageBoxW": [
+[
+"Utility",
+"0x18",
+"0x2bee964",
+"impl"
+]
+],
+"GetProjectName": [
+[
+"Utility",
+"0x20",
+"0x2beeab4",
+"impl"
+]
+],
+"GetProjectNameW": [
+[
+"Utility",
+"0x28",
+"0x2beed54",
+"impl"
+]
+],
+"GetActiveWorkspaceFileName": [
+[
+"Utility",
+"0x30",
+"0x2beeff8",
+"impl"
+]
+],
+"GetActiveWorkspaceFileNameW": [
+[
+"Utility",
+"0x38",
+"0x2bef278",
+"impl"
+]
+],
+"GetProjectFilePath": [
+[
+"Utility",
+"0x40",
+"0x2bef500",
+"impl"
+]
+],
+"GetProjectFilePathW": [
+[
+"Utility",
+"0x48",
+"0x2bef774",
+"impl"
+]
+],
+"GetMajorVersion": [
+[
+"Utility",
+"0x50",
+"0x2bef9ec",
+"impl"
+]
+],
+"GetMinorVersion": [
+[
+"Utility",
+"0x58",
+"0x2befb0c",
+"impl"
+]
+],
+"GetPatchVersion": [
+[
+"Utility",
+"0x60",
+"0x2befc2c",
+"impl"
+]
+],
+"toUtf8": [
+[
+"Utility",
+"0x68",
+"0x2befd4c",
+"impl"
+]
+],
+"CleanFilePath": [
+[
+"Utility",
+"0x70",
+"0x2befe80",
+"impl"
+]
+],
+"GetCustomViewInformation": [
+[
+"Utility",
+"0xb8",
+"0x2bf1b58",
+"impl"
+]
+],
+"GetCustomViewInformationW": [
+[
+"Utility",
+"0xc0",
+"0x2bf1d58",
+"impl"
+]
+],
+"GetClothPositions": [
+[
+"Utility",
+"0xc8",
+"0x2bf1fb8",
+"impl"
+]
+],
+"ResetClothArrangement": [
+[
+"Utility",
+"0xd0",
+"0x2bf23ec",
+"impl"
+]
+],
+"GetMetaDataForCurrentGarment": [
+[
+"Utility",
+"0xf8",
+"0x2bf2f58",
+"impl"
+]
+],
+"GetMetaDataForCurrentGarmentW": [
+[
+"Utility",
+"0x100",
+"0x2bf31cc",
+"impl"
+]
+],
+"SetMetaDataForCurrentGarment": [
+[
+"Utility",
+"0x108",
+"0x2bf3468",
+"impl"
+]
+],
+"ChangeMetaDataValueForCurrentGarment": [
+[
+"Utility",
+"0x110",
+"0x2bf377c",
+"impl"
+]
+],
+"CreateProgressBar": [
+[
+"Utility",
+"0x118",
+"0x2bf3abc",
+"impl"
+]
+],
+"SetProgress": [
+[
+"Utility",
+"0x120",
+"0x2bf3c50",
+"impl"
+]
+],
+"SetProgressW": [
+[
+"Utility",
+"0x128",
+"0x2bf3e28",
+"impl"
+]
+],
+"DeleteProgressBar": [
+[
+"Utility",
+"0x130",
+"0x2bf3ffc",
+"impl"
+]
+],
+"stringToMD5": [
+[
+"Utility",
+"0x138",
+"0x2bf41a0",
+"impl"
+]
+],
+"AddColorSwatch": [
+[
+"Utility",
+"0x140",
+"0x2bf4318",
+"impl"
+]
+],
+"AddColorSwatchW": [
+[
+"Utility",
+"0x148",
+"0x2bf4a08",
+"impl"
+]
+],
+"AddLibraryColorSwatchList": [
+[
+"Utility",
+"0x158",
+"0x2bf5374",
+"impl"
+]
+],
+"SetColorSwatchListItemName": [
+[
+"Utility",
+"0x160",
+"0x2bf5590",
+"impl"
+]
+],
+"DeleteColorSwatchListItem": [
+[
+"Utility",
+"0x168",
+"0x2bf5728",
+"impl"
+]
+],
+"SetColorSwatchLibraryTabName": [
+[
+"Utility",
+"0x170",
+"0x2bf5894",
+"impl"
+]
+],
+"DeleteColorSwatchLibraryTabByName": [
+[
+"Utility",
+"0x178",
+"0x2bf5a34",
+"impl"
+]
+],
+"GetColorSwatchLibraryTabList": [
+[
+"Utility",
+"0x180",
+"0x2bf5ba0",
+"impl"
+]
+],
+"GetColorSwatchLibraryTabListW": [
+[
+"Utility",
+"0x188",
+"0x2bf5f10",
+"impl"
+]
+],
+"CreateUserCustomLibrary": [
+[
+"Utility",
+"0x190",
+"0x2bf6280",
+"impl"
+]
+],
+"AddUserCustomLibraryFolder": [
+[
+"Utility",
+"0x198",
+"0x2bf6484",
+"impl"
+]
+],
+"AddUserCustomLibraryFolderW": [
+[
+"Utility",
+"0x1a0",
+"0x2bf6760",
+"impl"
+]
+],
+"DeleteUserCustomLibraryFolder": [
+[
+"Utility",
+"0x1a8",
+"0x2bf6a3c",
+"impl"
+]
+],
+"DeleteUserCustomLibrary": [
+[
+"Utility",
+"0x1b0",
+"0x2bf6c68",
+"impl"
+]
+],
+"NewProject": [
+[
+"Utility",
+"0x1b8",
+"0x2bf6e7c",
+"impl"
+]
+],
+"IsReadableImageFormat": [
+[
+"Utility",
+"0x1c0",
+"0x2bf7184",
+"impl"
+]
+],
+"IsReadableImageFormatW": [
+[
+"Utility",
+"0x1c8",
+"0x2bf7324",
+"impl"
+]
+],
+"ValidateCLOFile": [
+[
+"Utility",
+"0x1f0",
+"0x2bf7b5c",
+"impl"
+]
+],
+"ValidateCLOFileW": [
+[
+"Utility",
+"0x1f8",
+"0x2bf805c",
+"impl"
+]
+],
+"GetAPIMetaData": [
+[
+"Utility",
+"0x220",
+"0x2bf8d94",
+"impl"
+]
+],
+"GetAPIMetaDataW": [
+[
+"Utility",
+"0x228",
+"0x2bf8fe0",
+"impl"
+]
+],
+"SetAPIMetaData": [
+[
+"Utility",
+"0x230",
+"0x2bf9200",
+"impl"
+]
+],
+"SetAPIMetaDataW": [
+[
+"Utility",
+"0x238",
+"0x2bf9418",
+"impl"
+]
+],
+"Set3DWindowTitle": [
+[
+"Utility",
+"0x240",
+"0x2bf9610",
+"impl"
+]
+],
+"Set3DWindowTitleW": [
+[
+"Utility",
+"0x248",
+"0x2bf9870",
+"impl"
+]
+],
+"SetShowHideAvatar": [
+[
+"Utility",
+"0x258",
+"0x2bf9ea0",
+"impl"
+],
+[
+"Utility",
+"0x260",
+"0x2bfa0b4",
+"impl"
+]
+],
+"IsShowAvatar": [
+[
+"Utility",
+"0x268",
+"0x2bfa2c8",
+"impl"
+]
+],
+"SetSchematicRender": [
+[
+"Utility",
+"0x270",
+"0x2bfa46c",
+"impl"
+]
+],
+"ReplaceGraphicStyleFromImage": [
+[
+"Utility",
+"0x288",
+"0x2bfaa94",
+"impl"
+],
+[
+"Utility",
+"0x298",
+"0x2bfae8c",
+"impl"
+]
+],
+"ReplaceGraphicStyleFromImageW": [
+[
+"Utility",
+"0x290",
+"0x2bfaca0",
+"impl"
+],
+[
+"Utility",
+"0x2a0",
+"0x2bfb2c8",
+"impl"
+]
+],
+"Simulate": [
+[
+"Utility",
+"0x2a8",
+"0x2bfb4ac",
+"impl"
+]
+],
+"SetSimulationQuality": [
+[
+"Utility",
+"0x2b0",
+"0x2bfb7b8",
+"impl"
+]
+],
+"SetSimulationTimeStep": [
+[
+"Utility",
+"0x2b8",
+"0x2bfbabc",
+"impl"
+]
+],
+"SetSimulationNumberOfSimulation": [
+[
+"Utility",
+"0x2c0",
+"0x2bfbcb4",
+"impl"
+]
+],
+"SetSimulationCGFinishCondition": [
+[
+"Utility",
+"0x2c8",
+"0x2bfbeb4",
+"impl"
+]
+],
+"SetSimulationCGIterationCount": [
+[
+"Utility",
+"0x2d0",
+"0x2bfc0b8",
+"impl"
+]
+],
+"SetSimulationCGResidual": [
+[
+"Utility",
+"0x2d8",
+"0x2bfc2bc",
+"impl"
+]
+],
+"SetSimulationSelfCollisionIterationCount": [
+[
+"Utility",
+"0x2e0",
+"0x2bfc4c0",
+"impl"
+]
+],
+"SetSimulationAirDamping": [
+[
+"Utility",
+"0x2e8",
+"0x2bfc6c8",
+"impl"
+]
+],
+"SetSimulationGravity": [
+[
+"Utility",
+"0x2f0",
+"0x2bfc8cc",
+"impl"
+]
+],
+"SetSimulationNumberOfCPUInUse": [
+[
+"Utility",
+"0x2f8",
+"0x2bfcad0",
+"impl"
+]
+],
+"SetSimulationNonlinearSimulation": [
+[
+"Utility",
+"0x300",
+"0x2bfccd0",
+"impl"
+]
+],
+"SetSimulationGroundCollision": [
+[
+"Utility",
+"0x308",
+"0x2bfced4",
+"impl"
+]
+],
+"SetSimulationGroundHeight": [
+[
+"Utility",
+"0x310",
+"0x2bfd0dc",
+"impl"
+]
+],
+"SetSimulationSelfCollisionAvoidanceStiffness": [
+[
+"Utility",
+"0x318",
+"0x2bfd2e8",
+"impl"
+]
+],
+"SetSimulationLayerBasedCollisionDetection": [
+[
+"Utility",
+"0x320",
+"0x2bfd4f8",
+"impl"
+]
+],
+"SetAvatarMeshTexture": [
+[
+"Utility",
+"0x368",
+"0x2bfe9c0",
+"impl"
+]
+],
+"SetAnimationRecording": [
+[
+"Utility",
+"0x370",
+"0x2bff858",
+"impl"
+]
+],
+"SetCurrentAnimationFrame": [
+[
+"Utility",
+"0x378",
+"0x2bffa64",
+"impl"
+]
+],
+"GetCurrentAnimationFrame": [
+[
+"Utility",
+"0x380",
+"0x2bffc74",
+"impl"
+]
+],
+"SetStartAnimationFrame": [
+[
+"Utility",
+"0x388",
+"0x2bffe70",
+"impl"
+]
+],
+"GetStartAnimationFrame": [
+[
+"Utility",
+"0x390",
+"0x2c0007c",
+"impl"
+]
+],
+"SetEndAnimationFrame": [
+[
+"Utility",
+"0x398",
+"0x2c00280",
+"impl"
+]
+],
+"GetEndAnimationFrame": [
+[
+"Utility",
+"0x3a0",
+"0x2c00484",
+"impl"
+]
+],
+"GetTotalEndAnimationFrame": [
+[
+"Utility",
+"0x3a8",
+"0x2c00688",
+"impl"
+]
+],
+"GetAnimationLayerFrameRange": [
+[
+"Utility",
+"0x3b0",
+"0x2c00950",
+"impl"
+]
+],
+"RunAnimationRecording": [
+[
+"Utility",
+"0x3b8",
+"0x2c00d94",
+"impl"
+]
+],
+"MoveAnimationFrame": [
+[
+"Utility",
+"0x3c0",
+"0x2c00fa8",
+"impl"
+]
+],
+"CopyFromFirstClothCache": [
+[
+"Utility",
+"0x3c8",
+"0x2c011b4",
+"impl"
+]
+],
+"GetSchematicRender": [
+[
+"Utility",
+"0x3f0",
+"0x2c01bb0",
+"impl"
+]
+],
+"RegisterPythonScript": [
+[
+"Utility",
+"0x400",
+"0x2c01ed0",
+"impl"
+]
+],
+"RegisterPythonScriptW": [
+[
+"Utility",
+"0x408",
+"0x2c0214c",
+"impl"
+]
+],
+"RegisterPythonScriptFolder": [
+[
+"Utility",
+"0x410",
+"0x2c023c8",
+"impl"
+]
+],
+"RegisterPythonScriptFolderW": [
+[
+"Utility",
+"0x418",
+"0x2c02644",
+"impl"
+]
+],
+"SetCamViewPoint": [
+[
+"Utility",
+"0x420",
+"0x2c028c0",
+"impl"
+]
+],
+"AddLineToCategory": [
+[
+"Utility",
+"0x440",
+"0x2c034c0",
+"impl"
+]
+],
+"AddStyleToCategory": [
+[
+"Utility",
+"0x448",
+"0x2c0370c",
+"impl"
+]
+],
+"AddBlockTypeToStyle": [
+[
+"Utility",
+"0x450",
+"0x2c03984",
+"impl"
+]
+],
+"SetSchematicSilhouetteLineWidth": [
+[
+"Utility",
+"0x460",
+"0x2c03e20",
+"impl"
+]
+],
+"SetSchematicSeamLineWidth": [
+[
+"Utility",
+"0x468",
+"0x2c040b8",
+"impl"
+]
+],
+"SetSchematicInternalLineWidth": [
+[
+"Utility",
+"0x470",
+"0x2c04350",
+"impl"
+]
+],
+"SetSchematicTopstitchLineScalePercent": [
+[
+"Utility",
+"0x478",
+"0x2c045e8",
+"impl"
+]
+],
+"SetSchematicBrightness": [
+[
+"Utility",
+"0x480",
+"0x2c048f4",
+"impl"
+]
+],
+"SetShowSchematicSilhouetteLine": [
+[
+"Utility",
+"0x488",
+"0x2c04b8c",
+"impl"
+]
+],
+"SetShowSchematicSeamLine": [
+[
+"Utility",
+"0x490",
+"0x2c04e18",
+"impl"
+]
+],
+"SetShowSchematicInternalLine": [
+[
+"Utility",
+"0x498",
+"0x2c050a4",
+"impl"
+]
+],
+"SetShowSchematicTopstitchLine": [
+[
+"Utility",
+"0x4a0",
+"0x2c05330",
+"impl"
+]
+],
+"SetSchematicClothRenderType": [
+[
+"Utility",
+"0x4a8",
+"0x2c055bc",
+"impl"
+]
+],
+"SetSchematicClothColor": [
+[
+"Utility",
+"0x4b8",
+"0x2c05b8c",
+"impl"
+]
+],
+"SetQualityRender": [
+[
+"Utility",
+"0x4c0",
+"0x2c05ecc",
+"impl"
+]
+],
+"GetQualityRenderStatus": [
+[
+"Utility",
+"0x4c8",
+"0x2c060d8",
+"impl"
+]
+],
+"BakeUVTexture": [
+[
+"Utility",
+"0x4d0",
+"0x2c0626c",
+"impl"
+]
+],
+"BakeUVTextureW": [
+[
+"Utility",
+"0x4d8",
+"0x2c06624",
+"impl"
+]
+],
+"UVPacking": [
+[
+"Utility",
+"0x4e0",
+"0x2c069dc",
+"impl"
+]
+],
+"ResetUVTo2DArrangement": [
+[
+"Utility",
+"0x4e8",
+"0x2c06bdc",
+"impl"
+]
+],
+"Refresh3DWindow": [
+[
+"Utility",
+"0x4f8",
+"0x2c0715c",
+"impl"
+]
+],
+"Set3DGarmentRenderingStyle": [
+[
+"Utility",
+"0x540",
+"0x2c08b30",
+"impl"
+]
+],
+"Get3DGarmentRenderingStyle": [
+[
+"Utility",
+"0x548",
+"0x2c08de8",
+"impl"
+]
+],
+"GetTotalGraphicItemQuantity": [
+[
+"Utility",
+"0x550",
+"0x2c08e20",
+"impl"
+]
+],
+"GetGraphicStyleCount": [
+[
+"Utility",
+"0x558",
+"0x2c0901c",
+"impl"
+]
+],
+"GetGraphicStylePosition": [
+[
+"Utility",
+"0x560",
+"0x2c09220",
+"impl"
+],
+[
+"Utility",
+"0x568",
+"0x2c09380",
+"impl"
+]
+],
+"GetGraphicStyleName": [
+[
+"Utility",
+"0x570",
+"0x2c09e40",
+"impl"
+]
+],
+"SetGraphicStyleLocked": [
+[
+"Utility",
+"0x578",
+"0x2c0a08c",
+"impl"
+]
+],
+"IsGraphicStyleLocked": [
+[
+"Utility",
+"0x580",
+"0x2c0a2bc",
+"impl"
+]
+],
+"SetGraphicInstanceLocked": [
+[
+"Utility",
+"0x588",
+"0x2c0a514",
+"impl"
+]
+],
+"IsGraphicInstanceLocked": [
+[
+"Utility",
+"0x590",
+"0x2c0a958",
+"impl"
+]
+],
+"GetGraphicStyleDimensions": [
+[
+"Utility",
+"0x598",
+"0x2c0adb4",
+"impl"
+]
+],
+"SetGraphicStyleName": [
+[
+"Utility",
+"0x5a0",
+"0x2c0afdc",
+"impl"
+]
+],
+"SetGraphicStyleDimensions": [
+[
+"Utility",
+"0x5a8",
+"0x2c0b228",
+"impl"
+],
+[
+"Utility",
+"0x5b0",
+"0x2c0b44c",
+"impl"
+]
+],
+"SetGraphicStyleWidth": [
+[
+"Utility",
+"0x5b8",
+"0x2c0b918",
+"impl"
+]
+],
+"SetGraphicStyleHeight": [
+[
+"Utility",
+"0x5c0",
+"0x2c0bb3c",
+"impl"
+]
+],
+"GetGraphicStylePatternPieceIndices": [
+[
+"Utility",
+"0x5c8",
+"0x2c0bd60",
+"impl"
+],
+[
+"Utility",
+"0x5d0",
+"0x2c0c308",
+"impl"
+]
+],
+"GetGraphicStyleDimensionsOnPattern": [
+[
+"Utility",
+"0x5d8",
+"0x2c0c540",
+"impl"
+]
+],
+"SetGraphicStylePositionOnPattern": [
+[
+"Utility",
+"0x5e0",
+"0x2c0c784",
+"impl"
+]
+],
+"SetGraphicStyleDimensionsOnPattern": [
+[
+"Utility",
+"0x5e8",
+"0x2c0c9cc",
+"impl"
+]
+],
+"GetGraphicStylePlacementPoints": [
+[
+"Utility",
+"0x5f0",
+"0x2c0cc1c",
+"impl"
+]
+],
+"RepositionGraphicByAnchor": [
+[
+"Utility",
+"0x5f8",
+"0x2c0ce7c",
+"impl"
+]
+],
+"UpdateCloStyleForPlugIn": [
+[
+"Utility",
+"0x600",
+"0x2c0d0fc",
+"impl"
+],
+[
+"Utility",
+"0x608",
+"0x2c0d23c",
+"impl"
+]
+],
+"GetStyleSheetCodeForWidget": [
+[
+"Utility",
+"0x610",
+"0x2c0d450",
+"impl"
+]
+],
+"GetStyleSheetCodeForWidgetW": [
+[
+"Utility",
+"0x618",
+"0x2c0d6a0",
+"impl"
+]
+],
+"CurrentlyThemeInCLO": [
+[
+"Utility",
+"0x620",
+"0x2c0d8ec",
+"impl"
+]
+],
+"SetCropBackground": [
+[
+"Utility",
+"0x628",
+"0x2c0daf0",
+"impl"
+]
+],
+"GetButtonHeadStyleListWithIndex": [
+[
+"Utility",
+"0x650",
+"0x2c0e098",
+"impl"
+]
+],
+"GetTrimStyleListWithIndex": [
+[
+"Utility",
+"0x658",
+"0x2c0e56c",
+"impl"
+]
+],
+"GetGraphicStyleListWithIndex": [
+[
+"Utility",
+"0x660",
+"0x2c0ea48",
+"impl"
+]
+],
+"OpenButtonHeadStyleFileByIndex": [
+[
+"Utility",
+"0x668",
+"0x2c0ef24",
+"impl"
+]
+],
+"OpenGraphicStyleFileByIndex": [
+[
+"Utility",
+"0x670",
+"0x2c0f194",
+"impl"
+]
+],
+"OpenTrimStyleFileByIndex": [
+[
+"Utility",
+"0x678",
+"0x2c0f404",
+"impl"
+]
+],
+"AddGraphicStyleFromImageFile": [
+[
+"Utility",
+"0x680",
+"0x2c0f60c",
+"impl"
+]
+],
+"SetRenderImageVideoProperties": [
+[
+"Utility",
+"0x688",
+"0x2c0f910",
+"impl"
+]
+],
+"GetRenderImageVideoProperties": [
+[
+"Utility",
+"0x690",
+"0x2c0fa30",
+"impl"
+]
+],
+"SetRenderingProperties": [
+[
+"Utility",
+"0x698",
+"0x2c0fbe8",
+"impl"
+]
+],
+"GetRenderingProperties": [
+[
+"Utility",
+"0x6a0",
+"0x2c0fd08",
+"impl"
+]
+],
+"SetZoomView": [
+[
+"Utility",
+"0x6a8",
+"0x2c0fec4",
+"impl"
+]
+],
+"SetViewPoint": [
+[
+"Utility",
+"0x6b0",
+"0x2c10060",
+"impl"
+]
+],
+"GetViewPoint": [
+[
+"Utility",
+"0x6b8",
+"0x2c10178",
+"impl"
+]
+],
+"ReDrape3DArrangement": [
+[
+"Utility",
+"0x6c0",
+"0x2c10290",
+"impl"
+]
+],
+"SetAPF": [
+[
+"Utility",
+"0x6c8",
+"0x2c10680",
+"impl"
+]
+],
+"SetGraphicBaseColorMapTexture": [
+[
+"Utility",
+"0x6d8",
+"0x2c10c24",
+"impl"
+]
+],
+"SetGraphicNormalMapTexture": [
+[
+"Utility",
+"0x6e8",
+"0x2c111f0",
+"impl"
+],
+[
+"Utility",
+"0x758",
+"0x2c129a8",
+"impl"
+]
+],
+"SetGraphicDisplacementMapTexture": [
+[
+"Utility",
+"0x6f0",
+"0x2c11388",
+"impl"
+],
+[
+"Utility",
+"0x760",
+"0x2c12b50",
+"impl"
+]
+],
+"SetGraphicOpacityMapTexture": [
+[
+"Utility",
+"0x6f8",
+"0x2c11524",
+"impl"
+],
+[
+"Utility",
+"0x768",
+"0x2c12cf8",
+"impl"
+]
+],
+"SetGraphicRoughnessMapTexture": [
+[
+"Utility",
+"0x700",
+"0x2c116c0",
+"impl"
+],
+[
+"Utility",
+"0x770",
+"0x2c12e98",
+"impl"
+]
+],
+"SetGraphicMetalnessMapTexture": [
+[
+"Utility",
+"0x708",
+"0x2c11860",
+"impl"
+],
+[
+"Utility",
+"0x778",
+"0x2c13040",
+"impl"
+]
+],
+"SetBaseTextureMapImageDesaturation": [
+[
+"Utility",
+"0x710",
+"0x2c11a00",
+"impl"
+]
+],
+"AutoGenerateGraphicNormalMap": [
+[
+"Utility",
+"0x718",
+"0x2c11da4",
+"impl"
+]
+],
+"DeleteGraphicNormalMap": [
+[
+"Utility",
+"0x720",
+"0x2c11f5c",
+"impl"
+]
+],
+"AutoGenerateGraphicOpacityMap": [
+[
+"Utility",
+"0x728",
+"0x2c120a8",
+"impl"
+]
+],
+"DeleteGraphicOpacityMap": [
+[
+"Utility",
+"0x730",
+"0x2c12260",
+"impl"
+]
+],
+"AutoGenerateGraphicRoughnessMap": [
+[
+"Utility",
+"0x738",
+"0x2c123a8",
+"impl"
+]
+],
+"DeleteGraphicRoughnessMap": [
+[
+"Utility",
+"0x740",
+"0x2c12560",
+"impl"
+]
+],
+"AutoGenerateGraphicDisplacementMap": [
+[
+"Utility",
+"0x748",
+"0x2c126a8",
+"impl"
+]
+],
+"DeleteGraphicDisplacementMap": [
+[
+"Utility",
+"0x750",
+"0x2c12860",
+"impl"
+]
+],
+"GetGraphicNormalMapTexture": [
+[
+"Utility",
+"0x780",
+"0x2c131e8",
+"impl"
+],
+[
+"Utility",
+"0x7a8",
+"0x2c13814",
+"impl"
+]
+],
+"GetGraphicDisplacementMapTexture": [
+[
+"Utility",
+"0x788",
+"0x2c13324",
+"impl"
+],
+[
+"Utility",
+"0x7b0",
+"0x2c13968",
+"impl"
+]
+],
+"GetGraphicOpacityMapTexture": [
+[
+"Utility",
+"0x790",
+"0x2c13460",
+"impl"
+],
+[
+"Utility",
+"0x7b8",
+"0x2c13ab8",
+"impl"
+]
+],
+"GetGraphicRoughnessMapTexture": [
+[
+"Utility",
+"0x798",
+"0x2c1359c",
+"impl"
+],
+[
+"Utility",
+"0x7c0",
+"0x2c13c0c",
+"impl"
+]
+],
+"GetGraphicMetalnessMapTexture": [
+[
+"Utility",
+"0x7a0",
+"0x2c136d8",
+"impl"
+],
+[
+"Utility",
+"0x7c8",
+"0x2c13d5c",
+"impl"
+]
+],
+"GetGraphicStyleColor": [
+[
+"Utility",
+"0x7d0",
+"0x2c13eac",
+"impl"
+],
+[
+"Utility",
+"0x820",
+"0x2c16b10",
+"impl"
+]
+],
+"SetGraphicStyleColor": [
+[
+"Utility",
+"0x7d8",
+"0x2c14074",
+"impl"
+],
+[
+"Utility",
+"0x7e0",
+"0x2c14278",
+"impl"
+],
+[
+"Utility",
+"0x7e8",
+"0x2c14464",
+"impl"
+],
+[
+"Utility",
+"0x830",
+"0x2c170d8",
+"impl"
+],
+[
+"Utility",
+"0x840",
+"0x2c1778c",
+"impl"
+]
+],
+"AddPinsForFabricValidation": [
+[
+"Utility",
+"0x800",
+"0x2c153f4",
+"impl"
+]
+],
+"UpdatePropertyWindow": [
+[
+"Utility",
+"0x808",
+"0x2c16214",
+"impl"
+]
+],
+"FitAllUV": [
+[
+"Utility",
+"0x810",
+"0x2c16410",
+"impl"
+]
+],
+"DeleteAvatar": [
+[
+"Utility",
+"0x818",
+"0x2c16734",
+"impl"
+]
+],
+"GetButtonHeadStyleColor": [
+[
+"Utility",
+"0x848",
+"0x2c17d28",
+"impl"
+]
+],
+"SetButtonHeadStyleColor": [
+[
+"Utility",
+"0x858",
+"0x2c1830c",
+"impl"
+]
+],
+"GetButtonHoleStyleColor": [
+[
+"Utility",
+"0x868",
+"0x2c189d4",
+"impl"
+]
+],
+"SetButtonHoleStyleColor": [
+[
+"Utility",
+"0x878",
+"0x2c18f9c",
+"impl"
+]
+],
+"GetTrimStyleColor": [
+[
+"Utility",
+"0x888",
+"0x2c19650",
+"impl"
+]
+],
+"SetTrimStyleColor": [
+[
+"Utility",
+"0x898",
+"0x2c19c2c",
+"impl"
+],
+[
+"Utility",
+"0x8a0",
+"0x2c19f94",
+"impl"
+],
+[
+"Utility",
+"0x8b0",
+"0x2c1a8a0",
+"impl"
+]
+],
+"GetTopStitchOpacity": [
+[
+"Utility",
+"0x8b8",
+"0x2c1ae4c",
+"impl"
+]
+],
+"SetTopStitchOpacity": [
+[
+"Utility",
+"0x8c8",
+"0x2c1b278",
+"impl"
+]
+],
+"GetTopStitchColor": [
+[
+"Utility",
+"0x8d8",
+"0x2c1b798",
+"impl"
+]
+],
+"SetTopStitchColor": [
+[
+"Utility",
+"0x8e8",
+"0x2c1bcc4",
+"impl"
+],
+[
+"Utility",
+"0x8f0",
+"0x2c1c308",
+"impl"
+],
+[
+"Utility",
+"0x900",
+"0x2c1d358",
+"impl"
+]
+],
+"SetGraphicStyleToGraphic": [
+[
+"Utility",
+"0x908",
+"0x2c1dd68",
+"impl"
+]
+],
+"GetSimulationQuality": [
+[
+"Utility",
+"0x918",
+"0x2c1e09c",
+"impl"
+]
+],
+"CheckZPRJForUnsavedChanges": [
+[
+"Utility",
+"0x920",
+"0x2c1e334",
+"impl"
+]
+],
+"SetAvatarOpacityMapByIndex": [
+[
+"Utility",
+"0x928",
+"0x2c1e5c4",
+"impl"
+]
+],
+"SetAvatarOpacityMap": [
+[
+"Utility",
+"0x930",
+"0x2c1f4bc",
+"impl"
+]
+],
+"GetAvatarOpacityMaps": [
+[
+"Utility",
+"0x938",
+"0x2c2010c",
+"impl"
+]
+],
+"SetTrimDisplaySettings": [
+[
+"Utility",
+"0x940",
+"0x2c20a40",
+"impl"
+]
+],
+"SetViewControlDefaults": [
+[
+"Utility",
+"0x948",
+"0x2c20fec",
+"impl"
+]
+],
+"SetFormat3DBackground": [
+[
+"Utility",
+"0x950",
+"0x2c217c4",
+"impl"
+]
+],
+"SetGarmentDisplayProperties": [
+[
+"Utility",
+"0x958",
+"0x2c21a24",
+"impl"
+]
+],
+"SetEnvironmentDisplayProperties": [
+[
+"Utility",
+"0x960",
+"0x2c22a30",
+"impl"
+]
+],
+"SetShowHideColorOptions": [
+[
+"Utility",
+"0x968",
+"0x2c231c0",
+"impl"
+]
+],
+"SetAvatarTexureMap": [
+[
+"Utility",
+"0x970",
+"0x2c23530",
+"impl"
+]
+],
+"GetAvatarTexureMap": [
+[
+"Utility",
+"0x978",
+"0x2c24190",
+"impl"
+]
+],
+"AlignAvatarsAndGarmentToCenter": [
+[
+"Utility",
+"0x980",
+"0x2c25080",
+"impl"
+]
+],
+"SetAvatarActivation": [
+[
+"Utility",
+"0x990",
+"0x2c258c8",
+"impl"
+]
+],
+"GetTrimStyleCount": [
+[
+"Utility",
+"0x9a8",
+"0x2c26ed8",
+"impl"
+]
+],
+"GetTopStitchCount": [
+[
+"Utility",
+"0x9b0",
+"0x2c27128",
+"impl"
+]
+],
+"GetTrimStyleIndex": [
+[
+"Utility",
+"0x9b8",
+"0x2c273c0",
+"impl"
+]
+],
+"GetTopStitchIndex": [
+[
+"Utility",
+"0x9c0",
+"0x2c276f4",
+"impl"
+]
+],
+"GetTrimStyleName": [
+[
+"Utility",
+"0x9c8",
+"0x2c279ec",
+"impl"
+]
+],
+"ConvertTrimsToButtons": [
+[
+"Utility",
+"0x9d0",
+"0x2c27c28",
+"impl"
+]
+],
+"CreateButtonholesForButtonHeads": [
+[
+"Utility",
+"0x9d8",
+"0x2c280b0",
+"impl"
+]
+],
+"FastenButtons": [
+[
+"Utility",
+"0x9e0",
+"0x2c28d08",
+"impl"
+]
+],
+"UnfastenAllButtons": [
+[
+"Utility",
+"0x9e8",
+"0x2c29450",
+"impl"
+]
+],
+"GetButtonPairInfoAsJson": [
+[
+"Utility",
+"0x9f0",
+"0x2c299c8",
+"impl"
+]
+],
+"GetTopStitchName": [
+[
+"Utility",
+"0x9f8",
+"0x2c2bf30",
+"impl"
+]
+],
+"RegisterWidget": [
+[
+"Utility",
+"0xa00",
+"0x2c2c168",
+"impl"
+]
+],
+"DeleteWidgets": [
+[
+"Utility",
+"0xa08",
+"0x2c2c34c",
+"impl"
+]
+],
+"ResetWidgetRegistry": [
+[
+"Utility",
+"0xa10",
+"0x2c2c490",
+"impl"
+]
+],
+"GetUserHeadQuarterId": [
+[
+"Utility",
+"0xa18",
+"0x2c2c5bc",
+"impl"
+]
+],
+"GetUserHeadQuarterIdW": [
+[
+"Utility",
+"0xa20",
+"0x2c2c794",
+"impl"
+]
+],
+"SetWindControllerSettings": [
+[
+"Utility",
+"0xa28",
+"0x2c2c96c",
+"impl"
+]
+],
+"GetWindControllerSettings": [
+[
+"Utility",
+"0xa30",
+"0x2c2ce04",
+"impl"
+]
+],
+"LoadCustomViewIn3DWindow": [
+[
+"Utility",
+"0xa38",
+"0x2c2d1d8",
+"impl"
+]
+],
+"SetZipperStyleName": [
+[
+"Utility",
+"0xa48",
+"0x2c2d8a8",
+"impl"
+]
+],
+"GetZipperStyleName": [
+[
+"Utility",
+"0xa50",
+"0x2c2dae8",
+"impl"
+]
+],
+"SetZipperStyleFunctionType": [
+[
+"Utility",
+"0xa58",
+"0x2c2dd24",
+"impl"
+]
+],
+"GetZipperStyleFunctionType": [
+[
+"Utility",
+"0xa60",
+"0x2c2df5c",
+"impl"
+]
+],
+"SetZipperStyleAssetType": [
+[
+"Utility",
+"0xa68",
+"0x2c2e194",
+"impl"
+]
+],
+"GetZipperStyleAssetType": [
+[
+"Utility",
+"0xa70",
+"0x2c2e3ac",
+"impl"
+]
+],
+"SetZipperStyleTeethType": [
+[
+"Utility",
+"0xa78",
+"0x2c2e5c0",
+"impl"
+]
+],
+"GetZipperStyleTeethType": [
+[
+"Utility",
+"0xa80",
+"0x2c2ebb8",
+"impl"
+]
+],
+"SetZipperSliderStyle": [
+[
+"Utility",
+"0xa88",
+"0x2c2edcc",
+"impl"
+]
+],
+"SetZipperPullerStyle": [
+[
+"Utility",
+"0xa90",
+"0x2c2f2a8",
+"impl"
+]
+],
+"SetZipperTopStopperStyle": [
+[
+"Utility",
+"0xa98",
+"0x2c2f6f4",
+"impl"
+]
+],
+"SetZipperBottomStopperStyle": [
+[
+"Utility",
+"0xaa0",
+"0x2c2fb40",
+"impl"
+]
+],
+"SetZipperStyleTeethWidth": [
+[
+"Utility",
+"0xaa8",
+"0x2c2ff8c",
+"impl"
+]
+],
+"GetZipperStyleTeethWidth": [
+[
+"Utility",
+"0xab0",
+"0x2c3021c",
+"impl"
+]
+],
+"SetZipperStyleWeight": [
+[
+"Utility",
+"0xab8",
+"0x2c30438",
+"impl"
+]
+],
+"GetZipperStyleWeight": [
+[
+"Utility",
+"0xac0",
+"0x2c30a20",
+"impl"
+]
+],
+"SetZipperStyleTapeThickness": [
+[
+"Utility",
+"0xac8",
+"0x2c30c3c",
+"impl"
+]
+],
+"GetZipperStyleTapeThickness": [
+[
+"Utility",
+"0xad0",
+"0x2c31240",
+"impl"
+]
+],
+"SetAvatarSmooth": [
+[
+"Utility",
+"0xad8",
+"0x2c3145c",
+"impl"
+]
+],
+"GetAvatarSubdivisionLevel": [
+[
+"Utility",
+"0xae0",
+"0x2c31ba0",
+"impl"
+]
+],
+"SetAvatarProperties": [
+[
+"Utility",
+"0xae8",
+"0x2c321dc",
+"impl"
+]
+],
+"GetAvatarProperties": [
+[
+"Utility",
+"0xaf0",
+"0x2c32a74",
+"impl"
+]
+],
+"SetAvatarSoftBodyStiffness": [
+[
+"Utility",
+"0xaf8",
+"0x2c3343c",
+"impl"
+]
+],
+"GetAvatarSoftBodyStiffness": [
+[
+"Utility",
+"0xb00",
+"0x2c33bc4",
+"impl"
+]
+],
+"SetPatternSnapShotImageOption": [
+[
+"Utility",
+"0xb08",
+"0x2c341fc",
+"impl"
+]
+],
+"GetPatternSnapShotImageOption": [
+[
+"Utility",
+"0xb10",
+"0x2c34488",
+"impl"
+]
+],
+"SetPatternSnapShotSizeOption": [
+[
+"Utility",
+"0xb18",
+"0x2c346fc",
+"impl"
+]
+],
+"GetPatternSnapShotSizeOption": [
+[
+"Utility",
+"0xb20",
+"0x2c34810",
+"impl"
+]
+],
+"SetPatternSnapShotLineOption": [
+[
+"Utility",
+"0xb28",
+"0x2c34a8c",
+"impl"
+]
+],
+"GetPatternSnapShotLineOption": [
+[
+"Utility",
+"0xb30",
+"0x2c35cf4",
+"impl"
+]
+],
+"SetPatternSnapShotInformationOption": [
+[
+"Utility",
+"0xb48",
+"0x2c3717c",
+"impl"
+]
+],
+"GetPatternSnapShotInformationOption": [
+[
+"Utility",
+"0xb50",
+"0x2c37e58",
+"impl"
+]
+],
+"SetTrimMaterialProperties": [
+[
+"Utility",
+"0xb58",
+"0x2c38b20",
+"impl"
+]
+],
+"GetTrimMaterialProperties": [
+[
+"Utility",
+"0xb60",
+"0x2c396e8",
+"impl"
+]
+],
+"SetNormalBlendingMethod": [
+[
+"Utility",
+"0xb68",
+"0x2c39f38",
+"impl"
+]
+],
+"GetNormalBlendingMethod": [
+[
+"Utility",
+"0xb70",
+"0x2c3a390",
+"impl"
+]
+],
+"SetTopStitchName": [
+[
+"Utility",
+"0xb78",
+"0x2c3a524",
+"impl"
+]
+],
+"SetTopStitchOffsetIndex": [
+[
+"Utility",
+"0xb80",
+"0x2c3a754",
+"impl"
+]
+],
+"SetTopStitchNumberOfLines": [
+[
+"Utility",
+"0xb88",
+"0x2c3a954",
+"impl"
+]
+],
+"SetTopStitchWidthValue": [
+[
+"Utility",
+"0xb90",
+"0x2c3ac50",
+"impl"
+]
+],
+"SetTopStitchDistanceValue": [
+[
+"Utility",
+"0xb98",
+"0x2c3af4c",
+"impl"
+]
+],
+"GetTopStitchOffsetIndex": [
+[
+"Utility",
+"0xba0",
+"0x2c3b248",
+"impl"
+]
+],
+"GetTopStitchNumberOfLines": [
+[
+"Utility",
+"0xba8",
+"0x2c3b458",
+"impl"
+]
+],
+"GetTopStitchOffsetValue": [
+[
+"Utility",
+"0xbb0",
+"0x2c3b760",
+"impl"
+]
+],
+"GetTopStitchWidthValue": [
+[
+"Utility",
+"0xbb8",
+"0x2c3b974",
+"impl"
+]
+],
+"GetTopStitchDistanceValue": [
+[
+"Utility",
+"0xbc0",
+"0x2c3bc7c",
+"impl"
+]
+],
+"SetWindActive": [
+[
+"Utility",
+"0xbc8",
+"0x2c3bf84",
+"impl"
+]
+],
+"GetWindActive": [
+[
+"Utility",
+"0xbd0",
+"0x2c3c378",
+"impl"
+]
+],
+"SetWindRotation": [
+[
+"Utility",
+"0xbd8",
+"0x2c3c6a0",
+"impl"
+]
+],
+"GetWindRotation": [
+[
+"Utility",
+"0xbe0",
+"0x2c3cab8",
+"impl"
+]
+],
+"SetWindPosition": [
+[
+"Utility",
+"0xbe8",
+"0x2c3ce68",
+"impl"
+]
+],
+"GetWindPosition": [
+[
+"Utility",
+"0xbf0",
+"0x2c3d27c",
+"impl"
+]
+],
+"CopyGraphicStyle": [
+[
+"Utility",
+"0xbf8",
+"0x2c3d62c",
+"impl"
+]
+],
+"UnlinkGraphicStyleAllColorways": [
+[
+"Utility",
+"0xc00",
+"0x2c3da94",
+"impl"
+]
+],
+"SetGraphicStyleBaseColorMapTextureDesaturation": [
+[
+"Utility",
+"0xc08",
+"0x2c3dd7c",
+"impl"
+]
+],
+"RemoveGraphicStyle": [
+[
+"Utility",
+"0xc18",
+"0x2c3e224",
+"impl"
+],
+[
+"Utility",
+"0xc20",
+"0x2c3e27c",
+"impl"
+]
+],
+"GenerateZippersFromObj": [
+[
+"Utility",
+"0xc28",
+"0x2c3e7bc",
+"impl"
+]
+],
+"SetMaterialTextureTransformations": [
+[
+"Utility",
+"0xc30",
+"0x2c40bbc",
+"impl"
+]
+],
+"GetMaterialTextureTransformations": [
+[
+"Utility",
+"0xc38",
+"0x2c40e80",
+"impl"
+]
+],
+"SetMaterialProperties": [
+[
+"Utility",
+"0xc40",
+"0x2c41050",
+"impl"
+]
+],
+"GetMaterialProperties": [
+[
+"Utility",
+"0xc48",
+"0x2c41b7c",
+"impl"
+]
+],
+"GetMaterialPropertiesAsJson": [
+[
+"Utility",
+"0xc50",
+"0x2c4203c",
+"impl"
+]
+],
+"GetObjectBrowserContext": [
+[
+"Utility",
+"0xc58",
+"0x2c42c84",
+"impl"
+]
+],
+"SetObjectBrowserContext": [
+[
+"Utility",
+"0xc60",
+"0x2c43104",
+"impl"
+]
+],
+"SetAssetShareRoot": [
+[
+"Utility",
+"0xc68",
+"0x1fd28",
+"STUB: ret"
+]
+],
+"GetAssetShareRoot": [
+[
+"Utility",
+"0xc70",
+"0xdc78ac",
+"STUB: strb wzr, [x8, #0x17]; strb wzr, [x8]; ret"
+]
+],
+"SetBasePath": [
+[
+"Utility",
+"0xc78",
+"0x1fd28",
+"STUB: ret"
+]
+],
+"GetBasePath": [
+[
+"Utility",
+"0xc80",
+"0xdc78ac",
+"STUB: strb wzr, [x8, #0x17]; strb wzr, [x8]; ret"
+]
+],
+"GetAvatarMeasurements": [
+[
+"Utility",
+"0xc88",
+"0x2c433ac",
+"impl"
+]
+],
+"DrawInternalLinesAroundGraphic": [
+[
+"Utility",
+"0xc90",
+"0x2c43eac",
+"impl"
+]
+],
+"PlaceTopstitchOnInternalLine": [
+[
+"Utility",
+"0xc98",
+"0x2c44be8",
+"impl"
+]
+],
+"PlaceGraphicOnInternalShape": [
+[
+"Utility",
+"0xca0",
+"0x2c44ff4",
+"impl"
+]
+],
+"GetIntersectionPoints": [
+[
+"Utility",
+"0xca8",
+"0x2c45720",
+"impl"
+]
+],
+"GetInternalShapeInformation": [
+[
+"Utility",
+"0xcb0",
+"0x2c459f0",
+"impl"
+]
+],
+"GetObjectBrowserItems": [
+[
+"Utility",
+"0xcb8",
+"0x2c46278",
+"impl"
+]
+]
+}

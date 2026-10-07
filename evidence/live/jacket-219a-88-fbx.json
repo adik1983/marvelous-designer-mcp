@@ -1,0 +1,273 @@
+{
+  "operation_id": "jacket-219a-88-fbx",
+  "arguments_hash": "f5853955c261ea7490860c40c22a1c8be9c09fb155605ca7285cc1b9fc34331e",
+  "document_id": "doc-b9afed033fa189352e21e2ea",
+  "expected_observation": "obs-ac170687dab56a077a44ddc1c9b09976",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-b9afed033fa189352e21e2ea",
+  "requested_observation": "obs-ac170687dab56a077a44ddc1c9b09976",
+  "status": "succeeded",
+  "created_at": 1791306068042,
+  "updated_at": 1791306068293,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "f5853955c261ea7490860c40c22a1c8be9c09fb155605ca7285cc1b9fc34331e",
+      "completed_at": 1791306068.271549,
+      "operation_id": "jacket-219a-88-fbx",
+      "result": {
+        "artifact": {
+          "bytes": 3365872,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/export/jacket.fbx",
+          "sha256": "90a4efe971add7842d53326306ff3143d0df371e269c33374a50e1e316476a05"
+        },
+        "artifacts": [
+          {
+            "bytes": 3365872,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/export/jacket.fbx",
+            "sha256": "90a4efe971add7842d53326306ff3143d0df371e269c33374a50e1e316476a05"
+          }
+        ],
+        "companion_files": 0,
+        "content_summary": {
+          "bounds_file_units": {
+            "x": [
+              -542.314208984375,
+              547.0607299804688
+            ],
+            "y": [
+              822.0628051757812,
+              1546.9251708984375
+            ],
+            "z": [
+              -166.50083923339844,
+              116.374267578125
+            ]
+          },
+          "fbx_version": 7700,
+          "geometry_nodes": 1,
+          "global_settings": {
+            "CoordAxis": 0,
+            "FrontAxis": 2,
+            "OriginalUnitScaleFactor": 1,
+            "UnitScaleFactor": 1,
+            "UpAxis": 1,
+            "UpAxisSign": 1
+          },
+          "parsed": true,
+          "polygon_count": 119235,
+          "polygon_vertex_index_count": 357705,
+          "vertex_count": 66074
+        },
+        "file_format": {
+          "encoding": "binary",
+          "fbx_version": 7700,
+          "format": "fbx",
+          "magic": "Kaydara FBX Binary"
+        },
+        "format": "fbx",
+        "resource_note": "Companion files are published at their staged relative layout; embedded absolute texture paths inside binary formats are not rewritten.",
+        "resource_paths_rewritten": false,
+        "returned_files": [
+          "jacket.fbx"
+        ],
+        "scale": 1,
+        "source_options": {
+          "bClothUnifiedUVCoordinates": true,
+          "bCreateUnifiedTexture": false,
+          "bExportAvatar": false,
+          "bExportFabric": true,
+          "bExportGarment": true,
+          "bIncludeHiddenObject": false,
+          "bSingleObject": true,
+          "bThin": true,
+          "bUnifiedUVCoordinates": true,
+          "scale": 1,
+          "weldType": "fully_welded"
+        },
+        "texture_bake_maps_requested": null,
+        "texture_bake_requested": false,
+        "units": "native export scale; FBX UnitScaleFactor reported when parsed; independent unit audit required"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "file_verified",
+        "checks": [
+          "native_returned_file_list_within_staging",
+          "format_magic_bytes",
+          "artifact_size_and_sha256",
+          "fbx_binary_geometry_vertices_and_polygons_parsed"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "axis/unit conventions in the target engine",
+          "texture and material fidelity",
+          "garment quality"
+        ]
+      },
+      "before": {
+        "document_id": "doc-b9afed033fa189352e21e2ea",
+        "observation_id": "obs-ac170687dab56a077a44ddc1c9b09976",
+        "project_name": "jacket-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/jacket-master.zprj",
+        "pattern_count": 11,
+        "sewing_count": 29,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 1
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 1
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 1
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 1
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 1
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 1
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+            "fabric_index": 1
+          },
+          {
+            "index": 10,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "01402574-ca1d-4918-96fb-d1643c675b0d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-b9afed033fa189352e21e2ea",
+        "observation_id": "obs-ac170687dab56a077a44ddc1c9b09976",
+        "project_name": "jacket-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/jacket-master.zprj",
+        "pattern_count": 11,
+        "sewing_count": 29,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 1
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 1
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 1
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 1
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 1
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 1
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+            "fabric_index": 1
+          },
+          {
+            "index": 10,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "01402574-ca1d-4918-96fb-d1643c675b0d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791306068099,
+  "command_kinds": [
+    "export.fbx"
+  ],
+  "step_count": 1
+}

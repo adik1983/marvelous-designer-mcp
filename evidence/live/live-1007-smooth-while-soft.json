@@ -1,0 +1,163 @@
+{
+ "operation_id": "live-1007-smooth-while-soft",
+ "arguments_hash": "b9e9397522ada9db8d0762f1a1d628e8ca4a67e464d693dc58b469e53c4d2415",
+ "document_id": "doc-88c1d097e588f2830b7f5d03",
+ "expected_observation": "obs-260f2d6398ed89f4d83e5029abcb73b6",
+ "timeout_ms": 45000,
+ "requested_document_id": "doc-88c1d097e588f2830b7f5d03",
+ "requested_observation": "obs-260f2d6398ed89f4d83e5029abcb73b6",
+ "status": "failed",
+ "created_at": 1791325174156,
+ "updated_at": 1791325174220,
+ "cancel_requested": false,
+ "results": [
+  {
+   "arguments_hash": "b9e9397522ada9db8d0762f1a1d628e8ca4a67e464d693dc58b469e53c4d2415",
+   "before": {
+    "current_colorway_fabric_count": 1,
+    "document_id": "doc-88c1d097e588f2830b7f5d03",
+    "fabric_count": 1,
+    "fabric_index_scope": "global_object_browser",
+    "fabrics": [
+     {
+      "index": 0,
+      "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+      "name": "FABRIC 1"
+     }
+    ],
+    "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+    "mutation_epoch": 6,
+    "native_scene": {
+     "arrangement": {
+      "available": true,
+      "data": [
+       {
+        "index": 0,
+        "native": {
+         "ArrangementName": "Arrangement Point",
+         "ArrangementOffsetX": "50",
+         "ArrangementOffsetY": "50",
+         "ArrangementOffsetZ": "50",
+         "ArrangementOrientation": "180",
+         "ArrangementType": "Curved"
+        }
+       }
+      ]
+     },
+     "avatars": {
+      "available": true,
+      "data": [
+       {
+        "index": 0,
+        "name": "",
+        "properties": {
+         "DivideMesh": "0",
+         "KineticFriction": "0.050000",
+         "SkinOffsetMM": "3.000000",
+         "SoftBodySimulation": "1",
+         "StaticFriction": "0.800000"
+        },
+        "soft_body_stiffness": 5000,
+        "subdivision_level": 1,
+        "visible": true
+       }
+      ]
+     },
+     "cloth_positions": {
+      "available": false,
+      "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+     },
+     "fabric_textures": {
+      "available": true,
+      "content_complete": true,
+      "data": [
+       {
+        "colorway_scope": "current",
+        "index": 0,
+        "maps": {
+         "base_color": {
+          "assigned": false,
+          "content_available": true
+         },
+         "displacement": {
+          "assigned": false,
+          "content_available": true
+         },
+         "metalness": {
+          "assigned": false,
+          "content_available": true
+         },
+         "normal": {
+          "assigned": false,
+          "content_available": true
+         },
+         "opacity": {
+          "assigned": false,
+          "content_available": true
+         },
+         "roughness": {
+          "assigned": false,
+          "content_available": true
+         }
+        }
+       }
+      ]
+     }
+    },
+    "observation_id": "obs-260f2d6398ed89f4d83e5029abcb73b6",
+    "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded; mutation_epoch changes with every native mutation run through this bridge, so 3D/UV/material/trim edits also invalidate older observation_ids",
+    "pattern_count": 1,
+    "patterns": [
+     {
+      "bounds_native": {
+       "Height": "300.000000",
+       "Width": "300.000000"
+      },
+      "fabric_index": 0,
+      "geometry_sha256": "ba2c51f9526cb20ecb144610b8c4c363b1ad0483070424eb9ad0b6969cdb193e",
+      "geometry_signature": "5d96157f99e656fe0ba2400e36fb6bb05156d79ae9e1617b666b08a97b4a34c7",
+      "index": 0,
+      "name": "ButtonProbe",
+      "native_uuid": "f9a783fa-e6f2-416b-b01b-e6d429e1021d",
+      "particle_distance_mm": 20,
+      "sewing_groups": []
+     }
+    ],
+    "project_name": "recovery-before-convert-t",
+    "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/recovery-before-convert-t.zprj",
+    "sewing_count": 0
+   },
+   "completed_at": 1791325174.217128,
+   "error": {
+    "code": "precondition_failed",
+    "details": {
+     "avatar_index": 0,
+     "level": 2,
+     "soft_body_simulation": true
+    },
+    "message": "Divide Mesh (avatar smoothing) cannot be turned on while soft body simulation is on: MD ignores SetAvatarSmooth in that state. Turn soft body off first (action soft_body_stiffness with stiffness 0)."
+   },
+   "operation_id": "live-1007-smooth-while-soft",
+   "schema_version": "1",
+   "status": "failed",
+   "verification": {
+    "checks": [],
+    "level": "not_verified"
+   }
+  }
+ ],
+ "dispatched_at": 1791325174201,
+ "error": {
+  "code": "precondition_failed",
+  "details": {
+   "avatar_index": 0,
+   "level": 2,
+   "soft_body_simulation": true
+  },
+  "message": "Divide Mesh (avatar smoothing) cannot be turned on while soft body simulation is on: MD ignores SetAvatarSmooth in that state. Turn soft body off first (action soft_body_stiffness with stiffness 0)."
+ },
+ "command_kinds": [
+  "avatar.manage"
+ ],
+ "step_count": 1
+}

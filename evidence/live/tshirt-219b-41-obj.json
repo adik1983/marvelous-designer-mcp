@@ -1,0 +1,168 @@
+{
+  "operation_id": "tshirt-219b-41-obj",
+  "arguments_hash": "759a9abc6d132d7c974b8a56cb5daf6db0f3cc125dfafb5e152d29b2b78517e9",
+  "document_id": "doc-a912829778ad7741936c1199",
+  "expected_observation": "obs-63d846feb64c20d6b31983fd824c937d",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-a912829778ad7741936c1199",
+  "requested_observation": "obs-63d846feb64c20d6b31983fd824c937d",
+  "status": "succeeded",
+  "created_at": 1791303868765,
+  "updated_at": 1791303869430,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "759a9abc6d132d7c974b8a56cb5daf6db0f3cc125dfafb5e152d29b2b78517e9",
+      "completed_at": 1791303869.3277571,
+      "operation_id": "tshirt-219b-41-obj",
+      "result": {
+        "artifacts": [
+          {
+            "bytes": 737,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/tshirt.mtl",
+            "sha256": "6051cbcc72e3e899caff5ee49bc50ae64993b5480e7768da5c2311fbbc1fbb22"
+          },
+          {
+            "bytes": 13276419,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/tshirt.obj",
+            "sha256": "dce968b9558d2d3c72ad2ebf291a635ceee603f4faf9068415311409acec7a84"
+          }
+        ],
+        "faces": 127345,
+        "requested_uv_mode": "experimental_garment_layout",
+        "resource_normalization": {
+          "files": [
+            {
+              "after_sha256": "6051cbcc72e3e899caff5ee49bc50ae64993b5480e7768da5c2311fbbc1fbb22",
+              "before_sha256": "6051cbcc72e3e899caff5ee49bc50ae64993b5480e7768da5c2311fbbc1fbb22",
+              "rewrites": [],
+              "source_relative": "tshirt.mtl"
+            },
+            {
+              "after_sha256": "dce968b9558d2d3c72ad2ebf291a635ceee603f4faf9068415311409acec7a84",
+              "before_sha256": "dce968b9558d2d3c72ad2ebf291a635ceee603f4faf9068415311409acec7a84",
+              "rewrites": [],
+              "source_relative": "tshirt.obj"
+            }
+          ],
+          "references_checked": 1,
+          "resource_count": 2,
+          "rewrite_count": 0,
+          "schema_version": "1",
+          "scope": "portable_confined_obj_mtl_resource_paths"
+        },
+        "scale": 1,
+        "source_options": {
+          "bClothUnifiedUVCoordinates": true,
+          "bCreateUnifiedTexture": false,
+          "bUnifiedUVCoordinates": true
+        },
+        "texture_bake_image_resolution_verified": false,
+        "texture_bake_margin_policy": "not_requested",
+        "texture_bake_output_maps_observed": [],
+        "texture_bake_requested": false,
+        "texture_size_requested": null,
+        "units": "native_obj_export_scale; independent unit audit required",
+        "uv_option_evidence": "ImportExportOption values passed to ExportOBJ only; experimental MD 2026 garment flag mapping; exported UV bounds and texture atlas not verified",
+        "uv_option_profile": {
+          "experimental": true,
+          "garment_flag_available": true,
+          "host": "MD 2026.1.149"
+        },
+        "uv_range_verified": false,
+        "vertices": 71882,
+        "weld": "fully_welded"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_obj_export_option_values_recorded",
+          "native_outputs_within_staging",
+          "obj_finite_vertices_and_nonempty_faces",
+          "confined_portable_obj_mtl_resource_references",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-a912829778ad7741936c1199",
+        "observation_id": "obs-63d846feb64c20d6b31983fd824c937d",
+        "project_name": "tshirt-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/tshirt-master.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-a912829778ad7741936c1199",
+        "observation_id": "obs-63d846feb64c20d6b31983fd824c937d",
+        "project_name": "tshirt-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/tshirt-master.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303868833,
+  "command_kinds": [
+    "export.obj"
+  ],
+  "step_count": 1
+}

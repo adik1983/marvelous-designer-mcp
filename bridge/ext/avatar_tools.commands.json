@@ -1,0 +1,121 @@
+[
+  {
+    "kind": "avatar.inspect",
+    "description": "Read-only avatar data. avatars: names, gender (0 male, 1 female, -1 unknown), texture paths for texture_types (default base_color; per type, not per avatar). measurements: CloApiAvatarMeasurement rows of one avatar. measure_links: (pattern, measure) pairs and patterns per measure, optionally filtered by avatar_index, measure_names or pattern_names; pattern_index + measure_name reads one edge attachment.",
+    "mutating": false,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "avatar.inspect"},
+        "action": {"type": "string", "enum": ["avatars", "measurements", "measure_links", "grading"], "description": "Allowed: avatars, measurements, measure_links, grading."},
+        "texture_types": {"type": "array", "items": {"type": "string", "enum": ["base_color", "metalness", "normal", "glossiness", "alpha", "displacement"], "description": "Allowed: base_color, metalness, normal, glossiness, alpha, displacement."}, "minItems": 1, "maxItems": 6, "uniqueItems": true, "description": "avatars: texture types to read."},
+        "avatar_index": {"type": "integer", "minimum": 0, "maximum": 99},
+        "measure_names": {"type": "array", "items": {"type": "string", "minLength": 1, "maxLength": 256}, "minItems": 1, "maxItems": 100},
+        "pattern_names": {"type": "array", "items": {"type": "string", "minLength": 1, "maxLength": 256}, "minItems": 1, "maxItems": 100},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "With graphic_index: full pattern list order (buttons/bindings included)."},
+        "measure_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "size_group_index": {"type": "integer", "minimum": 0, "maximum": 99},
+        "point_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "button_index": {"type": "integer", "minimum": 0, "maximum": 9999},
+        "buttonhole_index": {"type": "integer", "minimum": 0, "maximum": 9999},
+        "graphic_index": {"type": "integer", "minimum": 0, "maximum": 999}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "export_api.GetAvatarGenderList", "export_api.GetAvatarNameList", "export_api.GetAvatarCount",
+      "utility_api.GetAvatarTexureMap", "utility_api.GetAvatarMeasurements",
+      "pattern_api.GetAllPatternToAvatarMeasures", "pattern_api.GetPatternsAttachedToAvatarMeasures",
+      "pattern_api.GetPatternToAvatarMeasureByAvatar", "pattern_api.GetPatternToAvatarMeasureByMeasures",
+      "pattern_api.GetPatternToAvatarMeasureByPatterns", "pattern_api.GetPatternEdgeToAvatarMeasureAttachment",
+      "pattern_api.GetGradingSizeQuantityMix", "pattern_api.GetGradingSizeTotalQuantity",
+      "pattern_api.GetPatternPointGradingPositionOffsets", "pattern_api.GetButtonGradingPositionOffsets",
+      "pattern_api.GetButtonHoleGradingPositionOffsets", "pattern_api.GetGraphicGradingPositionOffsets",
+      "pattern_api.GetGraphicGradingScaleRatios", "ApiTypes.CloApiAvatarMeasurement"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "avatar.manage",
+    "description": "Avatar changes. delete (indices guarded by expected_names; recovery_path), activation (by name; no getter), export_avt/export_pose (under artifacts/), smooth (level 1..3; refused while soft body is on) and soft_body_stiffness (5000..10000, 0 disables; refused while Divide Mesh is on unless disable_divide_mesh=true): getter readback, texture_map (texture_type; verified by texture bytes), mesh_texture (Object Browser shape_name + body_part), opacity_map (optional body_part; no readback), import_measurement (.csv) / import_smp / import_avatar_measurement (.csv + .avt) (recovery_path; measurements compared), attach_measure / edge_measure (pattern outline line to a surface measure; attach=false detaches; edge attachment readback; MD runs the solver).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "avatar.manage"},
+        "action": {"type": "string", "enum": ["delete", "activation", "export_avt", "export_pose", "smooth", "soft_body_stiffness", "texture_map", "mesh_texture", "opacity_map", "import_measurement", "import_smp", "import_avatar_measurement", "attach_measure", "edge_measure"], "description": "Allowed: delete, activation, export_avt, export_pose, smooth, soft_body_stiffness, texture_map, mesh_texture, opacity_map, import_measurement, import_smp, import_avatar_measurement, attach_measure, edge_measure."},
+        "indices": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 99}, "minItems": 1, "maxItems": 100, "uniqueItems": true, "description": "delete."},
+        "expected_names": {"type": "array", "items": {"type": "string", "minLength": 1, "maxLength": 256}, "minItems": 1, "maxItems": 100, "description": "delete: current names at indices."},
+        "avatar_index": {"type": "integer", "minimum": 0, "maximum": 99},
+        "avatar_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "active": {"type": "boolean"},
+        "path": {"type": "string", "maxLength": 4096, "description": "Output (.avt/.pos under artifacts/) or input (image, .smp, measurement .csv)."},
+        "avatar_path": {"type": "string", "maxLength": 4096, "description": "import_avatar_measurement: .avt."},
+        "overwrite": {"type": "boolean"},
+        "level": {"type": "integer", "minimum": 1, "maximum": 3, "description": "smooth: maximum subdivision level."},
+        "stiffness": {"type": "number", "minimum": 0, "maximum": 10000, "description": "5000..10000, or 0 to disable soft body."},
+        "disable_divide_mesh": {"type": "boolean", "default": false, "description": "soft_body_stiffness only: MD ignores turning soft body on while Divide Mesh (avatar smoothing) is on. true = switch Divide Mesh off first (SetAvatarSmooth level 0); false (default) = refuse such a request with precondition_failed and change nothing."},
+        "texture_type": {"type": "string", "enum": ["base_color", "metalness", "normal", "glossiness", "alpha", "displacement"], "description": "Allowed: base_color, metalness, normal, glossiness, alpha, displacement."},
+        "shape_name": {"type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[A-Za-z0-9 _.-]+$", "description": "mesh_texture: avatar shape name (Object Browser); letters, digits, space, _ . -"},
+        "body_part": {"type": "string", "enum": ["face", "body", "arm", "leg"], "description": "Allowed: face, body, arm, leg."},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "line_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Outline line (GetPatternLineInfo)."},
+        "measure_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "attach": {"type": "boolean"},
+        "recovery_path": {"type": "string", "maxLength": 4096, "description": "New .zprj saved before the change."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.DeleteAvatar", "utility_api.SetAvatarActivation", "export_api.ExportAVT", "export_api.ExportPose",
+      "utility_api.SetAvatarSmooth", "utility_api.GetAvatarSubdivisionLevel", "utility_api.SetAvatarSoftBodyStiffness",
+      "utility_api.SetAvatarProperties", "utility_api.GetAvatarProperties", "utility_api.GetAvatarSoftBodyStiffness",
+      "utility_api.SetAvatarTexureMap", "utility_api.GetAvatarTexureMap", "utility_api.SetAvatarMeshTexture",
+      "utility_api.SetAvatarOpacityMap", "utility_api.SetAvatarOpacityMapByIndex", "import_api.ImportMeasurement",
+      "import_api.ImportSMP", "import_api.ImportAvatarMeasurement", "utility_api.GetAvatarMeasurements",
+      "pattern_api.AttachPatternToAvatarMeasure", "pattern_api.SetPatternEdgeToAvatarMeasure",
+      "pattern_api.GetPatternEdgeToAvatarMeasureAttachment", "pattern_api.GetAllPatternToAvatarMeasures",
+      "export_api.GetAvatarNameList", "export_api.ExportZPrj"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "grading",
+    "description": "Grading rule tables. MD Personal 2026.1.219 has no grading size groups (AddGradingSizeGroup fails): writes then fail as verification_failed with details.refusal_code (unsupported_host_feature / precondition_failed), the raw native return and the host note. add_size_group, add_size, set_quantity_mix (readback), import_grade_rule (.rul). set_point_offsets (outline points), set_button_offsets, set_buttonhole_offsets, set_graphic_scale then set_graphic_offsets (pattern_index: full pattern list order): getter readback. paired_avatar (loaded avatar), paired_avatar_file (.avt, loaded additively), paired_avatar_sizing (.avs; needs a paired resizable avatar): no getter. GUI grading widgets do not refresh.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "grading"},
+        "action": {"type": "string", "enum": ["add_size_group", "add_size", "set_quantity_mix", "set_point_offsets", "set_button_offsets", "set_buttonhole_offsets", "set_graphic_offsets", "set_graphic_scale", "paired_avatar", "paired_avatar_file", "paired_avatar_sizing", "import_grade_rule"], "description": "Allowed: add_size_group, add_size, set_quantity_mix, set_point_offsets, set_button_offsets, set_buttonhole_offsets, set_graphic_offsets, set_graphic_scale, paired_avatar, paired_avatar_file, paired_avatar_sizing, import_grade_rule."},
+        "assign_to_all_patterns": {"type": "boolean", "description": "add_size_group: assign every pattern to the new group (default false)."},
+        "size_group_index": {"type": "integer", "minimum": 0, "maximum": 99},
+        "size_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "paired_avatar*: grading size index."},
+        "size_name": {"type": "string", "minLength": 1, "maxLength": 64},
+        "quantities": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0, "maximum": 1000000}, "description": "set_quantity_mix: size name -> quantity."},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "point_indices": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 999}, "minItems": 1, "maxItems": 128, "uniqueItems": true},
+        "button_index": {"type": "integer", "minimum": 0, "maximum": 9999},
+        "buttonhole_index": {"type": "integer", "minimum": 0, "maximum": 9999},
+        "graphic_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "rows": {"type": "array", "minItems": 1, "maxItems": 200, "items": {"type": "array", "items": {"type": "number", "minimum": -10000, "maximum": 10000}, "minItems": 2, "maxItems": 2}, "description": "One [x, y] per grading size; the current size is the reference ([0, 0]; scale [1, 1]). Offsets mm: points/buttons Y up, graphics Y down."},
+        "avatar_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "path": {"type": "string", "maxLength": 4096, "description": "paired_avatar_file .avt, paired_avatar_sizing .avs, import_grade_rule .rul."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "pattern_api.AddGradingSizeGroup", "pattern_api.AddGradingSize", "pattern_api.SetGradingSizeQuantityMix", "pattern_api.GetGradingSizeQuantityMix",
+      "pattern_api.GetGradingSizeTotalQuantity", "pattern_api.ImportGradeRuleToSizeGroup", "pattern_api.SetPatternPointsGradingPositionOffsets",
+      "pattern_api.GetPatternPointGradingPositionOffsets", "pattern_api.SetButtonGradingPositionOffsets", "pattern_api.GetButtonGradingPositionOffsets",
+      "pattern_api.SetButtonHoleGradingPositionOffsets", "pattern_api.GetButtonHoleGradingPositionOffsets", "pattern_api.SetGraphicGradingPositionOffsets",
+      "pattern_api.GetGraphicGradingPositionOffsets", "pattern_api.SetGraphicGradingScaleRatios", "pattern_api.GetGraphicGradingScaleRatios",
+      "pattern_api.SetGradingPairedAvatar", "pattern_api.SetGradingPairedAvatarFromFile", "pattern_api.SetGradingPairedAvatarSizing",
+      "pattern_api.GetPatternOutlinePoints"
+    ],
+    "verification": "native_readback"
+  }
+]

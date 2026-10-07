@@ -1,0 +1,177 @@
+[
+  {
+    "kind": "render.settings",
+    "description": "Render settings. get reads rendering properties, image/video properties (native field names m_*) and schematic render status; MD 2026.1.219 keeps no render properties (CLO Render only), get reports host_note. set_schematic (works in MD): enabled (read back), cloth_render_type texture|color, cloth_color RGB 0..255, brightness, silhouette/seam/internal line widths, topstitch_line_scale_pct, show_* lines (write-only).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "render.settings"},
+        "action": {"type": "string", "enum": ["get", "set_render", "set_image_video", "set_schematic"]},
+        "values": {"type": "object", "additionalProperties": true, "description": "set_render/set_image_video: {m_Field: value}; use get for the field list."},
+        "enabled": {"type": "boolean"},
+        "cloth_render_type": {"type": "string", "enum": ["texture", "color"]},
+        "cloth_color": {"type": "object", "additionalProperties": false, "description": "RGB 0..255.", "properties": {"r": {"type": "integer", "minimum": 0, "maximum": 255}, "g": {"type": "integer", "minimum": 0, "maximum": 255}, "b": {"type": "integer", "minimum": 0, "maximum": 255}}, "required": ["r", "g", "b"]},
+        "brightness": {"type": "integer", "minimum": 0, "maximum": 100},
+        "silhouette_line_width": {"type": "integer", "minimum": 0, "maximum": 100},
+        "seam_line_width": {"type": "integer", "minimum": 0, "maximum": 100},
+        "internal_line_width": {"type": "integer", "minimum": 0, "maximum": 100},
+        "topstitch_line_scale_pct": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "show_silhouette_line": {"type": "boolean"},
+        "show_seam_line": {"type": "boolean"},
+        "show_internal_line": {"type": "boolean"},
+        "show_topstitch_line": {"type": "boolean"}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.GetRenderingProperties", "utility_api.SetRenderingProperties",
+      "utility_api.GetRenderImageVideoProperties", "utility_api.SetRenderImageVideoProperties",
+      "utility_api.GetSchematicRender", "utility_api.SetSchematicRender", "utility_api.SetSchematicClothRenderType",
+      "utility_api.SetSchematicClothColor", "utility_api.SetSchematicBrightness",
+      "utility_api.SetSchematicSilhouetteLineWidth", "utility_api.SetSchematicSeamLineWidth",
+      "utility_api.SetSchematicInternalLineWidth", "utility_api.SetSchematicTopstitchLineScalePercent",
+      "utility_api.SetShowSchematicSilhouetteLine", "utility_api.SetShowSchematicSeamLine",
+      "utility_api.SetShowSchematicInternalLine", "utility_api.SetShowSchematicTopstitchLine",
+      "ApiTypes.RenderPropertyOptions", "ApiTypes.RenderImageVideoOptions"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "render.image",
+    "description": "Image exports into artifacts/ (document untouched except zcmr_from_view add_to_list). Single file (path): std_view (3D snapshot from a standard camera view_index for colorway_index at width x height px; MD writes exactly path, which needs an extension), zcmr_from_view (.zcmr of the current 3D camera; add_to_list also adds a custom view named after the file stem, verified by count). Several files (folder): turntable_images (count images over 360 deg: turntable.png = 0 deg, then turntable_<i>.png at i*360/count deg for i = start_index..count-1), custom_view_snapshot (one image per custom view, file names start with prefix or the view index), zcmr_export (one .zcmr per custom view). Outputs are checked by content magic and sha256; a JPEG written for a .png path is published as .jpg. Renders can be slow: pass timeout_ms.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "render.image"},
+        "action": {"type": "string", "enum": ["std_view", "custom_view_render", "zcmr_render", "turntable_images", "turntable_video", "custom_view_snapshot", "zcmr_export", "zcmr_from_view"]},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "Output file under artifacts/ (.png/.jpg or .zcmr)."},
+        "folder": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "Output folder under artifacts/."},
+        "overwrite": {"type": "boolean", "default": false},
+        "view_index": {"type": "integer", "enum": [0, 1, 2, 3, 4, 5, 6, 8], "description": "Allowed: 0 bottom, 1 front-right, 2 front, 3 front-left, 4 right, 5 top, 6 left, 8 back."},
+        "colorway_index": {"type": "integer", "minimum": 0, "maximum": 99, "default": 0},
+        "width": {"type": "integer", "minimum": 16, "maximum": 8192, "description": "Pixels (default 1024)."},
+        "height": {"type": "integer", "minimum": 16, "maximum": 8192, "description": "Pixels (default 1024)."},
+        "std_view_flag": {"type": "boolean", "default": false, "description": "std_view framing: true = all objects incl. avatar, false = garment patterns only."},
+        "custom_view_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "custom_view_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "zcmr_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "zcmr_render: workspace .zcmr."},
+        "count": {"type": "integer", "minimum": 1, "maximum": 72},
+        "start_index": {"type": "integer", "minimum": 1, "maximum": 71, "default": 1, "description": "First rotated image (MD needs >= 1; image 0 is always written)."},
+        "prefix": {"type": "string", "maxLength": 64, "pattern": "^[A-Za-z0-9_-]*$", "description": "custom_view_snapshot file name prefix (letters, digits, _ and -)."},
+        "add_to_list": {"type": "boolean", "default": false}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "export_api.ExportStdViewImage", "export_api.ExportRenderingImageForCustomView",
+      "export_api.ExportRenderingImageForZcmrFile", "export_api.ExportTurntableImages",
+      "export_api.ExportTurntableVideo", "export_api.ExportCustomViewSnapshot", "export_api.ExportZCMR",
+      "export_api.GenerateZcmrFrom3DWindow", "utility_api.GetCustomViewInformation"
+    ],
+    "verification": "file_verified"
+  },
+  {
+    "kind": "view.display",
+    "description": "3D view display state only (garment and document untouched; no scene guards needed). get: quality render status, garment rendering style, render view point, custom views (name, camera matrix, fov). toggle shows/hides one item: garment_option, environment_option, color_option or trim_option with show. background (RGB 0..255; MD divides by 255), zoom_to_garment (frames the garment patterns), quality_render (read back), garment_style (read back), load_custom_view (custom view index). MD 2026.1.219 limit: hiding color_option strengthen alone leaves the strengthen tint, color_option all removes it.",
+    "mutating": false,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "view.display"},
+        "action": {"type": "string", "enum": ["get", "toggle", "background", "crop_background", "zoom_to_garment", "quality_render", "garment_style", "render_viewpoint", "load_custom_view"]},
+        "show": {"type": "boolean"},
+        "garment_option": {"type": "string", "enum": ["garment", "archived_pattern", "seamlines", "internal_lines", "baselines", "pen_3d", "threads", "pins", "garment_measurements", "measurements_2d", "fitting_suit", "all"]},
+        "environment_option": {"type": "string", "enum": ["light_3d", "light_render", "wind_controller", "shadow_3d", "ground_grid", "grid", "all"]},
+        "color_option": {"type": "string", "enum": ["all", "freeze", "strengthen", "solidify", "layer", "mesh_all", "mesh_subdivide", "mesh_freeze", "mesh_strengthen", "mesh_solidify"]},
+        "trim_option": {"type": "string", "enum": ["button", "pipings", "bond_skive", "puckering", "all_trims", "all"]},
+        "color": {"type": "object", "additionalProperties": false, "description": "Background RGB 0..255.", "properties": {"r": {"type": "number", "minimum": 0, "maximum": 255}, "g": {"type": "number", "minimum": 0, "maximum": 255}, "b": {"type": "number", "minimum": 0, "maximum": 255}}, "required": ["r", "g", "b"]},
+        "enabled": {"type": "boolean"},
+        "style": {"type": "string", "enum": ["textured", "thick_textured", "monochrome", "translucent", "mesh", "thick_textured_back", "random_color"]},
+        "viewpoint": {"type": "string", "enum": ["current", "custom"]},
+        "custom_view_index": {"type": "integer", "minimum": 0, "maximum": 999}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.SetGarmentDisplayProperties", "utility_api.SetEnvironmentDisplayProperties",
+      "utility_api.SetShowHideColorOptions", "utility_api.SetTrimDisplaySettings", "utility_api.SetFormat3DBackground",
+      "utility_api.SetCropBackground", "utility_api.SetZoomView", "utility_api.SetQualityRender",
+      "utility_api.GetQualityRenderStatus", "utility_api.Set3DGarmentRenderingStyle",
+      "utility_api.Get3DGarmentRenderingStyle", "utility_api.SetViewPoint", "utility_api.GetViewPoint",
+      "utility_api.LoadCustomViewIn3DWindow", "utility_api.GetCustomViewInformation"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "animation.timeline",
+    "description": "Animation timeline. get: start/end/total-end/current frame and the frame range of layer_index. set_frames sets start/end/current frame (start < end; order chosen so the range never inverts) with readback; move_to_frame jumps to a frame (current frame read back); recording turns animation recording on/off (no getter; may keep running after the call); copy_first_cache copies the first cloth cache to the current frame; export_video writes a dialog-free video of the recorded animation (VideoExportOption width, height px, fps, start/end frame; defaults 1280x720, 30 fps, current range) to artifacts/ (.mp4/.mov/.avi; MD encodes QuickTime, so a QuickTime stream is published as .mov).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "animation.timeline"},
+        "action": {"type": "string", "enum": ["get", "set_frames", "move_to_frame", "recording", "copy_first_cache", "export_video"]},
+        "layer_index": {"type": "integer", "minimum": 0, "maximum": 99, "default": 0},
+        "start_frame": {"type": "number", "minimum": 0, "maximum": 100000},
+        "end_frame": {"type": "number", "minimum": 0, "maximum": 100000},
+        "current_frame": {"type": "number", "minimum": 0, "maximum": 100000},
+        "frame": {"type": "number", "minimum": 0, "maximum": 100000},
+        "enabled": {"type": "boolean"},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "export_video: .mp4/.mov/.avi under artifacts/."},
+        "width": {"type": "integer", "minimum": 16, "maximum": 8192},
+        "height": {"type": "integer", "minimum": 16, "maximum": 8192},
+        "fps": {"type": "integer", "minimum": 1, "maximum": 240},
+        "overwrite": {"type": "boolean", "default": false}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.SetStartAnimationFrame", "utility_api.SetEndAnimationFrame", "utility_api.SetCurrentAnimationFrame", "utility_api.MoveAnimationFrame",
+      "utility_api.GetAnimationLayerFrameRange", "utility_api.SetAnimationRecording", "utility_api.CopyFromFirstClothCache", "export_api.ExportAnimationVideo",
+      "utility_api.GetStartAnimationFrame", "utility_api.GetEndAnimationFrame", "utility_api.GetTotalEndAnimationFrame", "utility_api.GetCurrentAnimationFrame",
+      "ApiTypes.VideoExportOption"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "wind",
+    "description": "Wind (simulation scene object). get: active, position, rotation (degrees) and wind controller controller_index settings (an out-of-range index reads defaults). set: active, position {x,y,z} (mm assumed), rotation {x,y,z} degrees (these three act on wind controller 0; MD ignores them when the scene has no wind controller), and controller fields for controller_index (wind_active, wind_type, strength, decay, frequency, turbulence, x, y, z in position units, rotation_x/y/z degrees); unspecified controller fields keep their current values. Every written value is checked by getter readback.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "wind"},
+        "action": {"type": "string", "enum": ["get", "set"]},
+        "controller_index": {"type": "integer", "minimum": 0, "maximum": 99, "default": 0},
+        "active": {"type": "boolean"},
+        "position": {"type": "object", "additionalProperties": false,
+          "properties": {"x": {"type": "number", "minimum": -100000, "maximum": 100000}, "y": {"type": "number", "minimum": -100000, "maximum": 100000}, "z": {"type": "number", "minimum": -100000, "maximum": 100000}},
+          "required": ["x", "y", "z"]},
+        "rotation": {"type": "object", "additionalProperties": false, "description": "Degrees.",
+          "properties": {"x": {"type": "number", "minimum": -360, "maximum": 360}, "y": {"type": "number", "minimum": -360, "maximum": 360}, "z": {"type": "number", "minimum": -360, "maximum": 360}},
+          "required": ["x", "y", "z"]},
+        "controller": {"type": "object", "additionalProperties": false, "description": "WindControllerOptions fields to change.",
+          "properties": {
+            "wind_active": {"type": "boolean"}, "wind_type": {"type": "integer", "minimum": 0, "maximum": 10},
+            "strength": {"type": "number", "minimum": 0, "maximum": 100000}, "decay": {"type": "number", "minimum": 0, "maximum": 100000},
+            "frequency": {"type": "number", "minimum": 0, "maximum": 100000}, "turbulence": {"type": "number", "minimum": 0, "maximum": 100000},
+            "x": {"type": "number", "minimum": -100000, "maximum": 100000}, "y": {"type": "number", "minimum": -100000, "maximum": 100000},
+            "z": {"type": "number", "minimum": -100000, "maximum": 100000}, "rotation_x": {"type": "number", "minimum": -360, "maximum": 360},
+            "rotation_y": {"type": "number", "minimum": -360, "maximum": 360}, "rotation_z": {"type": "number", "minimum": -360, "maximum": 360}}}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.GetWindActive", "utility_api.SetWindActive", "utility_api.GetWindPosition", "utility_api.SetWindPosition", "utility_api.GetWindRotation",
+      "utility_api.SetWindRotation", "utility_api.GetWindControllerSettings", "utility_api.SetWindControllerSettings", "ApiTypes.WindControllerOptions"
+    ],
+    "verification": "native_readback"
+  }
+]

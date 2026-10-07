@@ -1,0 +1,128 @@
+{
+  "application": "Marvelous Designer Personal",
+  "major": 2026,
+  "minor": 1,
+  "patch": 219,
+  "platform": "macOS arm64",
+  "bundle_id": "com.clovirtualfashion.MarvelousDesigner_PER",
+  "revision": "r58919",
+  "stubbed_api_note": "Python bindings whose native slot in this build is a shared constant stub (return false/-1/[]/nothing for any arguments). Found by static slot analysis of MarvelousDesigner_PER and libCloScene.dylib on 2026-10-07 (docs/reports/md-host-api-limits-2026-10-07.md). The dispatcher refuses them before any native call; re-check after an MD update.",
+  "stubbed_api": [
+    "ActivateAllPatterns",
+    "AddButtonHoleToPattern",
+    "AddButtonToPattern",
+    "AddGradingSize",
+    "AddGradingSizeGroup",
+    "CutPatternAlongInternalShapes",
+    "GetAssetShareRoot",
+    "GetBasePath",
+    "GetButtonGradingPositionOffsets",
+    "GetButtonHoleGradingPositionOffsets",
+    "GetGraphicGradingPositionOffsets",
+    "GetGraphicGradingScaleRatios",
+    "GetPatternBaselinePoints",
+    "GetPatternInternalShapePoints",
+    "GetPatternOutlinePoints",
+    "GetPatternPointGradingPositionOffsets",
+    "ImportGradeRuleToSizeGroup",
+    "MergeSewnPatterns",
+    "SetAssetShareRoot",
+    "SetBasePath",
+    "SetButtonGradingPositionOffsets",
+    "SetButtonHoleGradingPositionOffsets",
+    "SetGradingPairedAvatar",
+    "SetGradingPairedAvatarFromFile",
+    "SetGradingPairedAvatarSizing",
+    "SetGraphicGradingPositionOffsets",
+    "SetGraphicGradingScaleRatios",
+    "SetPatternPieceShirring",
+    "SetPatternPieceShirringExtend",
+    "SetPatternPieceShirringHeight",
+    "SetPatternPieceShirringInterval",
+    "SetPatternPointsGradingPositionOffsets",
+    "TraceBaselineAsInternalShape"
+  ],
+  "unavailable_commands": {
+    "button.add": "AddButtonToPattern is a constant no-op in this MD build. Use md_button_pairs (place/distribute button pairs) instead.",
+    "buttonhole.add": "AddButtonHoleToPattern is a constant no-op in this MD build. Use md_button_pairs (create_buttonholes) instead.",
+    "grading": "Marvelous Designer has no grading (all grading bindings are constant no-ops in this build). Grade in CLO or a CAD tool and build one MD project per size (per-size avatars via avatar.manage import_avatar_measurement)."
+  },
+  "unavailable_options_note": "Actions/properties of available commands whose only native bindings are constant stubs in this build. Not advertised to clients; the broker refuses them with HOST_API_UNAVAILABLE before dispatch.",
+  "unavailable_options": {
+    "pattern.edit": {
+      "actions": [
+        "cut",
+        "merge",
+        "trace_baseline"
+      ],
+      "reason": "CutPatternAlongInternalShapes, MergeSewnPatterns and TraceBaselineAsInternalShape are constant no-ops in this MD build. Draw the line with md_internal_line_create or pattern.edit to_internal_line; cut/merge in MD's UI.",
+      "properties": [
+        "other_pattern_index"
+      ]
+    },
+    "pattern.props": {
+      "actions": [
+        "activate_all"
+      ],
+      "reason": "ActivateAllPatterns is a constant no-op in this MD build. Use pattern.props select or per-pattern properties instead.",
+      "properties": [
+        "activate",
+        "include_sewing"
+      ]
+    },
+    "pattern.edge.set": {
+      "properties": [
+        "shirring"
+      ],
+      "reason": "All SetPatternPieceShirring* bindings are constant no-ops in this MD build (shirring only in MD's UI). Elastic and seam taping work."
+    },
+    "avatar.inspect": {
+      "actions": [
+        "grading"
+      ],
+      "reason": "Marvelous Designer has no grading; its grading getters are constant no-ops in this build.",
+      "properties": [
+        "button_index",
+        "buttonhole_index",
+        "graphic_index",
+        "point_index",
+        "size_group_index"
+      ]
+    },
+    "project.manage": {
+      "properties": [
+        "morphing_frame_count"
+      ],
+      "reason": "ImportAlembicOption.morphingFrameCount had no measurable effect live (2026-10-07: fv21-turn.abc into a scene with and without the FV2.1 avatar, 0 vs 30 frames: identical animation layer 1-30, same avatar replacement). Morph in MD's Alembic import dialog instead."
+    },
+    "library.manage": {
+      "actions": [
+        "rename_item",
+        "delete_item"
+      ],
+      "reason": "SetColorSwatchListItemName and DeleteColorSwatchListItem return False for every item index in this MD build (live 2026-10-07, fresh two-colour tab, indices 0 and 1). Rename or delete the whole tab (rename_tab, delete_tab) and add it again with add_swatch."
+    },
+    "render.settings": {
+      "actions": [
+        "set_render",
+        "set_image_video"
+      ],
+      "reason": "MD keeps no render properties (CLO Render only): GetRenderingProperties/GetRenderImageVideoProperties return {} and the setters ignore their argument. Use render.image std_view or view.display."
+    },
+    "render.image": {
+      "actions": [
+        "custom_view_render",
+        "zcmr_render",
+        "turntable_video"
+      ],
+      "reason": "ExportRenderingImageForCustomView/ExportRenderingImageForZcmrFile are stubs that render nothing and ExportTurntableVideo opens MD's Video Capture dialog. Use std_view, custom_view_snapshot, turntable_images or animation.timeline export_video."
+    },
+    "view.display": {
+      "actions": [
+        "crop_background",
+        "render_viewpoint"
+      ],
+      "reason": "SetCropBackground and SetViewPoint only log the call in this MD build (GetViewPoint stays -1); they change nothing."
+    }
+  }
+}

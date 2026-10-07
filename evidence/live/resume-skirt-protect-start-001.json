@@ -1,0 +1,154 @@
+{
+  "operation_id": "resume-skirt-protect-start-001",
+  "arguments_hash": "0067401ee6859fec03fe96e193579ff124294a589c2f52eca96b00ef9028a4bf",
+  "document_id": "doc-b655b621f8185b8a68ebd7e2",
+  "expected_observation": "obs-3fc6bf70d5ebdd9bf9070264ab8124fe",
+  "timeout_ms": 120000,
+  "requested_document_id": "doc-6131cf8216102155e66735b5",
+  "requested_observation": "obs-7a82da76985f9d35a0ef5235fd9f77b6",
+  "status": "succeeded",
+  "created_at": 1791246374289,
+  "updated_at": 1791246375459,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 0,
+        "fabrics": [],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": []
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": true,
+            "bounds_native": null,
+            "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+            "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "vertex_count": 0
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": []
+          }
+        },
+        "observation_id": "obs-3fc6bf70d5ebdd9bf9070264ab8124fe",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 0,
+        "patterns": [],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "0067401ee6859fec03fe96e193579ff124294a589c2f52eca96b00ef9028a4bf",
+      "before": {
+        "document_id": "doc-6131cf8216102155e66735b5",
+        "fabric_count": 0,
+        "fabrics": [],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": []
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": true,
+            "bounds_native": null,
+            "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+            "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "vertex_count": 0
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": []
+          }
+        },
+        "observation_id": "obs-7a82da76985f9d35a0ef5235fd9f77b6",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 0,
+        "patterns": [],
+        "project_name": "continuation-pre-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/continuation-pre-avatar.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246375.443372,
+      "operation_id": "resume-skirt-protect-start-001",
+      "result": {
+        "archive_verified": true,
+        "artifact": {
+          "bytes": 3831053,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+          "sha256": "a4ce67ff5f4491848de7b10bfd3db35facf92be02fa0978f95e2c0cca72d6937"
+        },
+        "atomic_project_write": false,
+        "current_document_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "format": "zprj",
+        "native_api": "ExportZPrj",
+        "reopen_verified": false,
+        "side_effect": "Native ExportZPrj changes the current document path (Save As). Further manual Save may update this file.",
+        "snapshot": {
+          "content_sha256": "e1b86ce01f71bafc3fbbba7f6d578eadefcb9df1dc64e5aa2662d8cf41abbab7",
+          "path": "/Users/adrian/Desktop/Marvelous API/runtime/snapshots/a4ce67ff5f4491848de7b10bfd3db35facf92be02fa0978f95e2c0cca72d6937.json",
+          "scope": "native UUIDs, 2D geometry/properties, fabrics, sewing/stitches and available arrangement/avatar/texture-byte/cloth-position observations; unavailable sections, full solver state and unexposed settings remain excluded"
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_returned_expected_path",
+          "zprj_zip_crc",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "command_kinds": [
+    "checkpoint.create"
+  ],
+  "step_count": 1
+}

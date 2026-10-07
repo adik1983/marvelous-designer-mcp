@@ -1,0 +1,60 @@
+{
+  "operation_id": "coverage-core-2-16-fab-1",
+  "arguments_hash": "42febfd3ab5c9ac101caeac36b4db9395f9618c61dcc93866a5cdb38f1ad6b06",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "requested_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "status": "succeeded",
+  "created_at": 1791309353402,
+  "updated_at": 1791309353562,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "42febfd3ab5c9ac101caeac36b4db9395f9618c61dcc93866a5cdb38f1ad6b06",
+      "completed_at": 1791309353.516882,
+      "operation_id": "coverage-core-2-16-fab-1",
+      "result": {
+        "colorway_scope": "current",
+        "fabric_index": 1,
+        "pattern_index": 1
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309353474,
+  "command_kinds": [
+    "fabric.assign"
+  ],
+  "step_count": 1
+}

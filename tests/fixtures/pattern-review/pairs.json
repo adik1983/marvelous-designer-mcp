@@ -1,0 +1,463 @@
+{
+"generator" : {
+"name" : true,
+"organization" : "CLO Virtual Fashion",
+"version" : true
+},
+"formatMinorVersion" : 4,
+"Unit" : "mm",
+"FabricList" : [ {
+"FabricName" : "FABRIC 1",
+"FabricType" : "None",
+"FabricContent" : "None",
+"strBaseColorHexCode" : "#FFFFFF",
+"FabricUUID" : "Jejuz1"
+} ],
+"GradingRuleTableList" : [  ],
+"SeamLinePairGroupList" : [ {
+"Name" : "Sewing_5770",
+"bIsTurned" : false,
+"PairList" : [ {
+"First" : {
+"ShapeID" : "JPRO8q",
+"LengthParam" : {
+"fStart" : 0.0,
+"fEnd" : 0.16666667
+},
+"Direction" : true,
+"LineID" : "xuFjVl"
+},
+"Second" : {
+"ShapeID" : "zK9mLr",
+"LengthParam" : {
+"fStart" : 0.16666667,
+"fEnd" : 0.0
+},
+"Direction" : false,
+"LineID" : "QkeBVr"
+}
+} ],
+"FoldData" : {
+"iAngle" : 180,
+"iStrength" : 5
+}
+} ],
+"InstanceDataList" : [ {
+"OriginPatternID" : "JPRO8q",
+"InstancePatternIDArray" : [  ]
+}, {
+"OriginPatternID" : "zK9mLr",
+"InstancePatternIDArray" : [  ]
+} ],
+"TopStitchStyleList" : [  ],
+"PatternList" : [ {
+"Name" : "BtnTest_Left",
+"fGrainlineAngle" : 0.0,
+"ID" : "JPRO8q",
+"IsHalfSymmetric" : false,
+"strGrainlineOrientation" : "One Way",
+"ShapeInfo" : {
+"IsSlashed" : false,
+"LineList" : [ {
+"ID" : "xuFjVl",
+"PointList" : [ {
+"ID" : "V9JaWy",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "SejlL0",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "vbxuEu",
+"PointList" : [ {
+"ID" : "SejlL0",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "OzCN5Z",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "hUgKVa",
+"PointList" : [ {
+"ID" : "OzCN5Z",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "3zkceX",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "xOL9rB",
+"PointList" : [ {
+"ID" : "3zkceX",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "V9JaWy",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+} ]
+},
+"strSuperImposeSide" : "None",
+"CurrentFabricUUID" : "Jejuz1",
+"OuterSeamAllowanceList" : [  ],
+"ButtonHeadList" : [ {
+"fOffSetX" : 180.0,
+"fOffSetY" : 340.0,
+"fAngle" : 0.0
+}, {
+"fOffSetX" : 180.0,
+"fOffSetY" : 240.0,
+"fAngle" : 0.0
+}, {
+"fOffSetX" : 180.0,
+"fOffSetY" : 140.0,
+"fAngle" : 0.0
+}, {
+"fOffSetX" : 180.0,
+"fOffSetY" : 40.0,
+"fAngle" : 0.0
+} ],
+"ButtonHoleList" : [  ],
+"NotchList" : [  ],
+"AnnotationList" : [  ],
+"InternalLineList" : [ {
+"LineList" : [ {
+"ID" : "gh9kkA",
+"PointList" : [ {
+"ID" : "nfI3Dp",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "2TXtSG",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "QFAsM9",
+"PointList" : [ {
+"ID" : "2TXtSG",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "hXUF5Z",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "NPKYAF",
+"PointList" : [ {
+"ID" : "hXUF5Z",
+"PointType" : "Straight",
+"Position" : {
+"x" : 200.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "ToGhZu",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "CTpxBG",
+"PointList" : [ {
+"ID" : "ToGhZu",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "nfI3Dp",
+"PointType" : "Straight",
+"Position" : {
+"x" : 0.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+} ],
+"ID" : "Vs6LnG",
+"ShapeType" : 2,
+"IsClosed" : true,
+"IsLinkable" : false
+} ],
+"IsClosed" : true,
+"ArrangementPointDataMap" : {
+"PointName" : "Arrangement Point",
+"fOffSetX" : 0.0,
+"fOffSetY" : 0.0,
+"fAngle" : 0.0
+},
+"SegmentTopStitchList" : [  ]
+}, {
+"Name" : "BtnTest_Right",
+"fGrainlineAngle" : 0.0,
+"ID" : "zK9mLr",
+"IsHalfSymmetric" : false,
+"strGrainlineOrientation" : "One Way",
+"ShapeInfo" : {
+"IsSlashed" : false,
+"LineList" : [ {
+"ID" : "QkeBVr",
+"PointList" : [ {
+"ID" : "HU0YwT",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "nGabve",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "uH9W7o",
+"PointList" : [ {
+"ID" : "nGabve",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "5NkhzC",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "FG0V2i",
+"PointList" : [ {
+"ID" : "5NkhzC",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "x2gYjt",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "NfRznw",
+"PointList" : [ {
+"ID" : "x2gYjt",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "HU0YwT",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+} ]
+},
+"strSuperImposeSide" : "None",
+"CurrentFabricUUID" : "Jejuz1",
+"OuterSeamAllowanceList" : [  ],
+"ButtonHeadList" : [  ],
+"ButtonHoleList" : [ {
+"fOffSetX" : 280.0,
+"fOffSetY" : 340.0,
+"fAngle" : 0.0
+}, {
+"fOffSetX" : 280.0,
+"fOffSetY" : 240.0,
+"fAngle" : 0.0
+}, {
+"fOffSetX" : 280.0,
+"fOffSetY" : 140.0,
+"fAngle" : 0.0
+}, {
+"fOffSetX" : 280.0,
+"fOffSetY" : 40.0,
+"fAngle" : 0.0
+} ],
+"NotchList" : [  ],
+"AnnotationList" : [  ],
+"InternalLineList" : [ {
+"LineList" : [ {
+"ID" : "bOFMcv",
+"PointList" : [ {
+"ID" : "BsG8VC",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "l6mJpC",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "H6c3xV",
+"PointList" : [ {
+"ID" : "l6mJpC",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "781c4D",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "bUeQK9",
+"PointList" : [ {
+"ID" : "781c4D",
+"PointType" : "Straight",
+"Position" : {
+"x" : 460.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "w3WMLf",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+} ]
+}, {
+"ID" : "7y0Toq",
+"PointList" : [ {
+"ID" : "w3WMLf",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 400.0
+},
+"GradingRuleID" : 0
+}, {
+"ID" : "BsG8VC",
+"PointType" : "Straight",
+"Position" : {
+"x" : 260.0,
+"y" : 0.0
+},
+"GradingRuleID" : 0
+} ]
+} ],
+"ID" : "2lrJq2",
+"ShapeType" : 2,
+"IsClosed" : true,
+"IsLinkable" : false
+} ],
+"IsClosed" : true,
+"ArrangementPointDataMap" : {
+"PointName" : "Arrangement Point",
+"fOffSetX" : 0.0,
+"fOffSetY" : 0.0,
+"fAngle" : 0.0
+},
+"SegmentTopStitchList" : [  ]
+} ],
+"SymmetricDataList" : [ {
+"SymmetricPatternID" : "None",
+"OriginPatternID" : "JPRO8q"
+}, {
+"SymmetricPatternID" : "None",
+"OriginPatternID" : "zK9mLr"
+} ],
+"formatVersion" : 1,
+"POMList" : [  ]
+}

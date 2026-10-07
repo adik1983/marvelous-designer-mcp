@@ -1,0 +1,170 @@
+{
+  "schema_version": "1",
+  "note": "Symbols intentionally not bound to a command, each with a reason; W-suffixed wide-string variants of bound symbols are counted as alias_covered automatically by scripts/generate_registry.py.",
+  "excluded": {
+    "utility_api.CreateProgressBar": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.DeleteProgressBar": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.SetProgress": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.SetProgressW": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.CurrentlyThemeInCLO": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.DeleteWidgets": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.RegisterWidget": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.ResetWidgetRegistry": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.DisplayMessageBox": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.DisplayMessageBoxW": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.GetStyleSheetCodeForWidget": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.GetStyleSheetCodeForWidgetW": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.UpdateCloStyleForPlugIn": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.Set3DWindowTitle": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.Set3DWindowTitleW": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.SetViewControlDefaults": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Changes or blocks MD's own UI (dialogs, progress bars, widgets, themes, window titles, screen picking); no garment or file effect, and a modal dialog would block the main thread the bridge runs on."
+    },
+    "utility_api.RegisterPythonScript": {
+      "reason_code": "plugin_script_registration",
+      "reason": "Registers arbitrary Python scripts as MD menu entries (a code-execution surface); used only by the one-time bridge setup script bridge/register_persistent_plugin.py."
+    },
+    "utility_api.RegisterPythonScriptW": {
+      "reason_code": "plugin_script_registration",
+      "reason": "Registers arbitrary Python scripts as MD menu entries (a code-execution surface); used only by the one-time bridge setup script bridge/register_persistent_plugin.py."
+    },
+    "utility_api.RegisterPythonScriptFolder": {
+      "reason_code": "plugin_script_registration",
+      "reason": "Registers arbitrary Python scripts as MD menu entries (a code-execution surface); used only by the one-time bridge setup script bridge/register_persistent_plugin.py."
+    },
+    "utility_api.RegisterPythonScriptFolderW": {
+      "reason_code": "plugin_script_registration",
+      "reason": "Registers arbitrary Python scripts as MD menu entries (a code-execution surface); used only by the one-time bridge setup script bridge/register_persistent_plugin.py."
+    },
+    "utility_api.ABPNetworkAuth": {
+      "reason_code": "account_or_network",
+      "reason": "Account authentication or outbound HTTP; not garment authoring, and credentials must never pass through an agent tool."
+    },
+    "utility_api.GetUserHeadQuarterId": {
+      "reason_code": "account_or_network",
+      "reason": "Account authentication or outbound HTTP; not garment authoring, and credentials must never pass through an agent tool."
+    },
+    "utility_api.GetUserHeadQuarterIdW": {
+      "reason_code": "account_or_network",
+      "reason": "Account authentication or outbound HTTP; not garment authoring, and credentials must never pass through an agent tool."
+    },
+    "rest_api.CallRESTPut": {
+      "reason_code": "account_or_network",
+      "reason": "Account authentication or outbound HTTP; not garment authoring, and credentials must never pass through an agent tool."
+    },
+    "rest_api.CallbackRestMultiRequest": {
+      "reason_code": "account_or_network",
+      "reason": "Account authentication or outbound HTTP; not garment authoring, and credentials must never pass through an agent tool."
+    },
+    "rest_api.CallbackRestRequest": {
+      "reason_code": "account_or_network",
+      "reason": "Account authentication or outbound HTTP; not garment authoring, and credentials must never pass through an agent tool."
+    },
+    "utility_api.CleanFilePath": {
+      "reason_code": "generic_helper",
+      "reason": "Generic string/path helper without MD state; the Python standard library covers it inside the dispatcher."
+    },
+    "utility_api.stringToMD5": {
+      "reason_code": "generic_helper",
+      "reason": "Generic string/path helper without MD state; the Python standard library covers it inside the dispatcher."
+    },
+    "utility_api.toUtf8": {
+      "reason_code": "generic_helper",
+      "reason": "Generic string/path helper without MD state; the Python standard library covers it inside the dispatcher."
+    },
+    "utility_api.IsReadableImageFormatW": {
+      "reason_code": "generic_helper",
+      "reason": "Generic string/path helper without MD state; the Python standard library covers it inside the dispatcher."
+    },
+    "utility_api.SetBasePath": {
+      "reason_code": "global_app_configuration",
+      "reason": "Persistently rewrites MD installation-wide paths outside the project and workspace."
+    },
+    "utility_api.SetAssetShareRoot": {
+      "reason_code": "global_app_configuration",
+      "reason": "Persistently rewrites MD installation-wide paths outside the project and workspace."
+    },
+    "export_api.~ExportAPIInterface": {
+      "reason_code": "binding_internal",
+      "reason": "pybind destructor of the API interface object; not callable as a feature."
+    },
+    "fabric_api.~FabricAPIInterface": {
+      "reason_code": "binding_internal",
+      "reason": "pybind destructor of the API interface object; not callable as a feature."
+    },
+    "import_api.~ImportAPIInterface": {
+      "reason_code": "binding_internal",
+      "reason": "pybind destructor of the API interface object; not callable as a feature."
+    },
+    "utility_api.BakeUVTexture": {
+      "reason_code": "user_policy_no_bake",
+      "reason": "Texture baking is out of scope by user decision (no bake, no LOD pipelines)."
+    },
+    "utility_api.BakeUVTextureW": {
+      "reason_code": "user_policy_no_bake",
+      "reason": "Texture baking is out of scope by user decision (no bake, no LOD pipelines)."
+    },
+    "utility_api.GetAvatarOpacityMaps": {
+      "reason_code": "crashes_host",
+      "reason": "Crashes Marvelous Designer 2026.1.219 r58919 (reproduced twice on 2026-10-06, fresh scene with the FV2.1 avatar; native-call trace named it). Dispatcher.api refuses it via HOST_CRASHING_SYMBOLS."
+    },
+    "export_api.ExportSnapshot3D": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Live MD 2026.1.219 (2026-10-07): opens the blocking notice 'Snapshot is only available when the 3D window is displayed' when the 3D window is not shown, and no API reports whether it is; ExportThumbnail3D (view.capture3d) captures the same camera views dialog-free."
+    },
+    "export_api.ExportSnapshot3DW": {
+      "reason_code": "ui_or_dialog",
+      "reason": "Unicode-path variant of ExportSnapshot3D; same blocking notice. Live MD 2026.1.219 (2026-10-07): opens the blocking notice 'Snapshot is only available when the 3D window is displayed' when the 3D window is not shown, and no API reports whether it is; ExportThumbnail3D (view.capture3d) captures the same camera views dialog-free."
+    }
+  },
+  "superseded": {
+    "utility_api.AddGraphicStyleToPattern": "utility_api.AddGraphicStyleToPatternV2",
+    "pattern_api.AddGraphicStyleToPattern": "utility_api.AddGraphicStyleToPatternV2"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "operation_id": "b1007-e-unsew",
+  "arguments_hash": "ea713d4ed47d2c39ecbbc997f13fdbd20a89f49c0412614e8ce6757bb9cb0e1f",
+  "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+  "expected_observation": "obs-59c3c630bda82296fd2f979e5a082cd0",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-64653343bb256068bd723e69",
+  "requested_observation": "obs-f44854add585e30016950ec633c9d6d2",
+  "status": "succeeded",
+  "created_at": 1791336863537,
+  "updated_at": 1791336863860,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "ea713d4ed47d2c39ecbbc997f13fdbd20a89f49c0412614e8ce6757bb9cb0e1f",
+      "completed_at": 1791336863.8498318,
+      "operation_id": "b1007-e-unsew",
+      "result": {
+        "base_lines": {
+          "dropped_copies": [
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Left",
+              "readable": true,
+              "removed": 1
+            },
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Right",
+              "readable": true,
+              "removed": 1
+            }
+          ],
+          "readback": {
+            "after": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "expected": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "status": "matched"
+          }
+        },
+        "buttons": {
+          "heads": 0,
+          "holes": 0
+        },
+        "checks": {
+          "1.layer": {
+            "actual": 1,
+            "expected": 1,
+            "status": "matched"
+          }
+        },
+        "edited_json": {
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/e5-unsew.seams-removed.json",
+          "sha256": "fd76f93765d1316a0c32551a1677d869f707de1fc657db120fd4086752b1f8bb"
+        },
+        "graphic_styles": {
+          "after": 0,
+          "before": 0
+        },
+        "physics_restored": [
+          {
+            "field": "layer",
+            "index": 1,
+            "value": 1
+          }
+        ],
+        "recovery": {
+          "bytes": 89345,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/e5-unsew.zprj",
+          "sha256": "68b766534b5a73e8fb3a5b6e8eb7a28a11f8ae8a236f78495f22ef4d15e4e64d"
+        },
+        "removed_groups": [
+          {
+            "index": 0,
+            "name": "Sewing_142281"
+          }
+        ],
+        "seam_group_count_after": 0,
+        "seam_group_count_before": 1,
+        "side_effects": [
+          "3D drape reset: patterns re-placed at their arrangement points (simulate again)",
+          "fabric list may gain a default 'FABRIC 1' at index 0 (fabric indices shift; assignments are kept by UUID)",
+          "the document is unsaved (project path cleared); save it with document.save"
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "recovery_archive_saved",
+          "native_returned_true",
+          "pattern_names_and_order_preserved",
+          "seam_group_names_after_import",
+          "button_counts_preserved",
+          "physics_restore_readback",
+          "base_line_not_duplicated"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "write-only pattern flags (strengthen, freeze, hide_3d, lock) are reset by the import",
+          "graphics, zippers and seamline topstitches on removed seams"
+        ]
+      },
+      "before": {
+        "document_id": "doc-64653343bb256068bd723e69",
+        "observation_id": "obs-f44854add585e30016950ec633c9d6d2",
+        "project_name": "e1-hole-fold",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/e1-hole-fold.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+        "observation_id": "obs-59c3c630bda82296fd2f979e5a082cd0",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 0,
+        "fabric_count": 2,
+        "summarized": "full state: md_state_get",
+        "patterns": [
+          {
+            "index": 0,
+            "name": "B_Left",
+            "native_uuid": "noOmaz",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "B_Right",
+            "native_uuid": "mdidVH",
+            "fabric_index": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dispatched_at": 1791336863585,
+  "command_kinds": [
+    "sewing.remove"
+  ],
+  "step_count": 1
+}

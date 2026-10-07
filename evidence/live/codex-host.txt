@@ -1,0 +1,3 @@
+MD-Version: **2026.1.149** · Patternzahl: **2** · Sewingzahl: **3**.
+
+Beide echten MCP-Aufrufe (`md_system_info`, `md_state_get`) waren erfolgreich (`succeeded`).

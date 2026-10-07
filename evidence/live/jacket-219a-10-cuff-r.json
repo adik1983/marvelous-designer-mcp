@@ -1,0 +1,424 @@
+{
+  "operation_id": "jacket-219a-10-cuff-r",
+  "arguments_hash": "a4bf4b9d7f09c4fdd1c94f48bef898d7c45b928f19acfed4deb6f8c9bbdce46a",
+  "document_id": "doc-4f402c17c74d4903204b6d9b",
+  "expected_observation": "obs-d4f284c1575c6e762372fce05f3e3766",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-4f402c17c74d4903204b6d9b",
+  "requested_observation": "obs-767a5e9fe7ef3fb115c1227c36be166b",
+  "status": "succeeded",
+  "created_at": 1791305947533,
+  "updated_at": 1791305947688,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "a4bf4b9d7f09c4fdd1c94f48bef898d7c45b928f19acfed4deb6f8c9bbdce46a",
+      "completed_at": 1791305947.65904,
+      "operation_id": "jacket-219a-10-cuff-r",
+      "result": {
+        "area_native": 15000.001953125,
+        "bounds_native": {
+          "Height": "60.000000",
+          "Width": "250.000000"
+        },
+        "edge_lengths_mm": [
+          250,
+          60,
+          250,
+          60
+        ],
+        "expected_area_mm2": 15000,
+        "fabric_index": 0,
+        "index": 7,
+        "information": {
+          "id": 856794,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "Jacket_Cuff_R",
+          "thumbnail": "pattern2d_7.png",
+          "uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 60,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 60,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 1775,
+                      "Point positionY": -360
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 2025,
+                      "Point positionY": -360
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 2025,
+                      "Point positionY": -300
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 1775,
+                      "Point positionY": -300
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "Jacket_Cuff_R",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 60,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 60,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "Jacket_Cuff_R",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 1775,
+                  "Point positionY": -360
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 2025,
+                  "Point positionY": -360
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 2025,
+                  "Point positionY": -300
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 1775,
+                  "Point positionY": -300
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 60,
+            "maxX": 2025,
+            "maxY": -300,
+            "minX": 1775,
+            "minY": -360,
+            "width": 250
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 2025,
+                "y": -360
+              },
+              "length": 250,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 1900,
+                "y": -360
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1775,
+                "y": -360
+              }
+            },
+            {
+              "end": {
+                "x": 2025,
+                "y": -300
+              },
+              "length": 60,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 2025,
+                "y": -330
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 2025,
+                "y": -360
+              }
+            },
+            {
+              "end": {
+                "x": 1775,
+                "y": -300
+              },
+              "length": 250,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 1900,
+                "y": -300
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 2025,
+                "y": -300
+              }
+            },
+            {
+              "end": {
+                "x": 1775,
+                "y": -360
+              },
+              "length": 60,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 1775,
+                "y": -330
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1775,
+                "y": -300
+              }
+            }
+          ],
+          "patternIndex": 7,
+          "patternName": "Jacket_Cuff_R",
+          "status": "success"
+        },
+        "name": "Jacket_Cuff_R",
+        "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 1775,
+            "y": -360
+          },
+          {
+            "kind": "corner",
+            "x": 2025,
+            "y": -360
+          },
+          {
+            "kind": "corner",
+            "x": 2025,
+            "y": -300
+          },
+          {
+            "kind": "corner",
+            "x": 1775,
+            "y": -300
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-767a5e9fe7ef3fb115c1227c36be166b",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 7,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 0
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 0
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 0
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-d4f284c1575c6e762372fce05f3e3766",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 8,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 0
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 0
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 0
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 0
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791305947602,
+  "command_kinds": [
+    "pattern.create"
+  ],
+  "step_count": 1
+}

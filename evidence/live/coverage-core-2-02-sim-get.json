@@ -1,0 +1,97 @@
+{
+  "operation_id": "coverage-core-2-02-sim-get",
+  "arguments_hash": "904dc128984f0bd493007ca9cab655c5453471be7f9058d024e6d0f9f22d268d",
+  "document_id": "doc-909860365dad6a884196e743",
+  "expected_observation": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791309345349,
+  "updated_at": 1791309345506,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "904dc128984f0bd493007ca9cab655c5453471be7f9058d024e6d0f9f22d268d",
+      "completed_at": 1791309345.4258308,
+      "operation_id": "coverage-core-2-02-sim-get",
+      "result": {
+        "other_settings": {
+          "air_damping": "readback unavailable: no native getter",
+          "cg_finish_condition": "readback unavailable: no native getter",
+          "cg_iteration_count": "readback unavailable: no native getter",
+          "cg_residual": "readback unavailable: no native getter",
+          "cpu_count": "readback unavailable: no native getter",
+          "gravity_mm_s2": "readback unavailable: no native getter",
+          "ground_collision": "readback unavailable: no native getter",
+          "ground_height_mm": "readback unavailable: no native getter",
+          "layer_based_collision": "readback unavailable: no native getter",
+          "nonlinear": "readback unavailable: no native getter",
+          "number_of_simulation": "readback unavailable: no native getter",
+          "self_collision_avoidance_stiffness": "readback unavailable: no native getter",
+          "self_collision_iteration_count": "readback unavailable: no native getter",
+          "time_step_s": "readback unavailable: no native getter"
+        },
+        "quality": {
+          "available": true,
+          "mode": "gpu",
+          "quality": "normal",
+          "raw": [
+            0,
+            1
+          ]
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_quality_getter"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "time_step_s",
+          "number_of_simulation",
+          "cg_finish_condition",
+          "cg_iteration_count",
+          "cg_residual",
+          "self_collision_iteration_count",
+          "self_collision_avoidance_stiffness",
+          "layer_based_collision",
+          "nonlinear",
+          "gravity_mm_s2",
+          "air_damping",
+          "ground_collision",
+          "ground_height_mm",
+          "cpu_count"
+        ]
+      },
+      "before": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309345415,
+  "command_kinds": [
+    "simulation.settings.get"
+  ],
+  "step_count": 1
+}

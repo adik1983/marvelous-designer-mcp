@@ -1,0 +1,206 @@
+{
+  "operation_id": "tshirt-219b-43-usd",
+  "arguments_hash": "6e64cb1adb13a341cb3e55b84b61d874966b9c9554ef0bda5cde405103278f2c",
+  "document_id": "doc-a912829778ad7741936c1199",
+  "expected_observation": "obs-63d846feb64c20d6b31983fd824c937d",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-a912829778ad7741936c1199",
+  "requested_observation": "obs-63d846feb64c20d6b31983fd824c937d",
+  "status": "succeeded",
+  "created_at": 1791303870345,
+  "updated_at": 1791303870813,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "6e64cb1adb13a341cb3e55b84b61d874966b9c9554ef0bda5cde405103278f2c",
+      "completed_at": 1791303870.731751,
+      "operation_id": "tshirt-219b-43-usd",
+      "result": {
+        "artifact": {
+          "bytes": 2256869,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/tshirt.usd",
+          "sha256": "ca17002a2708d32f45bdbcdac8a1cfb9d63a13f08a6f6677e907e434eccacf48"
+        },
+        "artifacts": [
+          {
+            "bytes": 268542,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/Texture/Woven_Poplin_1_BASE_rgb_medium295314_DiffsueCombined.png",
+            "sha256": "9fde14f512b31411d37661b23157320b235119486ceca009583750f70124e713"
+          },
+          {
+            "bytes": 64430,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/Texture/Woven_Poplin_1_DISP295318.png",
+            "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+          },
+          {
+            "bytes": 4031,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/Texture/Woven_Poplin_1_MTL295322.png",
+            "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+          },
+          {
+            "bytes": 121106,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/Texture/Woven_Poplin_1_NRM295316.png",
+            "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+          },
+          {
+            "bytes": 43267,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/Texture/Woven_Poplin_1_ROUGH295320.png",
+            "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+          },
+          {
+            "bytes": 89694,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/Texture/stitch021812.png",
+            "sha256": "4306e6017b2f3394e1b75970101e7aa2afc385be154b73768ccec9d0bbfd5c35"
+          },
+          {
+            "bytes": 386,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/Texture/uv_checker378674.png",
+            "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+          },
+          {
+            "bytes": 2256869,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/tshirt.usd",
+            "sha256": "ca17002a2708d32f45bdbcdac8a1cfb9d63a13f08a6f6677e907e434eccacf48"
+          }
+        ],
+        "companion_files": 7,
+        "content_summary": {},
+        "file_format": {
+          "encoding": "usdc",
+          "format": "usd",
+          "magic": "PXR-USDC"
+        },
+        "format": "usd",
+        "resource_note": "Companion files are published at their staged relative layout; embedded absolute texture paths inside binary formats are not rewritten.",
+        "resource_paths_rewritten": false,
+        "returned_files": [
+          "tshirt.usd"
+        ],
+        "scale": 1,
+        "source_options": {
+          "bClothUnifiedUVCoordinates": false,
+          "bCreateUnifiedTexture": false,
+          "bExportAvatar": false,
+          "bExportFabric": true,
+          "bExportGarment": true,
+          "bIncludeHiddenObject": false,
+          "bSingleObject": false,
+          "bThin": true,
+          "bUnifiedUVCoordinates": false,
+          "scale": 1,
+          "weldType": "fully_unwelded"
+        },
+        "texture_bake_maps_requested": null,
+        "texture_bake_requested": false,
+        "units": "native export scale; FBX UnitScaleFactor reported when parsed; independent unit audit required",
+        "usd_options_applied": {
+          "m_metersPerUnit": 0.001
+        },
+        "usd_options_observed": {
+          "m_avatarPrimPath": "/Avatar",
+          "m_bAssignAvatar": true,
+          "m_bAssignGarment": true,
+          "m_bExportSimulationData": false,
+          "m_garmentPrimPath": "/Garment",
+          "m_metersPerUnit": 0.001,
+          "m_upAxis": 1
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "file_verified",
+        "checks": [
+          "native_returned_file_list_within_staging",
+          "format_magic_bytes",
+          "artifact_size_and_sha256"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "axis/unit conventions in the target engine",
+          "texture and material fidelity",
+          "garment quality",
+          "scene content beyond format magic bytes"
+        ]
+      },
+      "before": {
+        "document_id": "doc-a912829778ad7741936c1199",
+        "observation_id": "obs-63d846feb64c20d6b31983fd824c937d",
+        "project_name": "tshirt-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/tshirt-master.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-a912829778ad7741936c1199",
+        "observation_id": "obs-63d846feb64c20d6b31983fd824c937d",
+        "project_name": "tshirt-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/tshirt-master.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303870416,
+  "command_kinds": [
+    "export.usd"
+  ],
+  "step_count": 1
+}

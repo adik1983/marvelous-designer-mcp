@@ -1,0 +1,211 @@
+{
+  "checked_at": "2026-10-06T00:04:09.863Z",
+  "scope": "Actual installed MD 2026.1.149, saved two-panel fixture; not full feature/studio acceptance",
+  "checks": [
+    {
+      "name": "wire_tools_resources_prompts",
+      "passed": true,
+      "resources": 3,
+      "prompts": 1
+    },
+    {
+      "name": "two_real_clients_one_scene",
+      "passed": true,
+      "patterns": 2,
+      "sewing_groups": 3
+    },
+    {
+      "name": "durable_replay_no_duplicate_mutation",
+      "passed": true,
+      "operation_id": "mcp-live-baseline-001"
+    },
+    {
+      "name": "missing_stale_guards_and_external_path_rejected_without_mutation",
+      "passed": true
+    },
+    {
+      "name": "object_pagination_pattern_fabric_readback",
+      "passed": true
+    },
+    {
+      "name": "independent_qa_via_mcp",
+      "passed": true,
+      "file": "mcp-sewn-panels.obj",
+      "report": {
+        "schema_version": "1",
+        "validator": "marvelous-local-file-sanity-v1",
+        "artifact": {
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.obj",
+          "format": "obj",
+          "size_bytes": 140514,
+          "sha256": "52e1059567ac7689640437cb4c422c0f7be25234fa27258f29484335399efb39"
+        },
+        "profile": {},
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "UV coordinates extend beyond 0..1; intended scale, wrapping or UDIM/padding must be reviewed for the target pipeline",
+          "Material shader semantics, image content and appearance require target application review",
+          "OBJ units, cloth collision, sewing correctness, material physics and appearance require separate evidence"
+        ],
+        "metrics": {
+          "vertices": 882,
+          "faces": 1636,
+          "fan_triangles": 1636,
+          "triangular_faces": 1636,
+          "uv_coordinates": 882,
+          "normals": 882,
+          "missing_uv_corners": 0,
+          "bounds": {
+            "min": [
+              163.032684,
+              36.419292,
+              169.443604
+            ],
+            "max": [
+              270.94986,
+              203.426239,
+              214.812576
+            ]
+          },
+          "coordinate_units": "unspecified_by_OBJ",
+          "degenerate_fan_triangles": 0,
+          "faces_with_repeated_vertices": 0,
+          "boundary_edges": 124,
+          "nonmanifold_edges": 0,
+          "duplicate_faces": 0,
+          "connected_components": 2,
+          "unreferenced_vertices": 0,
+          "objects_and_groups": [
+            "mcp_pouch_back",
+            "mcp_pouch_front"
+          ],
+          "materials": [
+            "MCP_Test_Fabric_FRONT_1187"
+          ],
+          "material_libraries": [
+            "mcp-sewn-panels.mtl"
+          ],
+          "unexamined_records": {
+            "s": 2
+          },
+          "uv_bounds": {
+            "min": [
+              -100.000008,
+              -125
+            ],
+            "max": [
+              100,
+              125
+            ]
+          },
+          "uv_coordinates_outside_unit_square": 882,
+          "normal_length_range": {
+            "min": 0.9999992728902356,
+            "max": 1.000000697106757
+          },
+          "zero_length_normals": 0,
+          "material_resource_checks": {
+            "libraries": [
+              {
+                "reference": "mcp-sewn-panels.mtl",
+                "texture_maps": [],
+                "defined_materials": [
+                  "MCP_Test_Fabric_FRONT_1187"
+                ],
+                "errors": [],
+                "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.mtl",
+                "size_bytes": 221,
+                "sha256": "d5b24185604c71b9e378561706209b490b1ff2ad59a49c652e9facced136d804"
+              }
+            ],
+            "used_materials_resolved": true,
+            "missing_material_names": [],
+            "local_reference_integrity_passed": true,
+            "scope": "local declared MTL/material/texture file references; no shader or appearance validation"
+          }
+        },
+        "claims": {
+          "studio_quality": false,
+          "native_reopen": false,
+          "garment_construction": false,
+          "target_application_import": false
+        }
+      }
+    },
+    {
+      "name": "independent_qa_via_mcp",
+      "passed": true,
+      "file": "mcp-roundtrip-source.zprj",
+      "report": {
+        "schema_version": "1",
+        "validator": "marvelous-local-file-sanity-v1",
+        "artifact": {
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-roundtrip-source.zprj",
+          "format": "zprj",
+          "size_bytes": 234404,
+          "sha256": "3cd02fe5c675e959a920837c57813061422968cd2ee8fa56fdd017444db4f191"
+        },
+        "profile": {},
+        "passed": true,
+        "errors": [],
+        "warnings": [
+          "ZIP/CRC integrity does not prove native project semantics, editability, linked resources or successful MD reopen"
+        ],
+        "metrics": {
+          "members": 12,
+          "nonempty_files": 12,
+          "uncompressed_bytes": 186170,
+          "crc_read_bytes": 186170,
+          "crc_checked": true,
+          "member_names_sample": [
+            "clofiles.json",
+            "displaysettings.json",
+            "fitmapsettings.json",
+            "img_3dwindow_bg.png",
+            "mcp-roundtrip-source.cmp",
+            "mcp-roundtrip-source.cmt",
+            "mcp-roundtrip-source.cpt",
+            "mcp-roundtrip-source.osw",
+            "mcp-roundtrip-source.smp",
+            "mcp-roundtrip-source.xml",
+            "mcp-roundtrip-source.zpac",
+            "snapshotoptionsettings.json"
+          ],
+          "format_verification": "ZIP_container_only"
+        },
+        "claims": {
+          "studio_quality": false,
+          "native_reopen": false,
+          "garment_construction": false,
+          "target_application_import": false
+        }
+      }
+    },
+    {
+      "name": "bound_md_ui_and_mcp_image",
+      "passed": true,
+      "capture": {
+        "height": 2268,
+        "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-capture-1791245052443.png",
+        "scope": "Marvelous Designer window",
+        "status": "captured",
+        "width": 4170,
+        "window_id": 219
+      },
+      "encoded_image_bytes": 965308
+    }
+  ],
+  "wire_profiles": [
+    {
+      "era": "modern",
+      "revision": "2026-07-28"
+    },
+    {
+      "era": "legacy",
+      "revision": "2025-11-25"
+    }
+  ],
+  "tool_count": 27,
+  "passed": true
+}

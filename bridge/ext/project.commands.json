@@ -1,0 +1,113 @@
+[
+  {
+    "kind": "project.inspect",
+    "description": "Read-only project facts. info: project name/path, active workspace file name, base path ('//' project-relative folder), unsaved changes, asset share root. validate_file: CLO file-signature check (is_valid, file_type). metadata: current garment metadata. file_metadata: API metadata stored in a workspace CLO file (key-value JSON). libraries: color swatch tabs and asset share root (MD has no getter for custom libraries or swatch items).",
+    "mutating": false,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "project.inspect"},
+        "action": {"type": "string", "enum": ["info", "validate_file", "metadata", "file_metadata", "libraries"], "description": "Allowed: info, validate_file, metadata, file_metadata, libraries."},
+        "path": {"type": "string", "maxLength": 4096, "description": "validate_file (.zprj/.zpac/.zfab/.jfab/.avt/.pos/.zcmr) or file_metadata (.zfab/.jfab/.zprj/.zpac/.avt) in the workspace."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.GetActiveWorkspaceFileName", "utility_api.GetBasePath", "utility_api.CheckZPRJForUnsavedChanges",
+      "utility_api.GetAssetShareRoot", "utility_api.ValidateCLOFile", "utility_api.GetMetaDataForCurrentGarment",
+      "utility_api.GetAPIMetaData", "fabric_api.GetAPIMetaDataFromFile", "utility_api.GetColorSwatchLibraryTabList",
+      "utility_api.GetProjectName", "utility_api.GetProjectFilePath"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "project.manage",
+    "description": "Project files and metadata. new: recovery save, refuses while unsaved changes remain (a save prompt would block MD), verifies an empty garment. import_zprj (merge: append, garment and optionally avatar; scene/props, render properties, custom view and display settings only on request; optional translation), import_zpac, import_alembic (optional move_garment_to_start, translation): recovery_path required, verify scene counts changed. import_file: OBJ/FBX/glTF as avatar or trim (CLO notes it may show the importer dialog; md_import_mesh is the dialog-free OBJ/FBX path). export_zpac and save_thumbnail (PNG preview stored in a CLO file) write under artifacts/. set_metadata overwrites the garment metadata (string map as JSON), change_metadata sets one key. set_file_api_metadata writes API metadata (string map as JSON) into a CLO file under artifacts/ (staged copy, file readback, then replaced).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "project.manage"},
+        "action": {"type": "string", "enum": ["new", "import_zprj", "import_zpac", "import_file", "import_alembic", "export_zpac", "save_thumbnail", "set_metadata", "change_metadata", "set_file_api_metadata"], "description": "Allowed: new, import_zprj, import_zpac, import_file, import_alembic, export_zpac, save_thumbnail, set_metadata, change_metadata, set_file_api_metadata."},
+        "path": {"type": "string", "maxLength": 4096, "description": "Import input (import_zpac: garment package with clofiles.json — Modular .zmdr blocks are refused, they open a blocking dialog; import_file: .obj/.fbx/.gltf), output under artifacts/ (.zpac, .png) or set_file_api_metadata target (.zprj/.zpac/.zfab/.jfab/.avt under artifacts/)."},
+        "recovery_path": {"type": "string", "maxLength": 4096, "description": "New .zprj saved before the change."},
+        "source_path": {"type": "string", "maxLength": 4096, "description": "save_thumbnail: CLO file (.zprj/.zpac/.zfab/.avt)."},
+        "overwrite": {"type": "boolean"},
+        "thumbnail_index": {"type": "integer", "minimum": 0, "maximum": 16, "description": "save_thumbnail: index of the thumbnails stored in the file (count differs by format; default 0)."},
+        "load_avatar": {"type": "boolean", "description": "import_zprj (default false)."},
+        "load_garment": {"type": "boolean", "description": "import_zprj (default true)."},
+        "append": {"type": "boolean", "description": "import_zpac/import_file bAdd (default true)."},
+        "object_type": {"type": "string", "enum": ["avatar", "trim"], "description": "import_file: ImportObjectType 0 avatar or 1 trim."},
+        "api_metadata": {"type": "object", "additionalProperties": {"type": "string", "maxLength": 1024}, "description": "set_file_api_metadata: string values, at most 100 keys."},
+        "unit": {"type": "string", "enum": ["mm", "cm", "m", "inch", "feet", "auto"], "description": "import_alembic. Allowed: mm, cm, m, inch, feet, auto."},
+        "scale": {"type": "number", "minimum": 0.001, "maximum": 1000, "description": "import_alembic."},
+        "load_type": {"type": "integer", "minimum": 0, "maximum": 3, "description": "import_alembic aLoadType (values undocumented)."},
+        "align_to_ground": {"type": "boolean", "description": "import_alembic."},
+        "trace_patterns": {"type": "boolean", "description": "import_alembic: trace 2D patterns from the UV map."},
+        "add_arrangement_points": {"type": "boolean", "description": "import_alembic: fit arrangement points to the imported avatar (default false; needs an A/T-pose avatar, otherwise MD opens a blocking message box)."},
+        "auto_fitting_suit": {"type": "boolean", "description": "import_alembic: create a fitting suit (default false)."},
+        "metadata": {"type": "object", "additionalProperties": {"type": "string", "maxLength": 1024}, "description": "set_metadata: string values, at most 100 keys."},
+        "key": {"type": "string", "minLength": 1, "maxLength": 256, "description": "change_metadata."},
+        "value": {"type": "string", "maxLength": 1024, "description": "change_metadata."},
+        "load_scene_and_props": {"type": "boolean", "description": "import_zprj: also load the scene and props (default false)."},
+        "load_render_properties": {"type": "boolean", "description": "import_zprj: also load render properties (default false)."},
+        "load_custom_view": {"type": "boolean", "description": "import_zprj: also load custom views (default false)."},
+        "load_display_settings": {"type": "boolean", "description": "import_zprj: also load display settings (default false)."},
+        "morphing_frame_count": {"type": "integer", "minimum": 0, "maximum": 10000, "description": "import_alembic morphingFrameCount: frames over which the garment morphs to the imported avatar/motion (semantics per CLO; effect unverified)."},
+        "move_garment_to_start": {"type": "boolean", "description": "import_alembic boolMoveGarmentToStartPosition (no visible difference with an animation that starts in the avatar's current pose)."},
+        "translation_native": {"type": "object", "additionalProperties": false, "properties": {"x": {"type": "number", "minimum": -100000, "maximum": 100000}, "y": {"type": "number", "minimum": -100000, "maximum": 100000}, "z": {"type": "number", "minimum": -100000, "maximum": 100000}}, "description": "import_zprj/import_alembic translationValueX/Y/Z. import_zprj: millimetres (live: x 300 moved the merged garment by +300 mm; the option's unit getter is not readable in MD 2026.1.219); import_alembic: the file unit (aUnit)."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.NewProject", "utility_api.CheckZPRJForUnsavedChanges", "import_api.ImportZprj",
+      "import_api.ImportZpac", "import_api.ImportFile", "import_api.ImportAlembic", "export_api.ExportZPac",
+      "utility_api.SaveCLOFileThumbnail", "utility_api.SetMetaDataForCurrentGarment",
+      "utility_api.ChangeMetaDataValueForCurrentGarment", "utility_api.GetMetaDataForCurrentGarment",
+      "utility_api.SetAPIMetaData", "utility_api.GetAPIMetaData", "export_api.ExportZPrj", "export_api.GetAvatarCount",
+      "export_api.GetAvatarNameList", "ApiTypes.ImportZPRJOption", "ApiTypes.ImportAlembicOption",
+      "ApiTypes.ImportExportOption"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "library.manage",
+    "description": "MD's global user library (outside the project; recovery saves do not undo it). Custom libraries: create_library, delete_library, add_folder (workspace folder), delete_folder (by index; MD has no listing getter). Color swatch tabs: add_swatch (new swatch: tab_name is the palette name and the .aco file name; colors 0..255 keyed by PLM ID, stable IDs generated when plm_id is omitted; returns the .aco file), add_swatch_files/load_swatch_files (workspace files), rename_tab, delete_tab (exact name, never case-insensitive); tab list readback. Modular categories: add_style, add_line, add_block_type (category_path = folder under artifacts/).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "library.manage"},
+        "action": {"type": "string", "enum": ["create_library", "delete_library", "add_folder", "delete_folder", "add_swatch", "add_swatch_files", "load_swatch_files", "rename_tab", "delete_tab", "rename_item", "delete_item", "add_style", "add_line", "add_block_type"], "description": "Allowed: create_library, delete_library, add_folder, delete_folder, add_swatch, add_swatch_files, load_swatch_files, rename_tab, delete_tab, rename_item, delete_item, add_style, add_line, add_block_type."},
+        "library_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "folder_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "folder_path": {"type": "string", "maxLength": 4096, "description": "add_folder: existing workspace folder."},
+        "tab_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "new_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "item_index": {"type": "integer", "minimum": 0, "maximum": 9999},
+        "colors": {"type": "array", "minItems": 1, "maxItems": 512, "description": "add_swatch.", "items": {"type": "object", "additionalProperties": false, "required": ["name", "r", "g", "b"], "properties": {"name": {"type": "string", "minLength": 1, "maxLength": 128}, "r": {"type": "integer", "minimum": 0, "maximum": 255}, "g": {"type": "integer", "minimum": 0, "maximum": 255}, "b": {"type": "integer", "minimum": 0, "maximum": 255}, "plm_id": {"type": "string", "minLength": 1, "maxLength": 64, "description": "Unique PLM ID (default: stable ID from tab_name + name)."}, "api_metadata": {"type": "object", "additionalProperties": {"type": "string", "maxLength": 1024}, "description": "Per-color API metadata (sent as JSON)."}}}},
+        "paths": {"type": "array", "items": {"type": "string", "maxLength": 4096}, "minItems": 1, "maxItems": 50, "description": "Swatch files (.aco/.ase/.csv/.txt/.xml/.json) in the workspace."},
+        "style_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "line_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "block_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "block_type": {"type": "integer", "minimum": 0, "maximum": 26, "description": "CLO block type: 0 front body, 1 back body, 2 full body, 3 sleeves, 4 collar, 5-9 raglan front/back/full body/sleeve/collar, 10 hem, 11 placket front, 12 cuff, 13-15 front/back/full skirt, 16-24 pants (front, back, left, right, front left, front right, back left, back right, full), 25 waistband, 26 cuff leg."},
+        "category_path": {"type": "string", "maxLength": 4096, "description": "Folder under artifacts/ (created if missing)."},
+        "thumbnail_path": {"type": "string", "maxLength": 4096, "description": "Workspace .png/.jpg."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.CreateUserCustomLibrary", "utility_api.DeleteUserCustomLibrary",
+      "utility_api.AddUserCustomLibraryFolder", "utility_api.DeleteUserCustomLibraryFolder",
+      "utility_api.AddColorSwatch", "utility_api.AddLibraryColorSwatchList", "utility_api.LoadLibraryColorSwatchList",
+      "utility_api.SetColorSwatchLibraryTabName", "utility_api.DeleteColorSwatchLibraryTabByName",
+      "utility_api.SetColorSwatchListItemName", "utility_api.DeleteColorSwatchListItem",
+      "utility_api.GetColorSwatchLibraryTabList", "utility_api.AddStyleToCategory", "utility_api.AddLineToCategory",
+      "utility_api.AddBlockTypeToStyle", "ApiTypes.CloApiRgb"
+    ],
+    "verification": "native_readback"
+  }
+]

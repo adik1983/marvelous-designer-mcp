@@ -1,0 +1,67 @@
+{
+  "operation_id": "coverage-core-2-10-sew",
+  "arguments_hash": "a1b35ef99d3817e67285917b4cce65cda460b6a11f9ecb2f41091fed38c77b36",
+  "document_id": "doc-522bf8dbb103ef1d294467b1",
+  "expected_observation": "obs-547d9289fd79935869f604a2b8c8db32",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-522bf8dbb103ef1d294467b1",
+  "requested_observation": "obs-b1e7737f3fc40fe2bd907fb5f5394928",
+  "status": "succeeded",
+  "created_at": 1791309349972,
+  "updated_at": 1791309350129,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "a1b35ef99d3817e67285917b4cce65cda460b6a11f9ecb2f41091fed38c77b36",
+      "completed_at": 1791309350.094329,
+      "operation_id": "coverage-core-2-10-sew",
+      "result": {
+        "group_index": 0,
+        "line_a": 1,
+        "line_b": 3,
+        "line_lengths_mm": [
+          400,
+          400
+        ],
+        "pattern_a": 0,
+        "pattern_b": 1
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_group_count_increment",
+          "native_group_membership_both_patterns"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-b1e7737f3fc40fe2bd907fb5f5394928",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 3,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-547d9289fd79935869f604a2b8c8db32",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 3,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309350038,
+  "command_kinds": [
+    "sewing.create"
+  ],
+  "step_count": 1
+}

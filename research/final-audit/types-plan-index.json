@@ -1,0 +1,3372 @@
+{
+  "checked_on": "2026-10-06",
+  "entries": [
+    {
+      "id": "ApiTypes.AlembicUnit",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28"
+      ],
+      "members": [
+        "MEASURE_UNIT_8_6_FEET",
+        "MEASURE_UNIT_8_FEET",
+        "MEASURE_UNIT_AUTO",
+        "MEASURE_UNIT_CM",
+        "MEASURE_UNIT_FEET",
+        "MEASURE_UNIT_INCH",
+        "MEASURE_UNIT_M",
+        "MEASURE_UNIT_MM"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.AttachFileInfo",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F30"
+      ],
+      "members": [
+        "fileName",
+        "filePath"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.BUTTON_PAIR_EDGE_ORIGIN_BOTTOM",
+      "kind": "ButtonPairEdgeOrigin",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.BUTTON_PAIR_EDGE_ORIGIN_TOP",
+      "kind": "ButtonPairEdgeOrigin",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ButtonPairEdgeOrigin",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "BUTTON_PAIR_EDGE_ORIGIN_BOTTOM",
+        "BUTTON_PAIR_EDGE_ORIGIN_TOP",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ButtonPairPlacementOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "buttonAngleDegree",
+        "buttonHeadStyleIndex",
+        "buttonholeAngleDegree",
+        "buttonholeHeight",
+        "buttonholeStyleIndex",
+        "buttonholeWidth",
+        "edgeOrigin"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_CENTER",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_DOWN",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_LEFT",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_LEFT_DOWN",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_LEFT_UP",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_RIGHT",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_RIGHT_DOWN",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_RIGHT_UP",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLOAPI_ANCHOR_UP",
+      "kind": "CloApiAnchorPoint",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLO_API_TECH_PACK",
+      "kind": "ExportTechPackType",
+      "is_class": false,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLO_DUMMY",
+      "kind": "ExportTechPackType",
+      "is_class": false,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLO_SET_SREST",
+      "kind": "ExportTechPackType",
+      "is_class": false,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLO_SET_TECH_PACK",
+      "kind": "ExportTechPackType",
+      "is_class": false,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CLO_TECH_PACK",
+      "kind": "ExportTechPackType",
+      "is_class": false,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.COMPONENT_BACK",
+      "kind": "MaterialTargetComponent",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.COMPONENT_BUTTON",
+      "kind": "MaterialTargetComponent",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.COMPONENT_FRONT",
+      "kind": "MaterialTargetComponent",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.COMPONENT_NONE",
+      "kind": "MaterialTargetComponent",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.COMPONENT_SIDE",
+      "kind": "MaterialTargetComponent",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.COMPONENT_THREAD",
+      "kind": "MaterialTargetComponent",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CleanedPathResult",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F30"
+      ],
+      "members": [
+        "detected_type",
+        "http_safe_filename",
+        "isolated_filename",
+        "universal_clean_path",
+        "windows_long_path_variant",
+        "windows_native_path"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiAnchorPoint",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F18"
+      ],
+      "members": [
+        "CLOAPI_ANCHOR_CENTER",
+        "CLOAPI_ANCHOR_DOWN",
+        "CLOAPI_ANCHOR_LEFT",
+        "CLOAPI_ANCHOR_LEFT_DOWN",
+        "CLOAPI_ANCHOR_LEFT_UP",
+        "CLOAPI_ANCHOR_RIGHT",
+        "CLOAPI_ANCHOR_RIGHT_DOWN",
+        "CLOAPI_ANCHOR_RIGHT_UP",
+        "CLOAPI_ANCHOR_UP",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiAvatarMeasurement",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F15"
+      ],
+      "members": [
+        "basicLength",
+        "measurementName",
+        "measurementType",
+        "surfaceLength",
+        "unit",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiGraphicDimensions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F18"
+      ],
+      "members": [
+        "height",
+        "width"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiGraphicPlacementPoints",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F18"
+      ],
+      "members": [
+        "center",
+        "corners",
+        "edgeCenters"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiGraphicPosition",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F18"
+      ],
+      "members": [
+        "x",
+        "y"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiInternalShape",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "intersections",
+        "lines",
+        "name"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiIntersectionPoint",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "coordinate",
+        "lineANumber",
+        "lineBNumber"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiLine",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "end",
+        "lineNumber",
+        "start"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiPoint",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "x",
+        "y"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiRestRequest",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F30"
+      ],
+      "members": [
+        "attachements",
+        "formData",
+        "header",
+        "method",
+        "payload",
+        "url"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiRestResponse",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F30"
+      ],
+      "members": [
+        "buffer",
+        "header",
+        "responseCode"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiRgb",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "B",
+        "G",
+        "R"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloApiRgba",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "A",
+        "B",
+        "G",
+        "R"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.CloGroundData",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F09"
+      ],
+      "members": [
+        "avg_pos",
+        "b",
+        "g",
+        "index",
+        "r",
+        "y"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.DEFAULT_WELDED",
+      "kind": "WELD_TYPE",
+      "is_class": false,
+      "families": [
+        "F28"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ExportDxfOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [
+        "m_ExportBBType",
+        "m_ExportDXFFormatType",
+        "m_RotateAngle",
+        "m_bCheckedConvertCtoS",
+        "m_bDuplicateNotch",
+        "m_bExportSelectedPatterns",
+        "m_bExportWithoutBaselines",
+        "m_bExportWithoutGrading",
+        "m_bMetric",
+        "m_bOptimizeCurvePoints",
+        "m_fScale"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ExportTechPackType",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [
+        "CLO_API_TECH_PACK",
+        "CLO_DUMMY",
+        "CLO_SET_SREST",
+        "CLO_SET_TECH_PACK",
+        "CLO_TECH_PACK",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ExportTechpackOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [
+        "m_AuthenticationKeyForAPI",
+        "m_ExportType",
+        "m_ShowBaseLineFor3DCapturePerColorway",
+        "m_bCaptureHighResolutionFrontThumbnail",
+        "m_bCaptureItemThumbnail",
+        "m_bCapturePatternLayoutThumbnail",
+        "m_bCapturePatternLayoutThumbnailForCloset2DPatternWindow",
+        "m_bCapturePatternLayoutThumbnailWithFabricMark",
+        "m_bCapturePatternLayoutThumbnailWithTrimMark",
+        "m_bCaptureSceneThumbnailWithAvatar",
+        "m_bCaptureSceneThumbnailWithMark",
+        "m_bCaptureSceneThumbnailWithoutAvatar",
+        "m_bCaptureTurntableThumbnail",
+        "m_bExportTextures",
+        "m_bSaveZpac",
+        "m_bSaveZprj",
+        "m_bShowModalProgressBar",
+        "m_bUseAverageColor",
+        "m_bUseCustomImageAsThumbnail"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ExportUSDOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28"
+      ],
+      "members": [
+        "m_avatarPrimPath",
+        "m_bAssignAvatar",
+        "m_bAssignGarment",
+        "m_bAssignSceneNProp",
+        "m_bExportSimulationData",
+        "m_bExportStrandData",
+        "m_garmentPrimPath",
+        "m_metersPerUnit",
+        "m_sceneNPropPrimPath",
+        "m_upAxis"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.FULLY_UNWELDED",
+      "kind": "WELD_TYPE",
+      "is_class": false,
+      "families": [
+        "F28"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.FULLY_WELDED",
+      "kind": "WELD_TYPE",
+      "is_class": false,
+      "families": [
+        "F28"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.GRAPHIC_REMOVE_BROWSER_ONLY",
+      "kind": "GraphicRemoveMode",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.GRAPHIC_REMOVE_PATTERN_AND_BROWSER",
+      "kind": "GraphicRemoveMode",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.GRAPHIC_REMOVE_PATTERN_ONLY",
+      "kind": "GraphicRemoveMode",
+      "is_class": false,
+      "families": [
+        "F18"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.GraphicRemoveMode",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F18"
+      ],
+      "members": [
+        "GRAPHIC_REMOVE_BROWSER_ONLY",
+        "GRAPHIC_REMOVE_PATTERN_AND_BROWSER",
+        "GRAPHIC_REMOVE_PATTERN_ONLY",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.HI_RES_TOLERANCE_COLLISION_THICKNESS",
+      "kind": "HI_RES_TOLERANCE_TYPE",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.HI_RES_TOLERANCE_PARTICLE_DISTANCE",
+      "kind": "HI_RES_TOLERANCE_TYPE",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.HI_RES_TOLERANCE_SKIN_OFFSET",
+      "kind": "HI_RES_TOLERANCE_TYPE",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.HI_RES_TOLERANCE_TYPE",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "HI_RES_TOLERANCE_COLLISION_THICKNESS",
+        "HI_RES_TOLERANCE_PARTICLE_DISTANCE",
+        "HI_RES_TOLERANCE_SKIN_OFFSET",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ImportAlembicOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28"
+      ],
+      "members": [
+        "aLoadType",
+        "aScale",
+        "aUnit",
+        "boolAddArrangementPoints",
+        "boolAlignBottonToGround",
+        "boolAutoCreateFittingSuit",
+        "boolMoveGarmentToStartPosition",
+        "boolTrace2DPatternsFromUVMap",
+        "morphingFrameCount",
+        "translationValueX",
+        "translationValueY",
+        "translationValueZ"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ImportDxfOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28",
+        "F35"
+      ],
+      "members": [
+        "m_Angle",
+        "m_Scale",
+        "m_SwapCuttingLineAndSewingLine",
+        "m_bAppend",
+        "m_bAutoDistribute",
+        "m_bAutoScale",
+        "m_bAutoTraceAsInternalLines",
+        "m_bConvertToSeamAllowance",
+        "m_bImportAllDrawCurvePoint",
+        "m_bImportNotchTo",
+        "m_bImportPatternAnnotation",
+        "m_bIncludeNotchs",
+        "m_bOptimizeAllCurvePoints",
+        "m_bRemoveNonGradingPoints",
+        "m_eNotchImportPlacement"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ImportExportOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28"
+      ],
+      "members": [
+        "ImportObjectType",
+        "axisX",
+        "axisY",
+        "axisZ",
+        "bAdd",
+        "bAddArrangementPoints",
+        "bAutoCreateFittingSuit",
+        "bAutoTranslate",
+        "bAvatarUnifiedUVCoordinates",
+        "bClothUnifiedUVCoordinates",
+        "bCreateAvatarBlendShapeAnimation",
+        "bCreateAvatarCacheAnimation",
+        "bCreateAvatarJointAnimation",
+        "bCreateCamera",
+        "bCreateClothCacheAnimation",
+        "bCreateMetallicRoughnessMap",
+        "bCreateUnifiedTexture",
+        "bDiffuseColorCombined",
+        "bEmbedded",
+        "bExcludeAmbient",
+        "bExportAvatar",
+        "bExportFabric",
+        "bExportGarment",
+        "bExportLight",
+        "bIncludeAvatarShape",
+        "bIncludeHiddenObject",
+        "bIncludeInnerShape",
+        "bInvertX",
+        "bInvertY",
+        "bInvertZ",
+        "bMetaData",
+        "bMoveGarment",
+        "bOpacityMap",
+        "bSaveColorWays",
+        "bSaveColorWaysSingleFile",
+        "bSaveInZip",
+        "bSingleObject",
+        "bSizeAndPoseFromAvatar",
+        "bThin",
+        "bTrace2DPatternsUVMap",
+        "bUnifiedDiffuseMap",
+        "bUnifiedDisplacementMap",
+        "bUnifiedMetalnessMap",
+        "bUnifiedNormalMap",
+        "bUnifiedOpacityMap",
+        "bUnifiedRoughnessMap",
+        "bUnifiedUVCoordinates",
+        "bUseInifinteSeams",
+        "buttonList",
+        "fbxSdkVersion",
+        "graphicList",
+        "m_AuthenticationKeyForAPI",
+        "patternList",
+        "scale",
+        "translationValueX",
+        "translationValueY",
+        "translationValueZ",
+        "unifiedTextureBakeMargin",
+        "unifiedTextureBakeRelateive",
+        "unifiedTextureFillSeamSize",
+        "unifiedTextureSize",
+        "weldType",
+        "zipperList"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ImportZPRJOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28"
+      ],
+      "members": [
+        "bAppend",
+        "bLoadAvatar",
+        "bLoadCustomView",
+        "bLoadDisplaySettings",
+        "bLoadGarment",
+        "bLoadRenderProperties",
+        "bLoadSceneAndProps",
+        "translationUnit",
+        "translationValueX",
+        "translationValueY",
+        "translationValueZ"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialBaseColorMapOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "desaturate_enabled",
+        "has_map",
+        "image_path",
+        "recolor_enabled",
+        "shadow_brightness",
+        "shadow_intensity",
+        "switch_enabled",
+        "transformation"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialBaseColorOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "color_hex_or_name",
+        "map"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialContextOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "materialType",
+        "printType",
+        "targetComponent",
+        "textureMappingType"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialDisplacementMapOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "amount_mm",
+        "clipping_mm",
+        "has_displacement_map",
+        "image_path",
+        "keep_continuity",
+        "particle_distance_mm",
+        "shift_mm"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialFaceOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "GetBaseColorMap",
+        "GetDisplacementMap",
+        "GetMetalnessMap",
+        "GetNormalMap",
+        "GetOpacityMap",
+        "GetPresentMaps",
+        "GetRoughnessMap",
+        "base_color",
+        "displacement_map",
+        "normal_map",
+        "opacity",
+        "reflection",
+        "texture_mapping",
+        "type"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialMapTransformationOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "angle",
+        "aspect_ratio_on",
+        "height_mm",
+        "height_percent",
+        "position_x_mm",
+        "position_y_mm",
+        "width_mm",
+        "width_percent"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialMetalnessMapOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "has_map",
+        "image_path",
+        "transformation"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialNormalMapOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "has_normal_map",
+        "image_path",
+        "intensity",
+        "transformation"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialOpacityMapOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "has_map",
+        "image_path",
+        "mode",
+        "transformation"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialOpacityOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "map",
+        "opacity_value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialPropertyOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "GetBackFaceOptions",
+        "GetContext",
+        "GetFrontFaceOptions",
+        "GetSelectedFaceOptions",
+        "GetSideFaceOptions",
+        "back",
+        "contextOptions",
+        "front",
+        "material_type",
+        "physical_preset",
+        "physical_thickness_mm",
+        "physical_type",
+        "side"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialReflectionOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "metalness",
+        "metalness_map",
+        "reflection_intensity",
+        "roughness"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialRoughnessOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "has_map",
+        "image_path",
+        "invert",
+        "map_intensity",
+        "type"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MaterialTargetComponent",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "COMPONENT_BACK",
+        "COMPONENT_BUTTON",
+        "COMPONENT_FRONT",
+        "COMPONENT_NONE",
+        "COMPONENT_SIDE",
+        "COMPONENT_THREAD",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.MimeData",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F30"
+      ],
+      "members": [
+        "mimeNmae",
+        "mimeType",
+        "mimeValue"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OBJECT_BROWSER_CATEGORY",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "OB_BUTTON",
+        "OB_BUTTONHOLE",
+        "OB_FABRIC",
+        "OB_GRAPHIC",
+        "OB_PUCKERING",
+        "OB_TOPSTITCH",
+        "OB_TRIM",
+        "OB_ZIPPER",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_BUTTON",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_BUTTONHOLE",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_FABRIC",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_GRAPHIC",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_PUCKERING",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TOPSTITCH",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TRIM",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_AVATAR",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_BUTTON",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_BUTTON_HOLE",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_FABRIC",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_GRADING",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_GRAPHIC",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_PATTERN",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_POM",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_PUCKERING",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_TOPSTITCH",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_TRIM",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_TYPE_ZIPPER",
+      "kind": "ObjectBrowserType",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.OB_ZIPPER",
+      "kind": "OBJECT_BROWSER_CATEGORY",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ObjRegisterOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F22"
+      ],
+      "members": [
+        "addToObjectBrowser",
+        "axisX",
+        "axisY",
+        "axisZ",
+        "invertX",
+        "invertY",
+        "invertZ",
+        "objFilePath",
+        "objectType",
+        "pullerMeshNames",
+        "pullerPositionX",
+        "pullerPositionY",
+        "pullerPositionZ",
+        "scaleUnit",
+        "scaleValue",
+        "secondObjFilePath",
+        "sliderMeshNames",
+        "teethSpace"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ObjectBrowserContextOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "bIncludePrints",
+        "bIncludeUnusedObjects",
+        "bShowAllColorways",
+        "colorwayIndex",
+        "folderName",
+        "showAllColorways",
+        "styleChipIndex",
+        "subItemIndex",
+        "targetPrint",
+        "type"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ObjectBrowserResult",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "message",
+        "objectUid",
+        "success"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ObjectBrowserType",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "OB_TYPE_AVATAR",
+        "OB_TYPE_BUTTON",
+        "OB_TYPE_BUTTON_HOLE",
+        "OB_TYPE_FABRIC",
+        "OB_TYPE_GRADING",
+        "OB_TYPE_GRAPHIC",
+        "OB_TYPE_PATTERN",
+        "OB_TYPE_POM",
+        "OB_TYPE_PUCKERING",
+        "OB_TYPE_TOPSTITCH",
+        "OB_TYPE_TRIM",
+        "OB_TYPE_ZIPPER",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotColorwayOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "ColorwayOption",
+        "m_customSelectColorwayIndexes"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotImageOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "FabricTextureOpacity",
+        "ShowFabricTexture",
+        "ShowGraphicTexture",
+        "ShowPatternTexture"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotInformationOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "ButtonHoleType",
+        "GradingSizeNameType",
+        "GrainLineType",
+        "LineLengthType",
+        "Measurement2DType",
+        "NestInformationType",
+        "PatternAnnotationType",
+        "PatternNameType",
+        "SeamTapingType",
+        "ShowButtonHole",
+        "ShowGradingSizeName",
+        "ShowGrainLine",
+        "ShowLineLength",
+        "ShowMeasurement2D",
+        "ShowNestInformation",
+        "ShowPatternAnnotation",
+        "ShowPatternName",
+        "ShowSeamTaping"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotLineOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "BaselineColor",
+        "BaselineType",
+        "GraphicOutlineColor",
+        "GraphicOutlineType",
+        "InternalLineColor",
+        "InternalLineType",
+        "NotchColor",
+        "NotchType",
+        "PatternOutLineType",
+        "PatternOutlineColor",
+        "ReferenceLineColor",
+        "ReferenceLineType",
+        "SeamAllowanceColor",
+        "SeamAllowanceType",
+        "ShowBaseline",
+        "ShowGraphicOutline",
+        "ShowInternalLine",
+        "ShowNotch",
+        "ShowPatternOutline",
+        "ShowReferenceLine",
+        "ShowSeamAllowance",
+        "ShowSymmetricInstanceLine",
+        "SymmetricInstanceLineColor",
+        "SymmetricInstanceLineType"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotLineType",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "DashedLine",
+        "DefualtLine",
+        "DottedLine"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotPaperPreset",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "A3",
+        "A4",
+        "B4",
+        "B5",
+        "Custom",
+        "Legal",
+        "Letter",
+        "Tabloid",
+        "WideFormat_24",
+        "WideFormat_36",
+        "WideFormat_44",
+        "oneToOne"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotPaperUnit",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "Centimeters",
+        "Inches",
+        "Milimeters",
+        "Pixel"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotPrintType",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "ActualSize",
+        "ShrinkToFit"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PatternSnapShotSizeOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F03",
+        "F34"
+      ],
+      "members": [
+        "m_height",
+        "m_orientation",
+        "m_paperPreset",
+        "m_resolution",
+        "m_unit",
+        "m_width"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.PropertyEditorContextOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "mapType",
+        "materialSide"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.RenderImageVideoOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F27"
+      ],
+      "members": [
+        "m_AnimationFPS",
+        "m_ColorHex",
+        "m_Colorway",
+        "m_FileName",
+        "m_FilePath",
+        "m_FrameDuration",
+        "m_Height",
+        "m_ImageCount",
+        "m_ImageFormat",
+        "m_ImageSize",
+        "m_ImageVideo",
+        "m_Orientation",
+        "m_Region",
+        "m_Resolution",
+        "m_RotationAngle",
+        "m_RotationAxis",
+        "m_RotationAxisX",
+        "m_RotationAxisZ",
+        "m_RotationDirection",
+        "m_Texture",
+        "m_TotalDuration",
+        "m_Unit",
+        "m_VideoFormat",
+        "m_ViewPoint",
+        "m_Width",
+        "m_bAnimSaveGIF",
+        "m_bAnimationSaveVideo",
+        "m_bBackgroundCrop",
+        "m_bMaintainRatio",
+        "m_bPanaromicColorways",
+        "m_bPanaromicCustomView",
+        "m_bSaveGIF",
+        "m_bSaveHtml",
+        "m_bTransparency",
+        "m_bTurnTableSaveVideo"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.RenderPropertyOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F27"
+      ],
+      "members": [
+        "m_BurnValue",
+        "m_ColorMappingType",
+        "m_ImageFilterSize",
+        "m_LightQuality",
+        "m_MaterialQuality",
+        "m_MaxRenderTime",
+        "m_NoiseThreshold",
+        "m_RenderEngineType",
+        "m_SeamPuckeringIntensity",
+        "m_bCPUSupporting",
+        "m_bKnitWearFrustumCulling",
+        "m_bKnitWearLOD",
+        "m_bLinearWorkFlow",
+        "m_bLowGPUPriority"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_ERROR_CREATE_FAILED",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_ERROR_EMPTY_SEGMENT",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_ERROR_INVALID_INNER_SHAPE",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_ERROR_INVALID_LINE",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_ERROR_INVALID_PATTERN",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_ERROR_NO_PATTERN_EDITOR",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_ERROR_RATIO_OUT_OF_RANGE",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SEAMLINE_PAIR_SUCCESS",
+      "kind": "SeamlinePairGroupResult",
+      "is_class": false,
+      "families": [
+        "F02"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SELECTED_WELDED",
+      "kind": "WELD_TYPE",
+      "is_class": false,
+      "families": [
+        "F28"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.SeamlinePairGroupResult",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F02"
+      ],
+      "members": [
+        "SEAMLINE_PAIR_ERROR_CREATE_FAILED",
+        "SEAMLINE_PAIR_ERROR_EMPTY_SEGMENT",
+        "SEAMLINE_PAIR_ERROR_INVALID_INNER_SHAPE",
+        "SEAMLINE_PAIR_ERROR_INVALID_LINE",
+        "SEAMLINE_PAIR_ERROR_INVALID_PATTERN",
+        "SEAMLINE_PAIR_ERROR_NO_PATTERN_EDITOR",
+        "SEAMLINE_PAIR_ERROR_RATIO_OUT_OF_RANGE",
+        "SEAMLINE_PAIR_SUCCESS",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TEXTURE_MAP_BASE_COLOR",
+      "kind": "TextureMapTarget",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TEXTURE_MAP_DISPLACEMENT",
+      "kind": "TextureMapTarget",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TEXTURE_MAP_METALNESS",
+      "kind": "TextureMapTarget",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TEXTURE_MAP_NORMAL",
+      "kind": "TextureMapTarget",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TEXTURE_MAP_OPACITY",
+      "kind": "TextureMapTarget",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TEXTURE_MAP_ROUGHNESS",
+      "kind": "TextureMapTarget",
+      "is_class": false,
+      "families": [
+        "F17"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TextureMapTarget",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "TEXTURE_MAP_BASE_COLOR",
+        "TEXTURE_MAP_DISPLACEMENT",
+        "TEXTURE_MAP_METALNESS",
+        "TEXTURE_MAP_NORMAL",
+        "TEXTURE_MAP_OPACITY",
+        "TEXTURE_MAP_ROUGHNESS",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.TransformOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F17"
+      ],
+      "members": [
+        "angle",
+        "aspectRatioFixed",
+        "heightMm",
+        "heightPercent",
+        "posX",
+        "posY",
+        "widthMm",
+        "widthPercent"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.VideoExportOption",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28"
+      ],
+      "members": [
+        "endFrame",
+        "fps",
+        "height",
+        "startFrame",
+        "width"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.WELD_TYPE",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F28"
+      ],
+      "members": [
+        "DEFAULT_WELDED",
+        "FULLY_UNWELDED",
+        "FULLY_WELDED",
+        "SELECTED_WELDED",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.WindControllerOptions",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F26"
+      ],
+      "members": [
+        "bWindActive",
+        "decay",
+        "frequency",
+        "rotationX",
+        "rotationY",
+        "rotationZ",
+        "strength",
+        "turbulence",
+        "windType",
+        "x",
+        "y",
+        "z"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_OBJECT_BOTTOM_CLOSED_STOPPER",
+      "kind": "ZipperObjectType",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_OBJECT_BOTTOM_OPEN_STOPPER",
+      "kind": "ZipperObjectType",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_OBJECT_PULLER",
+      "kind": "ZipperObjectType",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_OBJECT_SLIDER",
+      "kind": "ZipperObjectType",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_OBJECT_SLIDER_PULLER",
+      "kind": "ZipperObjectType",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_OBJECT_TEETH",
+      "kind": "ZipperObjectType",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_OBJECT_TOP_STOPPER",
+      "kind": "ZipperObjectType",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_8_6_FEET",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_8_FEET",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_AUTO",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_CM",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_FEET",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_INCH",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_M",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZIPPER_SCALE_MM",
+      "kind": "ZipperScaleUnit",
+      "is_class": false,
+      "families": [
+        "F22"
+      ],
+      "members": [],
+      "evidence": "runtime-details.json",
+      "disposition": "constant_alias",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZipperObjectType",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F22"
+      ],
+      "members": [
+        "ZIPPER_OBJECT_BOTTOM_CLOSED_STOPPER",
+        "ZIPPER_OBJECT_BOTTOM_OPEN_STOPPER",
+        "ZIPPER_OBJECT_PULLER",
+        "ZIPPER_OBJECT_SLIDER",
+        "ZIPPER_OBJECT_SLIDER_PULLER",
+        "ZIPPER_OBJECT_TEETH",
+        "ZIPPER_OBJECT_TOP_STOPPER",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    },
+    {
+      "id": "ApiTypes.ZipperScaleUnit",
+      "kind": "pybind11_type",
+      "is_class": true,
+      "families": [
+        "F22"
+      ],
+      "members": [
+        "ZIPPER_SCALE_8_6_FEET",
+        "ZIPPER_SCALE_8_FEET",
+        "ZIPPER_SCALE_AUTO",
+        "ZIPPER_SCALE_CM",
+        "ZIPPER_SCALE_FEET",
+        "ZIPPER_SCALE_INCH",
+        "ZIPPER_SCALE_M",
+        "ZIPPER_SCALE_MM",
+        "name",
+        "value"
+      ],
+      "evidence": "runtime-details.json",
+      "disposition": "schema_dependency_candidate",
+      "endpoint_presence_implied": false,
+      "defaults_and_semantics_verified": false,
+      "work_packages": [
+        "M-01",
+        "M-05",
+        "M-06"
+      ]
+    }
+  ]
+}

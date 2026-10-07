@@ -1,0 +1,133 @@
+{
+  "operation_id": "coverage-core-2-01-api-inventory",
+  "arguments_hash": "b8fa4ea5838b858fd8b8c354108d0fe8fd7199b5299fddcf23e255dfd2fc482c",
+  "document_id": "doc-909860365dad6a884196e743",
+  "expected_observation": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791309345093,
+  "updated_at": 1791309345248,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "b8fa4ea5838b858fd8b8c354108d0fe8fd7199b5299fddcf23e255dfd2fc482c",
+      "completed_at": 1791309345.18417,
+      "operation_id": "coverage-core-2-01-api-inventory",
+      "result": {
+        "artifact": {
+          "bytes": 242309,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/api-inventory.json",
+          "sha256": "84afea41a92de3f6cb1a4677bcefa373452ab792333e874edabc4d25c7b457c7"
+        },
+        "baseline_available": true,
+        "comparison": {
+          "ApiTypes": {
+            "added": [],
+            "baseline_count": 150,
+            "count": 150,
+            "removed": [],
+            "signature_or_member_changes": []
+          },
+          "export_api": {
+            "added": [],
+            "baseline_count": 40,
+            "count": 40,
+            "removed": [],
+            "signature_or_member_changes": []
+          },
+          "fabric_api": {
+            "added": [],
+            "baseline_count": 112,
+            "count": 112,
+            "removed": [],
+            "signature_or_member_changes": []
+          },
+          "import_api": {
+            "added": [],
+            "baseline_count": 22,
+            "count": 22,
+            "removed": [],
+            "signature_or_member_changes": []
+          },
+          "pattern_api": {
+            "added": [],
+            "baseline_count": 197,
+            "count": 197,
+            "removed": [],
+            "signature_or_member_changes": []
+          },
+          "rest_api": {
+            "added": [],
+            "baseline_count": 3,
+            "count": 3,
+            "removed": [],
+            "signature_or_member_changes": []
+          },
+          "utility_api": {
+            "added": [],
+            "baseline_count": 306,
+            "count": 306,
+            "removed": [],
+            "signature_or_member_changes": []
+          }
+        },
+        "counts": {
+          "ApiTypes": 150,
+          "export_api": 40,
+          "fabric_api": 112,
+          "import_api": 22,
+          "pattern_api": 197,
+          "rest_api": 3,
+          "utility_api": 306
+        },
+        "host": {
+          "major": 2026,
+          "minor": 1,
+          "patch": 219
+        },
+        "other_host_modules": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "file_verified",
+        "checks": [
+          "static_introspection",
+          "baseline_diff",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "runtime behaviour of new symbols (introspection only)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309345159,
+  "command_kinds": [
+    "sys.api_inventory"
+  ],
+  "step_count": 1
+}

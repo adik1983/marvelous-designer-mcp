@@ -1,0 +1,330 @@
+{
+  "operation_id": "tshirt-219b-34-color",
+  "arguments_hash": "c6dd9d88307b72d5b9615d0c3799d1071c262fdfce4654396189a309552b653a",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-3efb2ec06471dcc2126f9c95afaab59a",
+  "status": "succeeded",
+  "created_at": 1791303845386,
+  "updated_at": 1791303845535,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "c6dd9d88307b72d5b9615d0c3799d1071c262fdfce4654396189a309552b653a",
+      "completed_at": 1791303845.4793868,
+      "operation_id": "tshirt-219b-34-color",
+      "result": {
+        "after": {
+          "fabric": {
+            "displacement": {
+              "amount_mm": 0.009999999776482582,
+              "clipping_mm": 0,
+              "keep_continuity": true,
+              "particle_distance_mm": 2,
+              "shift_mm": 0
+            },
+            "texture_mapping": "repeat",
+            "texture_mapping_native": 0,
+            "unavailable": {}
+          },
+          "front": {
+            "base_color_rgba": [
+              0.8500000238418579,
+              0.44999998807907104,
+              0.18000000715255737,
+              1
+            ],
+            "material_type_native": 0,
+            "metalness": 0,
+            "normal_map_intensity_pct": 10,
+            "opacity_intensity_pct": 100,
+            "reflection_intensity": 15.000000953674316,
+            "reflection_roughness": 85,
+            "roughness_intensity": 85,
+            "roughness_map_intensity": 100,
+            "roughness_map_invert": false,
+            "roughness_type": 0,
+            "roughness_type_name": "intensity",
+            "unavailable": {}
+          }
+        },
+        "before": {
+          "fabric": {
+            "displacement": {
+              "amount_mm": 0.009999999776482582,
+              "clipping_mm": 0,
+              "keep_continuity": true,
+              "particle_distance_mm": 2,
+              "shift_mm": 0
+            },
+            "texture_mapping": "repeat",
+            "texture_mapping_native": 0,
+            "unavailable": {}
+          },
+          "front": {
+            "base_color_rgba": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "material_type_native": 0,
+            "metalness": 0,
+            "normal_map_intensity_pct": 10,
+            "opacity_intensity_pct": 100,
+            "reflection_intensity": 15.000000953674316,
+            "reflection_roughness": 50,
+            "roughness_intensity": 50,
+            "roughness_map_intensity": 100,
+            "roughness_map_invert": false,
+            "roughness_type": 1,
+            "roughness_type_name": "map",
+            "unavailable": {}
+          }
+        },
+        "checks": {
+          "base_color": {
+            "actual": [
+              0.8500000238418579,
+              0.44999998807907104,
+              0.18000000715255737,
+              1
+            ],
+            "expected": [
+              0.85,
+              0.45,
+              0.18,
+              1
+            ],
+            "status": "matched"
+          },
+          "roughness_intensity": {
+            "actual": 85,
+            "expected": 85,
+            "status": "matched"
+          },
+          "roughness_type": {
+            "actual": 0,
+            "expected": 0,
+            "status": "matched"
+          }
+        },
+        "colorway_scope": "current",
+        "face": "front",
+        "index": 1,
+        "material_properties_json": {
+          "available": true,
+          "native": {
+            "properties": {
+              "contextOptions.materialType": "Fabric_Matte",
+              "contextOptions.printType": 0,
+              "contextOptions.targetComponent": 0,
+              "contextOptions.textureMappingType": 0,
+              "front.base_color.color_hex_or_name": "D9732E",
+              "front.base_color.map.desaturate_enabled": false,
+              "front.base_color.map.image_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/2574/1059/Woven_Poplin_1_BASE_rgb_medium.png",
+              "front.base_color.map.recolor_enabled": false,
+              "front.base_color.map.shadow_brightness": 0,
+              "front.base_color.map.shadow_intensity": 0,
+              "front.base_color.map.switch_enabled": false,
+              "front.base_color.map.transformation.angle": 0,
+              "front.base_color.map.transformation.aspect_ratio_on": true,
+              "front.base_color.map.transformation.height_mm": 30.649999618530273,
+              "front.base_color.map.transformation.height_percent": 100,
+              "front.base_color.map.transformation.position_x_mm": 0,
+              "front.base_color.map.transformation.position_y_mm": 0,
+              "front.base_color.map.transformation.width_mm": 49.02000045776367,
+              "front.base_color.map.transformation.width_percent": 100,
+              "front.displacement_map.amount_mm": 0.009999999776482582,
+              "front.displacement_map.clipping_mm": 0,
+              "front.displacement_map.image_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/2574/1059/Woven_Poplin_1_DISP.png",
+              "front.displacement_map.keep_continuity": true,
+              "front.displacement_map.particle_distance_mm": 2,
+              "front.displacement_map.shift_mm": 0,
+              "front.normal_map.image_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/2574/1059/Woven_Poplin_1_NRM.png",
+              "front.normal_map.intensity": 10,
+              "front.normal_map.transformation.angle": 0,
+              "front.normal_map.transformation.aspect_ratio_on": true,
+              "front.normal_map.transformation.height_mm": 30.709999084472656,
+              "front.normal_map.transformation.height_percent": 100.19000244140625,
+              "front.normal_map.transformation.position_x_mm": 0,
+              "front.normal_map.transformation.position_y_mm": 0,
+              "front.normal_map.transformation.width_mm": 49.04999923706055,
+              "front.normal_map.transformation.width_percent": 100.05000305175781,
+              "front.opacity.opacity_value": 100,
+              "front.reflection.metalness": 0,
+              "front.reflection.metalness_map.image_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/2574/1059/Woven_Poplin_1_MTL.png",
+              "front.reflection.metalness_map.transformation.angle": 0,
+              "front.reflection.metalness_map.transformation.aspect_ratio_on": true,
+              "front.reflection.metalness_map.transformation.height_mm": 30.709999084472656,
+              "front.reflection.metalness_map.transformation.height_percent": 100.19000244140625,
+              "front.reflection.metalness_map.transformation.position_x_mm": 0,
+              "front.reflection.metalness_map.transformation.position_y_mm": 0,
+              "front.reflection.metalness_map.transformation.width_mm": 49.04999923706055,
+              "front.reflection.metalness_map.transformation.width_percent": 100.05000305175781,
+              "front.reflection.reflection_intensity": 15,
+              "front.reflection.roughness.image_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/2574/1059/Woven_Poplin_1_ROUGH.png",
+              "front.reflection.roughness.invert": false,
+              "front.reflection.roughness.map_intensity": 100,
+              "front.reflection.roughness.type": "Map",
+              "front.texture_mapping": "Repeat",
+              "front.type": "Fabric_Matte",
+              "material_type": "Fabric_Matte",
+              "physical_preset": "V2_Woven_Poplin_1",
+              "physical_thickness_mm": 0.5,
+              "physical_type": "Fabric"
+            },
+            "status": "success"
+          },
+          "object_index": 0,
+          "object_index_basis": "unique fabric name in the include_unused Object Browser list"
+        },
+        "native_calls": [
+          {
+            "call": "SetFabricPBRMaterialBaseColor",
+            "returned": true
+          },
+          {
+            "call": "SetRoughnessType"
+          },
+          {
+            "call": "SetRoughnessValueIntensity"
+          }
+        ],
+        "object_index_resolution": {
+          "attempts": [
+            {
+              "basis": "unique fabric name in the include_unused Object Browser list",
+              "include_unused": true,
+              "object_index": 0,
+              "ok": true
+            }
+          ],
+          "candidates": [
+            {
+              "basis": "unique fabric name in the include_unused Object Browser list",
+              "include_unused": true,
+              "object_index": 0
+            },
+            {
+              "basis": "unique fabric name in the used_only Object Browser list",
+              "include_unused": false,
+              "object_index": 0
+            }
+          ],
+          "fabric_index": 1,
+          "fabric_name": "V2_Woven_Poplin_1",
+          "object_browser_lists": {
+            "include_unused": [
+              "V2_Woven_Poplin_1"
+            ],
+            "used_only": [
+              "V2_Woven_Poplin_1"
+            ]
+          },
+          "reason": null,
+          "resolved": {
+            "basis": "unique fabric name in the include_unused Object Browser list",
+            "include_unused": true,
+            "object_index": 0
+          }
+        },
+        "texture_transform_after": null,
+        "texture_transform_before": null
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_material_getter_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "rendered appearance",
+          "native value scales of intensity fields"
+        ]
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-3efb2ec06471dcc2126f9c95afaab59a",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303845447,
+  "command_kinds": [
+    "fabric.material.set"
+  ],
+  "step_count": 1
+}

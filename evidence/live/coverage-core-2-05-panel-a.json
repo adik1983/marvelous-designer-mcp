@@ -1,0 +1,334 @@
+{
+  "operation_id": "coverage-core-2-05-panel-a",
+  "arguments_hash": "a0915507c0a97e4ff409a733974269bfdb74dbc41db3a36bd94820985c378f0f",
+  "document_id": "doc-522bf8dbb103ef1d294467b1",
+  "expected_observation": "obs-1acb99030cff389d889db2c85633f6c9",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-522bf8dbb103ef1d294467b1",
+  "requested_observation": "obs-8cc3a0facded25dcc905cc35806e76b9",
+  "status": "succeeded",
+  "created_at": 1791309347043,
+  "updated_at": 1791309347606,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "a0915507c0a97e4ff409a733974269bfdb74dbc41db3a36bd94820985c378f0f",
+      "completed_at": 1791309347.554572,
+      "operation_id": "coverage-core-2-05-panel-a",
+      "result": {
+        "area_native": 119999.9296875,
+        "bounds_native": {
+          "Height": "400.000000",
+          "Width": "300.000000"
+        },
+        "edge_lengths_mm": [
+          300,
+          400,
+          300,
+          400
+        ],
+        "expected_area_mm2": 120000,
+        "fabric_index": 0,
+        "index": 0,
+        "information": {
+          "id": 4721179,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "Panel_A",
+          "thumbnail": "pattern2d_0.png",
+          "uuid": "896c0eab-cad8-43a2-bff9-ade838651cec"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 300,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 400,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 300,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 400,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 0,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 300,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 300,
+                      "Point positionY": 400
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 0,
+                      "Point positionY": 400
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "Panel_A",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 300,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 400,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 300,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 400,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "Panel_A",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 0,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 300,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 300,
+                  "Point positionY": 400
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 0,
+                  "Point positionY": 400
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 400,
+            "maxX": 300,
+            "maxY": 400,
+            "minX": 0,
+            "minY": 0,
+            "width": 300
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 300,
+                "y": 0
+              },
+              "length": 300,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 150,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 300,
+                "y": 400
+              },
+              "length": 400,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 300,
+                "y": 200
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 300,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 400
+              },
+              "length": 300,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 150,
+                "y": 400
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 300,
+                "y": 400
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 0
+              },
+              "length": 400,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 0,
+                "y": 200
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 0,
+                "y": 400
+              }
+            }
+          ],
+          "patternIndex": 0,
+          "patternName": "Panel_A",
+          "status": "success"
+        },
+        "name": "Panel_A",
+        "native_uuid": "896c0eab-cad8-43a2-bff9-ade838651cec",
+        "outline_mm": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 300,
+            "y": 0
+          },
+          {
+            "x": 300,
+            "y": 400
+          },
+          {
+            "x": 0,
+            "y": 400
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-8cc3a0facded25dcc905cc35806e76b9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-1acb99030cff389d889db2c85633f6c9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 1,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Panel_A",
+            "native_uuid": "896c0eab-cad8-43a2-bff9-ade838651cec",
+            "fabric_index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "dispatched_at": 1791309347111,
+  "command_kinds": [
+    "pattern.create"
+  ],
+  "step_count": 1
+}

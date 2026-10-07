@@ -1,0 +1,130 @@
+{
+  "operation_id": "coverage-core-2-03-sim-set",
+  "arguments_hash": "fd17b2adf3b7916e60cdab27fdcdf33d588b390b445c36083c1f7a40cbddc4c3",
+  "document_id": "doc-909860365dad6a884196e743",
+  "expected_observation": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-909860365dad6a884196e743",
+  "requested_observation": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+  "status": "succeeded",
+  "created_at": 1791309345855,
+  "updated_at": 1791309346009,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "fd17b2adf3b7916e60cdab27fdcdf33d588b390b445c36083c1f7a40cbddc4c3",
+      "completed_at": 1791309345.940795,
+      "operation_id": "coverage-core-2-03-sim-set",
+      "result": {
+        "current_quality": {
+          "available": true,
+          "mode": "gpu",
+          "quality": "normal",
+          "raw": [
+            0,
+            1
+          ]
+        },
+        "order": "quality preset first (a preset may overwrite parameters), then explicit settings",
+        "quality": {
+          "after": {
+            "available": true,
+            "mode": "gpu",
+            "quality": "normal",
+            "raw": [
+              0,
+              1
+            ]
+          },
+          "before": {
+            "available": true,
+            "mode": "gpu",
+            "quality": "normal",
+            "raw": [
+              0,
+              1
+            ]
+          },
+          "checks": {
+            "mode": {
+              "actual": 1,
+              "expected": 1,
+              "status": "matched"
+            },
+            "quality": {
+              "actual": 0,
+              "expected": 0,
+              "status": "matched"
+            }
+          },
+          "native_arguments": [
+            0,
+            1
+          ],
+          "requested": {
+            "mode": "gpu",
+            "quality": "normal"
+          }
+        },
+        "scope": "native calls returned; only quality/mode have a native getter",
+        "settings": {
+          "air_damping": {
+            "native_argument": 1,
+            "native_call": "utility_api.SetSimulationAirDamping",
+            "readback": "unavailable: no native getter in MD 2026.1.149",
+            "requested": 1
+          },
+          "self_collision_iteration_count": {
+            "native_argument": 1,
+            "native_call": "utility_api.SetSimulationSelfCollisionIterationCount",
+            "readback": "unavailable: no native getter in MD 2026.1.149",
+            "requested": 1
+          }
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_only",
+        "checks": [
+          "native_setters_returned",
+          "quality_mode_readback"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "self_collision_iteration_count",
+          "air_damping",
+          "solver effect of each setting",
+          "persistence across project reload"
+        ]
+      },
+      "before": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309345921,
+  "command_kinds": [
+    "simulation.settings.set"
+  ],
+  "step_count": 1
+}

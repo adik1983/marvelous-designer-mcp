@@ -1,0 +1,128 @@
+{
+  "operation_id": "tshirt-219b-09-arr-sleeve-l",
+  "arguments_hash": "5deed92ff13bc35ae3f5d3530ada3f57af23b1d273a7cc4488e2b61dd8185840",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-d6225555325ff79a0b7fcb8c454a502b",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-957743dc27e5f977b200dce776720653",
+  "status": "succeeded",
+  "created_at": 1791303825245,
+  "updated_at": 1791303825401,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "5deed92ff13bc35ae3f5d3530ada3f57af23b1d273a7cc4488e2b61dd8185840",
+      "completed_at": 1791303825.3380811,
+      "operation_id": "tshirt-219b-09-arr-sleeve-l",
+      "result": {
+        "index": 2,
+        "native": {
+          "ArrangementName": "Arm_Outside_1_L",
+          "ArrangementOffsetX": "50",
+          "ArrangementOffsetY": "75",
+          "ArrangementOffsetZ": "50",
+          "ArrangementOrientation": "180",
+          "ArrangementType": "Curved"
+        },
+        "parameter_checks": {
+          "arrangement_name": "matched",
+          "shape_style": "matched"
+        },
+        "requested": {
+          "arrangement_index": 18,
+          "shape_style": "Curved"
+        },
+        "scope": "arrangement metadata; not a general Cartesian 3D transform or simulated mesh",
+        "units": "native arrangement parameters; position/offset units and orientation semantics are not documented"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_arrangement_readback",
+          "explicit_per_parameter_checks"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-957743dc27e5f977b200dce776720653",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-d6225555325ff79a0b7fcb8c454a502b",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303825313,
+  "command_kinds": [
+    "arrangement.set"
+  ],
+  "step_count": 1
+}

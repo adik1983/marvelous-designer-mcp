@@ -1,0 +1,19 @@
+{
+  "schema_version": "1",
+  "fixtures": [
+    {
+      "source": "/Applications/MarvelousDesigner.app/Contents/Assets/New Assets/Avatar/Mannequin/FV2.1_Mannequin.avt",
+      "private_fixture": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/FV2.1_Mannequin.avt",
+      "sha256": "a2f72a22066e588755ff9d3150dbb1f9d4494140f802afb2370f3baa146828f0",
+      "bytes": 3672663,
+      "distribution": "local installed asset; excluded from release"
+    },
+    {
+      "source": "/Applications/MarvelousDesigner.app/Contents/Assets/New Assets/Fabric/V2_Woven_Poplin_1.zfab",
+      "private_fixture": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/V2_Woven_Poplin_1.zfab",
+      "sha256": "05f1b2ad21ef5234d53281b4886bd63d50788785ceff750b75b7d2ee11476e25",
+      "bytes": 693117,
+      "distribution": "local installed asset; excluded from release"
+    }
+  ]
+}

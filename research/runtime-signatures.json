@@ -1,0 +1,102 @@
+{
+  "checked_on": "2026-10-06",
+  "probe": "Read-only __doc__ lookup; target functions were not called",
+  "modules": {
+    "utility_api": {
+      "RegisterPythonScript": {
+        "present": true,
+        "doc": "RegisterPythonScript(arg0: str, arg1: str) -> bool\n"
+      },
+      "RegisterPythonScriptW": {
+        "present": true,
+        "doc": "RegisterPythonScriptW(arg0: str, arg1: str) -> bool\n"
+      },
+      "RegisterPythonScriptFolder": {
+        "present": true,
+        "doc": "RegisterPythonScriptFolder(arg0: str, arg1: str) -> bool\n"
+      },
+      "Simulate": {
+        "present": true,
+        "doc": "Simulate(arg0: int) -> bool\n"
+      },
+      "ValidateCLOFile": {
+        "present": true,
+        "doc": "ValidateCLOFile(arg0: str) -> Dict[str, str]\n"
+      },
+      "GetSimulationQuality": {
+        "present": true,
+        "doc": "GetSimulationQuality() -> Tuple[int, int]\n"
+      },
+      "SetSimulationQuality": {
+        "present": true,
+        "doc": "SetSimulationQuality(arg0: int, arg1: int) -> None\n"
+      },
+      "GetRenderingProperties": {
+        "present": true,
+        "doc": "GetRenderingProperties() -> str\n"
+      },
+      "SetRenderingProperties": {
+        "present": true,
+        "doc": "SetRenderingProperties(arg0: Marvelous::RenderPropertyOptions) -> None\n"
+      }
+    },
+    "pattern_api": {
+      "CreatePatternWithPoints": {
+        "present": true,
+        "doc": "CreatePatternWithPoints(arg0: List[Tuple[float, float, int]]) -> int\n"
+      },
+      "AddSeamlinePairGroup": {
+        "present": true,
+        "doc": "AddSeamlinePairGroup(*args, **kwargs)\nOverloaded function.\n\n1. AddSeamlinePairGroup(arg0: int, arg1: int, arg2: int, arg3: int, arg4: bool, arg5: bool) -> bool\n\n2. AddSeamlinePairGroup(arg0: int, arg1: int, arg2: int, arg3: int, arg4: int, arg5: bool, arg6: bool) -> bool\n\n3. AddSeamlinePairGroup(arg0: int, arg1: int, arg2: int, arg3: int, arg4: int, arg5: int, arg6: bool, arg7: bool) -> bool\n"
+      },
+      "GetPatternOutlinePoints": {
+        "present": true,
+        "doc": "GetPatternOutlinePoints(arg0: int) -> List[List[float]]\n"
+      },
+      "GetPatternLineInfo": {
+        "present": true,
+        "doc": "GetPatternLineInfo(arg0: int) -> str\n"
+      },
+      "GenerateZippersFromObj": {
+        "present": false,
+        "doc": null
+      },
+      "MergeSewnPatterns": {
+        "present": true,
+        "doc": "MergeSewnPatterns(arg0: int, arg1: int) -> bool\n"
+      },
+      "CutPatternAlongInternalShapes": {
+        "present": true,
+        "doc": "CutPatternAlongInternalShapes(arg0: int, arg1: int, arg2: bool) -> bool\n"
+      }
+    },
+    "export_api": {
+      "ExportZPrjW": {
+        "present": true,
+        "doc": "ExportZPrjW(arg0: str, arg1: bool) -> str\n"
+      },
+      "ExportOBJ": {
+        "present": true,
+        "doc": "ExportOBJ(*args, **kwargs)\nOverloaded function.\n\n1. ExportOBJ() -> List[str]\n\n2. ExportOBJ(arg0: str) -> List[str]\n\n3. ExportOBJ(arg0: Marvelous::ImportExportOption) -> List[str]\n\n4. ExportOBJ(arg0: str, arg1: Marvelous::ImportExportOption) -> List[str]\n"
+      },
+      "ExportFBX": {
+        "present": true,
+        "doc": "ExportFBX(*args, **kwargs)\nOverloaded function.\n\n1. ExportFBX(arg0: Marvelous::ImportExportOption) -> List[str]\n\n2. ExportFBX(arg0: str, arg1: Marvelous::ImportExportOption) -> List[str]\n"
+      }
+    },
+    "import_api": {
+      "ImportZprj": {
+        "present": true,
+        "doc": "ImportZprj(arg0: str, arg1: Marvelous::ImportZPRJOption) -> bool\n"
+      },
+      "ImportZPrj": {
+        "present": false,
+        "doc": null
+      },
+      "ImportFile": {
+        "present": true,
+        "doc": "ImportFile(*args, **kwargs)\nOverloaded function.\n\n1. ImportFile(arg0: str) -> bool\n\n2. ImportFile(arg0: str, arg1: Marvelous::ImportExportOption) -> bool\n"
+      }
+    }
+  }
+}

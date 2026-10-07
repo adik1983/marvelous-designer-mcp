@@ -1,0 +1,271 @@
+{
+  "operation_id": "b1007-f-edit2",
+  "arguments_hash": "8e5f940cfa5e8c801ff40cb7c5aab0a6b274950f0b27f912f7ba4697493d1aa1",
+  "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+  "expected_observation": "obs-30a2d44c3fb505cc6c2dd3e2eed45628",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-60f8b28f9bb4eccc7c50e530",
+  "requested_observation": "obs-287f8ad2459633e91000cff48b5bd7c4",
+  "status": "succeeded",
+  "created_at": 1791337327479,
+  "updated_at": 1791337327849,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "8e5f940cfa5e8c801ff40cb7c5aab0a6b274950f0b27f912f7ba4697493d1aa1",
+      "completed_at": 1791337327.831222,
+      "operation_id": "b1007-f-edit2",
+      "result": {
+        "base_lines": {
+          "dropped_copies": [
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Left",
+              "readable": true,
+              "removed": 1
+            },
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Right",
+              "readable": true,
+              "removed": 1
+            }
+          ],
+          "readback": {
+            "after": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "expected": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "status": "matched"
+          }
+        },
+        "button_counts": {
+          "json": {
+            "heads": 1,
+            "holes": 0
+          },
+          "native": {
+            "heads": 1,
+            "holes": 0
+          }
+        },
+        "edited_json": {
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/f2-edit.edited.json",
+          "sha256": "aae8a80b4f3226a22c23702046486b074a0aca31602b7af25f2d77a13a34c8df"
+        },
+        "fold": [],
+        "operations_applied": [
+          {
+            "angle_deg": 45,
+            "distance_to_outline_mm": 100,
+            "item": 0,
+            "name": "B_Left",
+            "op": "button_move",
+            "pattern": 0,
+            "xy_mm": [
+              100,
+              260
+            ]
+          },
+          {
+            "item": 0,
+            "name": "B_Right",
+            "op": "buttonhole_remove",
+            "pattern": 1,
+            "removed": [
+              360,
+              200,
+              0
+            ]
+          }
+        ],
+        "patterns": [
+          {
+            "button_heads": [
+              [
+                100,
+                260,
+                45
+              ]
+            ],
+            "buttonholes": [],
+            "index": 0,
+            "name": "B_Left"
+          },
+          {
+            "button_heads": [],
+            "buttonholes": [],
+            "index": 1,
+            "name": "B_Right"
+          }
+        ],
+        "physics_not_restored": [
+          {
+            "field": "layer",
+            "index": 0,
+            "value_before": 0
+          },
+          {
+            "field": "additional_collision_thickness_mm",
+            "index": 0,
+            "value_before": 0
+          },
+          {
+            "field": "shrinkage_width_pct",
+            "index": 0,
+            "value_before": 100
+          },
+          {
+            "field": "shrinkage_height_pct",
+            "index": 0,
+            "value_before": 100
+          },
+          {
+            "field": "particle_distance_mm",
+            "index": 0,
+            "value_before": 20
+          },
+          {
+            "field": "solidify",
+            "index": 0,
+            "value_before": false
+          },
+          {
+            "field": "solidify_strengthen",
+            "index": 0,
+            "value_before": 534070.75
+          },
+          {
+            "field": "layer",
+            "index": 1,
+            "value_before": 0
+          },
+          {
+            "field": "additional_collision_thickness_mm",
+            "index": 1,
+            "value_before": 2.5
+          },
+          {
+            "field": "shrinkage_width_pct",
+            "index": 1,
+            "value_before": 100
+          },
+          {
+            "field": "shrinkage_height_pct",
+            "index": 1,
+            "value_before": 100
+          },
+          {
+            "field": "particle_distance_mm",
+            "index": 1,
+            "value_before": 20
+          },
+          {
+            "field": "solidify",
+            "index": 1,
+            "value_before": false
+          },
+          {
+            "field": "solidify_strengthen",
+            "index": 1,
+            "value_before": 534070.75
+          }
+        ],
+        "physics_restored": [],
+        "readback_checks": {
+          "B_Left.ButtonHeadList": "matched",
+          "B_Left.ButtonHoleList": "matched",
+          "B_Left.NotchList.count": "matched",
+          "B_Left.OuterSeamAllowanceList.count": "matched",
+          "B_Right.ButtonHeadList": "matched",
+          "B_Right.ButtonHoleList": "matched",
+          "B_Right.NotchList.count": "matched",
+          "B_Right.OuterSeamAllowanceList.count": "matched",
+          "base_lines": "matched",
+          "native_button_counts": "matched",
+          "seam_group_names": "matched"
+        },
+        "recovery": {
+          "bytes": 852522,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/f2-edit.zprj",
+          "sha256": "287113817b06ab0e4ce93418f7fda52a86c3c161ab3604f7098d00f3092742ed"
+        },
+        "side_effects": [
+          "the scene was replaced: 3D drape reset (patterns at their arrangement points), arrangement shape style back to Curved; simulate again",
+          "fabric list may gain a default 'FABRIC 1' at index 0 (fabric indices shift; assignments are kept by UUID)",
+          "the document is unsaved (project path cleared); save it with document.save",
+          "readable pattern physics were not restored (index space shifted by the imported button heads); see physics_not_restored"
+        ],
+        "trim_index_shift": {
+          "button_heads_ahead_of_patterns": 1,
+          "note": "ImportPatternJSON creates every button head as a trim ahead of all patterns in MD's trim-inclusive pattern index space (live MD 2026.1.219: GetAddlThicknessCollisionValue(0..k-1) read the k heads, AddGraphicStyleToPatternV2 on pattern 1 answered 'not a real pattern' with two heads, unchanged after save and reopen). Afterwards graphics and collision thickness must not be set by pattern index, and readable pattern physics are not restored."
+        },
+        "units": "mm in the pattern.create frame (pattern JSON ShapeInfo coordinates); angles in degrees"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "recovery_archive_saved",
+          "native_returned_true",
+          "pattern_names_and_order_preserved",
+          "json_readback_button_lists",
+          "notch_and_seam_allowance_counts_preserved",
+          "seam_group_names_preserved",
+          "native_button_pair_counts",
+          "base_line_not_duplicated"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "visible button rotation from fAngle (live 2026-10-07: 90 degrees kept in JSON, not visibly rotated in 3D)",
+          "fold angle/strength effect on the simulated drape",
+          "write-only pattern flags (strengthen, freeze, hide_3d, lock) are reset by the import"
+        ]
+      },
+      "before": {
+        "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+        "observation_id": "obs-287f8ad2459633e91000cff48b5bd7c4",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 2,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+        "observation_id": "obs-30a2d44c3fb505cc6c2dd3e2eed45628",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 2,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791337327522,
+  "command_kinds": [
+    "pattern.json.edit"
+  ],
+  "step_count": 1
+}

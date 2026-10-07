@@ -1,0 +1,302 @@
+{
+ "operation_id": "live-bridge-check-001",
+ "document_id": "doc-d007433c448f852d33906faf",
+ "expected_observation": "obs-1f6b998b86f9b9279d4bb310f5ee17f1",
+ "timeout_ms": 45000,
+ "arguments_hash": "5d8487a94d53c1908f39cd43e7ee8c2c57b35c6a8362023d862b6332146d1580",
+ "status": "succeeded",
+ "created_at": 1791324184326,
+ "updated_at": 1791324222923,
+ "cancel_requested": false,
+ "results": [
+  {
+   "after": {
+    "current_colorway_fabric_count": 0,
+    "document_id": "doc-d007433c448f852d33906faf",
+    "fabric_count": 1,
+    "fabric_index_scope": "global_object_browser",
+    "fabrics": [
+     {
+      "index": 0,
+      "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+      "name": "FABRIC 1"
+     }
+    ],
+    "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+    "mutation_epoch": 0,
+    "native_scene": {
+     "arrangement": {
+      "available": true,
+      "data": []
+     },
+     "avatars": {
+      "available": true,
+      "data": []
+     },
+     "cloth_positions": {
+      "available": true,
+      "bounds_native": null,
+      "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+      "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "vertex_count": 0
+     },
+     "fabric_textures": {
+      "available": true,
+      "content_complete": true,
+      "data": [
+       {
+        "colorway_scope": "current",
+        "index": 0,
+        "maps": {
+         "base_color": {
+          "assigned": false,
+          "content_available": true
+         },
+         "displacement": {
+          "assigned": false,
+          "content_available": true
+         },
+         "metalness": {
+          "assigned": false,
+          "content_available": true
+         },
+         "normal": {
+          "assigned": false,
+          "content_available": true
+         },
+         "opacity": {
+          "assigned": false,
+          "content_available": true
+         },
+         "roughness": {
+          "assigned": false,
+          "content_available": true
+         }
+        }
+       }
+      ]
+     }
+    },
+    "observation_id": "obs-1f6b998b86f9b9279d4bb310f5ee17f1",
+    "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded; mutation_epoch changes with every native mutation run through this bridge, so 3D/UV/material/trim edits also invalidate older observation_ids",
+    "pattern_count": 0,
+    "patterns": [],
+    "project_name": "Untitled_MD",
+    "project_path": "/Applications/MarvelousDesigner.app/Contents/Resources/Preset/Project/MD/Untitled_MD.zprj",
+    "sewing_count": 0
+   },
+   "arguments_hash": "5d8487a94d53c1908f39cd43e7ee8c2c57b35c6a8362023d862b6332146d1580",
+   "before": {
+    "current_colorway_fabric_count": 0,
+    "document_id": "doc-d007433c448f852d33906faf",
+    "fabric_count": 1,
+    "fabric_index_scope": "global_object_browser",
+    "fabrics": [
+     {
+      "index": 0,
+      "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+      "name": "FABRIC 1"
+     }
+    ],
+    "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+    "mutation_epoch": 0,
+    "native_scene": {
+     "arrangement": {
+      "available": true,
+      "data": []
+     },
+     "avatars": {
+      "available": true,
+      "data": []
+     },
+     "cloth_positions": {
+      "available": true,
+      "bounds_native": null,
+      "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+      "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "vertex_count": 0
+     },
+     "fabric_textures": {
+      "available": true,
+      "content_complete": true,
+      "data": [
+       {
+        "colorway_scope": "current",
+        "index": 0,
+        "maps": {
+         "base_color": {
+          "assigned": false,
+          "content_available": true
+         },
+         "displacement": {
+          "assigned": false,
+          "content_available": true
+         },
+         "metalness": {
+          "assigned": false,
+          "content_available": true
+         },
+         "normal": {
+          "assigned": false,
+          "content_available": true
+         },
+         "opacity": {
+          "assigned": false,
+          "content_available": true
+         },
+         "roughness": {
+          "assigned": false,
+          "content_available": true
+         }
+        }
+       }
+      ]
+     }
+    },
+    "observation_id": "obs-1f6b998b86f9b9279d4bb310f5ee17f1",
+    "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded; mutation_epoch changes with every native mutation run through this bridge, so 3D/UV/material/trim edits also invalidate older observation_ids",
+    "pattern_count": 0,
+    "patterns": [],
+    "project_name": "Untitled_MD",
+    "project_path": "/Applications/MarvelousDesigner.app/Contents/Resources/Preset/Project/MD/Untitled_MD.zprj",
+    "sewing_count": 0
+   },
+   "completed_at": 1791324222.904215,
+   "operation_id": "live-bridge-check-001",
+   "result": {
+    "commands": [
+     "sys.info",
+     "sys.api_inventory",
+     "state.get",
+     "objects.query",
+     "pattern.create",
+     "pattern.get",
+     "pattern.set",
+     "sewing.create",
+     "fabric.get",
+     "fabric.add",
+     "fabric.assign",
+     "fabric.set",
+     "simulation.step",
+     "document.save",
+     "checkpoint.create",
+     "document.open",
+     "checkpoint.restore",
+     "export.obj",
+     "scene.snapshot",
+     "arrangement.list",
+     "arrangement.get",
+     "arrangement.set",
+     "avatar.list",
+     "avatar.get",
+     "avatar.set",
+     "avatar.import",
+     "fabric.texture.get",
+     "fabric.texture.set",
+     "pattern.flip",
+     "arrangement.reset",
+     "uv.fit_all",
+     "simulation.run",
+     "simulation.settings.get",
+     "simulation.settings.set",
+     "pattern.physics.set",
+     "export.fbx",
+     "export.alembic",
+     "export.usd",
+     "uv.get",
+     "uv.pack",
+     "uv.udim",
+     "uv.reset_2d",
+     "uv.expansion.set",
+     "view.capture3d",
+     "fabric.material.get",
+     "fabric.material.set",
+     "internal_line.create",
+     "pattern.point.move",
+     "pattern.delete",
+     "pattern.symmetry",
+     "pattern.json.export",
+     "pattern.json.import",
+     "sewing.create_segment",
+     "topstitch.styles.list",
+     "topstitch.add",
+     "button.add",
+     "buttonhole.add",
+     "avatar.pose.import",
+     "animation.record",
+     "import.mesh",
+     "pattern.edge.set",
+     "graphic.add",
+     "graphic.list",
+     "graphic.set",
+     "graphic.remove",
+     "zipper.styles.get",
+     "zipper.style.set",
+     "zipper.part.register",
+     "trim.styles.list",
+     "avatar.inspect",
+     "avatar.manage",
+     "grading",
+     "graphic.style",
+     "graphic.place",
+     "topstitch.style",
+     "topstitch.assigned",
+     "trim.style",
+     "button.pairs",
+     "fabric.manage",
+     "fabric.maps",
+     "fabric.aop",
+     "material.properties",
+     "pattern.inspect",
+     "pattern.edit",
+     "pattern.props",
+     "pattern.files",
+     "sewing.create_partial",
+     "uv.place",
+     "arrangement.tools",
+     "project.inspect",
+     "project.manage",
+     "library.manage",
+     "render.settings",
+     "render.image",
+     "view.display",
+     "animation.timeline",
+     "wind",
+     "sewing.remove"
+    ],
+    "host": {
+     "major": 2026,
+     "minor": 1,
+     "patch": 219
+    },
+    "modules": [
+     "pattern_api",
+     "fabric_api",
+     "utility_api",
+     "import_api",
+     "export_api",
+     "ApiTypes"
+    ],
+    "pid": 50258,
+    "python": "3.11.8 (tags/v3.11.8:db85d51d3ea, Jul 21 2025, 15:08:45) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "root": "/Users/adrian/Desktop/Marvelous API",
+    "thread": "MainThread",
+    "transport": "fixed_one_request_mainthread_batch"
+   },
+   "schema_version": "1",
+   "status": "succeeded",
+   "verification": {
+    "checks": [
+     "native_readback"
+    ],
+    "level": "verified",
+    "scope": "operation_postconditions; not studio garment quality"
+   }
+  }
+ ],
+ "dispatched_at": 1791324222834,
+ "command_kinds": [
+  "sys.info"
+ ],
+ "step_count": 1
+}

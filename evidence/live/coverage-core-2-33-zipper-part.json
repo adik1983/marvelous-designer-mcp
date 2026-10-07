@@ -1,0 +1,83 @@
+{
+  "operation_id": "coverage-core-2-33-zipper-part",
+  "arguments_hash": "cec4d570a9ec501ce3e7f4a43aeae35a9fa324f3776375c717563ee950fe6623",
+  "document_id": "doc-d0189d20b748323eaebb2adc",
+  "expected_observation": "obs-794b04d15292fcbd1622468db94fa84c",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-d0189d20b748323eaebb2adc",
+  "requested_observation": "obs-794b04d15292fcbd1622468db94fa84c",
+  "status": "succeeded",
+  "created_at": 1791309362491,
+  "updated_at": 1791309362754,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "cec4d570a9ec501ce3e7f4a43aeae35a9fa324f3776375c717563ee950fe6623",
+      "completed_at": 1791309362.6727412,
+      "operation_id": "coverage-core-2-33-zipper-part",
+      "result": {
+        "added_to_object_browser": true,
+        "artifact": {
+          "bytes": 10388,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/probe-slider.zsl",
+          "sha256": "4738c310f34f0fe2123bab8d011998234bf34035c6dabaf9c6273c78f07550d1"
+        },
+        "assigned_to_zipper_index": null,
+        "capability_note": "MD 2026.1.149 has no API that creates a zipper along pattern lines (the zipper tool is UI-only); these commands read/edit existing zipper styles and register custom part meshes. GenerateZippersFromObj imports OBJ geometry into a part asset; it does not export zipper geometry. Zippers already in the scene are exported with the garment (export.obj/fbx; unverified).",
+        "input_sha256": [
+          "a9449b48dfc341a5afd24d3fb8facc81203a4cb27a7ef9f4ee0b68cae90970cf"
+        ],
+        "inputs": [
+          "/Users/adrian/Desktop/Marvelous API/acceptance/fixtures/zipper-slider.obj"
+        ],
+        "native_object_type": "ZIPPER_OBJECT_SLIDER",
+        "object_type": "slider",
+        "scale_unit": "mm",
+        "scale_value": 1,
+        "written_in_place": true,
+        "zipper_inventory": null
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "file_verified",
+        "checks": [
+          "native_returned_true",
+          "artifact_size_and_sha256"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "part asset content/format beyond file existence",
+          "mesh orientation and scale inside MD"
+        ]
+      },
+      "before": {
+        "document_id": "doc-d0189d20b748323eaebb2adc",
+        "observation_id": "obs-794b04d15292fcbd1622468db94fa84c",
+        "project_name": "recovery-before-pose",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-pose.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-d0189d20b748323eaebb2adc",
+        "observation_id": "obs-794b04d15292fcbd1622468db94fa84c",
+        "project_name": "recovery-before-pose",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-pose.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309362561,
+  "command_kinds": [
+    "zipper.part.register"
+  ],
+  "step_count": 1
+}

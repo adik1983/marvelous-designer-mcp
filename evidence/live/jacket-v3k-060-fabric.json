@@ -1,0 +1,875 @@
+{
+  "operation_id": "60b17742-7047-4e0e-855c--060",
+  "arguments_hash": "b4e2b0411115b775adc6cdab3ce1115a641d3470851ed2b4357da0a828d0e14b",
+  "document_id": "doc-a0c24951415d086b9586d538",
+  "expected_observation": "obs-16a3bdc3b46f9505ce146883dd18db50",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-a0c24951415d086b9586d538",
+  "requested_observation": "obs-4e7d61685b353d6fedad5822de6b501f",
+  "status": "succeeded",
+  "created_at": 1791317370682,
+  "updated_at": 1791317370939,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-a0c24951415d086b9586d538",
+        "fabric_count": 2,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "8e53652dbdd8c81b6e7181cc8cee02da7515fbd5a8901319786e33556f4da77d",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Body_Front_3_L",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "55",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Body_Front_3_R",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "55",
+                  "ArrangementOffsetZ": "75",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Body_Back_Center_3",
+                  "ArrangementOffsetX": "0",
+                  "ArrangementOffsetY": "55",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arm_Outside_2_L",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 4,
+                "native": {
+                  "ArrangementName": "Arm_Outside_2_R",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 5,
+                "native": {
+                  "ArrangementName": "Neck_Collar",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "70",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 6,
+                "native": {
+                  "ArrangementName": "Wrist_Outside_L",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 7,
+                "native": {
+                  "ArrangementName": "Wrist_Outside_R",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 8,
+                "native": {
+                  "ArrangementName": "Body_Front_4_L",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "35",
+                  "ArrangementOffsetZ": "80",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 9,
+                "native": {
+                  "ArrangementName": "Body_Front_4_R",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "35",
+                  "ArrangementOffsetZ": "80",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/26658/2726/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/26658/2726/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/26658/2726/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/26658/2726/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/26658/2726/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-16a3bdc3b46f9505ce146883dd18db50",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 10,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "b1a35471fb0a2cdd7c116022ee0985f6c217d43613d88d6e44093632dc56642d",
+            "geometry_signature": "24315f3ce1c6d9df1c15996292f8f8090c5404e04d3ef8b87694dc3fd62db848",
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "69ca8e47-98dc-4117-b380-dca703e1d466",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              0,
+              1,
+              3,
+              5,
+              11,
+              18,
+              19,
+              20
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "5e595dee759861e99b7be07c79f53ebf593cccb72836d1ef39b99629c5507a95",
+            "geometry_signature": "16605a1e494b2bb5087e600173d40f5bbf772045b808c0b79ce78f88134e956b",
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "a031af08-0cc3-4fea-8470-5851ebbfdf5f",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              0,
+              2,
+              4,
+              8,
+              13,
+              21,
+              22,
+              23
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "580.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "3f011359252fd7cb551df48a61ef916df6438bc3cbf474dc538d85b497dba9a7",
+            "geometry_signature": "d2b9c7846156378162e6122c3c375fab32319c707c6cea80077d5c5e1d5cba0d",
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "b94e8bff-8670-4be6-8986-9a3cce44ea48",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              12
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "484.540009",
+              "Width": "400.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "89a5fbe3d71ade7986d29b14919ee0d9fe92528b0a29f56ccad0e79bd656b6f2",
+            "geometry_signature": "da7cd08f1e115a3ef9910b5d381ff105d1480d98d9b5ec9494d4ef31cc7643dd",
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "6f3d379a-ffde-44ea-b1c0-78860467b7ef",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              5,
+              6,
+              7,
+              14
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "484.540009",
+              "Width": "400.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "c527bcc910695247393a9c6d1c09d1b415c1edd8887a2957ce1bbe6f0124d914",
+            "geometry_signature": "98d7238d06edd498bf2f0be4f2dc38defca0d2ee7dcbb6fc5fce0f52afc2191e",
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "f460e255-1756-4302-80b6-f333466631f4",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              8,
+              9,
+              10,
+              16
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "40.000000",
+              "Width": "471.910004"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "86a04f1560a72a7fa3f5aca93e79d60d739841422cea04adade0c202c5c7ca1e",
+            "geometry_signature": "2af2b48db280f922c9952c0ae30de44e92c99b30e192fc28b58b2bb9a7a5bea7",
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "80f6eb08-442c-4556-b9de-6adc462d6e87",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "60.000000",
+              "Width": "250.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "d5f21ef228534db8978713b47e82ae06923bbff847997e32d1ed9d9c614799d9",
+            "geometry_signature": "987d0ecd7e141da6571412155e316bebc315f018e67c39972565ebd572f4e55b",
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "32e98864-e5cc-4c88-b825-d9f0eea6df60",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              14,
+              15
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "60.000000",
+              "Width": "250.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "1efc3e4126072d73a1d3f65591368b68f6d816943b8a3263b51cedbc84288db7",
+            "geometry_signature": "6a4eb9c847a2526ad6b5fbc423c90812eff8dbf084ffd0f9cc957a3083f38bff",
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "17aaceae-676e-4b10-823f-deca0d3fb641",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              16,
+              17
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "160.000000",
+              "Width": "150.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "75e4a3e4896dceee02bc637372a96ad6af2c1aa7907b79fecb35ca87986587bc",
+            "geometry_signature": "83dc39539ad64d8898aa2b47e8c98c2deef79ecb6b592589605e5b21bf6fa20a",
+            "index": 8,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "f8354360-9465-4870-b312-380081aec3e9",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              18,
+              19,
+              20
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "160.000000",
+              "Width": "150.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "725405d7595ecc12d178eeb74444056e45b833e2a67f298e30e49c8679c909d7",
+            "geometry_signature": "5d713f8f40690a441edae0a8a79ddc6c7ae92eac10169fa287bc46baa4eef61f",
+            "index": 9,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "4a6ddef6-d6df-42a7-909c-6a8f0edb191d",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              21,
+              22,
+              23
+            ]
+          }
+        ],
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/recovery-before-avatar.zprj",
+        "sewing_count": 24
+      },
+      "arguments_hash": "b4e2b0411115b775adc6cdab3ce1115a641d3470851ed2b4357da0a828d0e14b",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-a0c24951415d086b9586d538",
+        "fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "8e53652dbdd8c81b6e7181cc8cee02da7515fbd5a8901319786e33556f4da77d",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Body_Front_3_L",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "55",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Body_Front_3_R",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "55",
+                  "ArrangementOffsetZ": "75",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Body_Back_Center_3",
+                  "ArrangementOffsetX": "0",
+                  "ArrangementOffsetY": "55",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arm_Outside_2_L",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 4,
+                "native": {
+                  "ArrangementName": "Arm_Outside_2_R",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 5,
+                "native": {
+                  "ArrangementName": "Neck_Collar",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "70",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 6,
+                "native": {
+                  "ArrangementName": "Wrist_Outside_L",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 7,
+                "native": {
+                  "ArrangementName": "Wrist_Outside_R",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 8,
+                "native": {
+                  "ArrangementName": "Body_Front_4_L",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "35",
+                  "ArrangementOffsetZ": "80",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 9,
+                "native": {
+                  "ArrangementName": "Body_Front_4_R",
+                  "ArrangementOffsetX": "60",
+                  "ArrangementOffsetY": "35",
+                  "ArrangementOffsetZ": "80",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-4e7d61685b353d6fedad5822de6b501f",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 10,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "b1a35471fb0a2cdd7c116022ee0985f6c217d43613d88d6e44093632dc56642d",
+            "geometry_signature": "24315f3ce1c6d9df1c15996292f8f8090c5404e04d3ef8b87694dc3fd62db848",
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "69ca8e47-98dc-4117-b380-dca703e1d466",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              0,
+              1,
+              3,
+              5,
+              11,
+              18,
+              19,
+              20
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "5e595dee759861e99b7be07c79f53ebf593cccb72836d1ef39b99629c5507a95",
+            "geometry_signature": "16605a1e494b2bb5087e600173d40f5bbf772045b808c0b79ce78f88134e956b",
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "a031af08-0cc3-4fea-8470-5851ebbfdf5f",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              0,
+              2,
+              4,
+              8,
+              13,
+              21,
+              22,
+              23
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "580.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "3f011359252fd7cb551df48a61ef916df6438bc3cbf474dc538d85b497dba9a7",
+            "geometry_signature": "d2b9c7846156378162e6122c3c375fab32319c707c6cea80077d5c5e1d5cba0d",
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "b94e8bff-8670-4be6-8986-9a3cce44ea48",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              12
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "484.540009",
+              "Width": "400.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "89a5fbe3d71ade7986d29b14919ee0d9fe92528b0a29f56ccad0e79bd656b6f2",
+            "geometry_signature": "da7cd08f1e115a3ef9910b5d381ff105d1480d98d9b5ec9494d4ef31cc7643dd",
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "6f3d379a-ffde-44ea-b1c0-78860467b7ef",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              5,
+              6,
+              7,
+              14
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "484.540009",
+              "Width": "400.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "c527bcc910695247393a9c6d1c09d1b415c1edd8887a2957ce1bbe6f0124d914",
+            "geometry_signature": "98d7238d06edd498bf2f0be4f2dc38defca0d2ee7dcbb6fc5fce0f52afc2191e",
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "f460e255-1756-4302-80b6-f333466631f4",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              8,
+              9,
+              10,
+              16
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "40.000000",
+              "Width": "471.910004"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "86a04f1560a72a7fa3f5aca93e79d60d739841422cea04adade0c202c5c7ca1e",
+            "geometry_signature": "2af2b48db280f922c9952c0ae30de44e92c99b30e192fc28b58b2bb9a7a5bea7",
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "80f6eb08-442c-4556-b9de-6adc462d6e87",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "60.000000",
+              "Width": "250.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "d5f21ef228534db8978713b47e82ae06923bbff847997e32d1ed9d9c614799d9",
+            "geometry_signature": "987d0ecd7e141da6571412155e316bebc315f018e67c39972565ebd572f4e55b",
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "32e98864-e5cc-4c88-b825-d9f0eea6df60",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              14,
+              15
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "60.000000",
+              "Width": "250.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "1efc3e4126072d73a1d3f65591368b68f6d816943b8a3263b51cedbc84288db7",
+            "geometry_signature": "6a4eb9c847a2526ad6b5fbc423c90812eff8dbf084ffd0f9cc957a3083f38bff",
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "17aaceae-676e-4b10-823f-deca0d3fb641",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              16,
+              17
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "160.000000",
+              "Width": "150.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "75e4a3e4896dceee02bc637372a96ad6af2c1aa7907b79fecb35ca87986587bc",
+            "geometry_signature": "83dc39539ad64d8898aa2b47e8c98c2deef79ecb6b592589605e5b21bf6fa20a",
+            "index": 8,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "f8354360-9465-4870-b312-380081aec3e9",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              18,
+              19,
+              20
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "160.000000",
+              "Width": "150.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "725405d7595ecc12d178eeb74444056e45b833e2a67f298e30e49c8679c909d7",
+            "geometry_signature": "5d713f8f40690a441edae0a8a79ddc6c7ae92eac10169fa287bc46baa4eef61f",
+            "index": 9,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "4a6ddef6-d6df-42a7-909c-6a8f0edb191d",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              21,
+              22,
+              23
+            ]
+          }
+        ],
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/recovery-before-avatar.zprj",
+        "sewing_count": 24
+      },
+      "completed_at": 1791317370.845085,
+      "operation_id": "60b17742-7047-4e0e-855c--060",
+      "result": {
+        "current_colorway_fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "global_fabric_count": 2,
+        "index": 1,
+        "name": "V2_Woven_Poplin_1"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "dispatched_at": 1791317370752,
+  "command_kinds": [
+    "fabric.add"
+  ],
+  "step_count": 1
+}

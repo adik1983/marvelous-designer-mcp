@@ -1,0 +1,110 @@
+{
+  "operation_id": "coverage-core-2-11-delete-copy",
+  "arguments_hash": "16226d2d3b09bb0c6d0e62868a7a5080e1ef596324edcfac74573e82a5eb9397",
+  "document_id": "doc-522bf8dbb103ef1d294467b1",
+  "expected_observation": "obs-c4903b185f6a902618ffa5875e5316d2",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-522bf8dbb103ef1d294467b1",
+  "requested_observation": "obs-547d9289fd79935869f604a2b8c8db32",
+  "status": "succeeded",
+  "created_at": 1791309350474,
+  "updated_at": 1791309350634,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "16226d2d3b09bb0c6d0e62868a7a5080e1ef596324edcfac74573e82a5eb9397",
+      "completed_at": 1791309350.5856059,
+      "operation_id": "coverage-core-2-11-delete-copy",
+      "result": {
+        "deleted_index": 2,
+        "deleted_name": "Panel_A_1",
+        "deleted_native_uuid": "UxZ6zV",
+        "index_map": {
+          "0": 0,
+          "1": 1
+        },
+        "native_uuid_format_changed": false,
+        "note": "Pattern indices above the deleted index shift down by one. Native uuids may change after a deletion; use native_uuid_after for the next guarded delete.",
+        "pattern_count_after": 2,
+        "pattern_count_before": 3,
+        "sewing_count_after": 1,
+        "sewing_count_before": 1,
+        "survivors": [
+          {
+            "continuity": "name_and_geometry_matched",
+            "index_after": 0,
+            "index_before": 0,
+            "name": "Panel_A",
+            "native_uuid_after": "wzmwVK",
+            "native_uuid_before": "wzmwVK",
+            "uuid_changed": false
+          },
+          {
+            "continuity": "name_and_geometry_matched",
+            "index_after": 1,
+            "index_before": 1,
+            "name": "Panel_B",
+            "native_uuid_after": "XQkwlF",
+            "native_uuid_before": "XQkwlF",
+            "uuid_changed": false
+          }
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_pattern_count_decrement",
+          "survivor_name_and_geometry_continuity",
+          "deleted_uuid_absent"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "removal of sewing and trims attached to the deleted pattern",
+          "stability of native uuids (MD may rewrite them; reported per survivor)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-547d9289fd79935869f604a2b8c8db32",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 3,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-c4903b185f6a902618ffa5875e5316d2",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Panel_A",
+            "native_uuid": "wzmwVK",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Panel_B",
+            "native_uuid": "XQkwlF",
+            "fabric_index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "dispatched_at": 1791309350545,
+  "command_kinds": [
+    "pattern.delete"
+  ],
+  "step_count": 1
+}

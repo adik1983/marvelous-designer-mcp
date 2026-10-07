@@ -1,0 +1,91 @@
+{
+  "operation_id": "coverage-core-2-28-uv-expansion",
+  "arguments_hash": "d5abec79bc7d534f9cc91249173b9cf9230b1b872d18becd139f22e08682cd12",
+  "document_id": "doc-07bc63162723e99c951d935a",
+  "expected_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-07bc63162723e99c951d935a",
+  "requested_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "status": "succeeded",
+  "created_at": 1791309359458,
+  "updated_at": 1791309359613,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "d5abec79bc7d534f9cc91249173b9cf9230b1b872d18becd139f22e08682cd12",
+      "completed_at": 1791309359.5494,
+      "operation_id": "coverage-core-2-28-uv-expansion",
+      "result": {
+        "checks": {
+          "0.back": {
+            "actual": true,
+            "expected": true,
+            "status": "matched"
+          },
+          "0.side": {
+            "actual": true,
+            "expected": true,
+            "status": "matched"
+          },
+          "1.back": {
+            "actual": true,
+            "expected": true,
+            "status": "matched"
+          },
+          "1.side": {
+            "actual": true,
+            "expected": true,
+            "status": "matched"
+          }
+        },
+        "requested": {
+          "back": true,
+          "side": true
+        },
+        "targets": [
+          0,
+          1
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_uv_expansion_getter_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "exported UV layout effect"
+        ]
+      },
+      "before": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309359527,
+  "command_kinds": [
+    "uv.expansion.set"
+  ],
+  "step_count": 1
+}

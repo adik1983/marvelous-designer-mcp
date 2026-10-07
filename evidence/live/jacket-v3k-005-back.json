@@ -1,0 +1,931 @@
+{
+  "operation_id": "60b17742-7047-4e0e-855c--005",
+  "arguments_hash": "61d90fe3859447d3c4494a8210e42d5ab660086536ccf00ae67c51aff30a709c",
+  "document_id": "doc-a0c24951415d086b9586d538",
+  "expected_observation": "obs-3949d8f670295d037f6295e11c7b7e15",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-a0c24951415d086b9586d538",
+  "requested_observation": "obs-8bd0a3c1fb7b0b9b8dceb5352a74c157",
+  "status": "succeeded",
+  "created_at": 1791317320316,
+  "updated_at": 1791317320475,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-a0c24951415d086b9586d538",
+        "fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "8e53652dbdd8c81b6e7181cc8cee02da7515fbd5a8901319786e33556f4da77d",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-3949d8f670295d037f6295e11c7b7e15",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 3,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "b9ebddadd6958e9ab821253a7be20b61abae9915648b2abb5e9477b064c8925a",
+            "geometry_signature": "a5616b354c5b71d70b52d9b7d32a566c247a50decf636e67c281a70e8ac2ac44",
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "69ca8e47-98dc-4117-b380-dca703e1d466",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "9059baf21c5edaa9c2d728ae9d7a4c56b628e22c1ac3f03c0facc95bc2a8f401",
+            "geometry_signature": "6d3d168fd7cbdf6074072b4f6c612265b05187ac8164e4a04923fe0eead4042e",
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "a031af08-0cc3-4fea-8470-5851ebbfdf5f",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "580.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "3f011359252fd7cb551df48a61ef916df6438bc3cbf474dc538d85b497dba9a7",
+            "geometry_signature": "d2b9c7846156378162e6122c3c375fab32319c707c6cea80077d5c5e1d5cba0d",
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "b94e8bff-8670-4be6-8986-9a3cce44ea48",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/recovery-before-avatar.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "61d90fe3859447d3c4494a8210e42d5ab660086536ccf00ae67c51aff30a709c",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-a0c24951415d086b9586d538",
+        "fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "8e53652dbdd8c81b6e7181cc8cee02da7515fbd5a8901319786e33556f4da77d",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-8bd0a3c1fb7b0b9b8dceb5352a74c157",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "b9ebddadd6958e9ab821253a7be20b61abae9915648b2abb5e9477b064c8925a",
+            "geometry_signature": "a5616b354c5b71d70b52d9b7d32a566c247a50decf636e67c281a70e8ac2ac44",
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "69ca8e47-98dc-4117-b380-dca703e1d466",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "740.000000",
+              "Width": "310.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "9059baf21c5edaa9c2d728ae9d7a4c56b628e22c1ac3f03c0facc95bc2a8f401",
+            "geometry_signature": "6d3d168fd7cbdf6074072b4f6c612265b05187ac8164e4a04923fe0eead4042e",
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "a031af08-0cc3-4fea-8470-5851ebbfdf5f",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/recovery-before-avatar.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791317320.447815,
+      "operation_id": "60b17742-7047-4e0e-855c--005",
+      "result": {
+        "area_basis": "control polygon through all outline points",
+        "area_native": 361784.125,
+        "bounds_native": {
+          "Height": "740.000000",
+          "Width": "580.000000"
+        },
+        "curve_note": "Spline interiors are not exposed by GetPatternInputInformation; curved lines are verified by chord-length bounds only",
+        "curve_shape_verified": false,
+        "edge_lengths_mm": [
+          580,
+          511.56622314453125,
+          214.48895263671875,
+          106.41880798339844,
+          191.2718963623047,
+          106.41880798339844,
+          214.48892211914062,
+          511.56622314453125
+        ],
+        "expected_area_mm2": 362049.1799999999,
+        "fabric_index": 0,
+        "index": 2,
+        "information": {
+          "id": 26658122,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "Jacket_Back",
+          "thumbnail": "pattern2d_2.png",
+          "uuid": "b94e8bff-8670-4be6-8986-9a3cce44ea48"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "8"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 580,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 511.56622314453125,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 214.48895263671875,
+                      "Line type": ""
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 106.41880798339844,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "4",
+                      "Line length": 191.2718963623047,
+                      "Line type": ""
+                    },
+                    {
+                      "Line index": "5",
+                      "Line length": 106.41880798339844,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "6",
+                      "Line length": 214.48892211914062,
+                      "Line type": ""
+                    },
+                    {
+                      "Line index": "7",
+                      "Line length": 511.56622314453125,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "8"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 410,
+                      "Point positionY": -80
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 990,
+                      "Point positionY": -80
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 950,
+                      "Point positionY": 430
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 890,
+                      "Point positionY": 623.5999755859375
+                    },
+                    {
+                      "Point index": "4",
+                      "Point positionX": 790,
+                      "Point positionY": 660
+                    },
+                    {
+                      "Point index": "5",
+                      "Point positionX": 610,
+                      "Point positionY": 660
+                    },
+                    {
+                      "Point index": "6",
+                      "Point positionX": 510,
+                      "Point positionY": 623.5999755859375
+                    },
+                    {
+                      "Point index": "7",
+                      "Point positionX": 450,
+                      "Point positionY": 430
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "Jacket_Back",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "8"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 580,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 511.56622314453125,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 214.48895263671875,
+                  "Line type": ""
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 106.41880798339844,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "4",
+                  "Line length": 191.2718963623047,
+                  "Line type": ""
+                },
+                {
+                  "Line index": "5",
+                  "Line length": 106.41880798339844,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "6",
+                  "Line length": 214.48892211914062,
+                  "Line type": ""
+                },
+                {
+                  "Line index": "7",
+                  "Line length": 511.56622314453125,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "Jacket_Back",
+              "PointList": [
+                {
+                  "Point count": "8"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 410,
+                  "Point positionY": -80
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 990,
+                  "Point positionY": -80
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 950,
+                  "Point positionY": 430
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 890,
+                  "Point positionY": 623.5999755859375
+                },
+                {
+                  "Point index": "4",
+                  "Point positionX": 790,
+                  "Point positionY": 660
+                },
+                {
+                  "Point index": "5",
+                  "Point positionX": 610,
+                  "Point positionY": 660
+                },
+                {
+                  "Point index": "6",
+                  "Point positionX": 510,
+                  "Point positionY": 623.5999755859375
+                },
+                {
+                  "Point index": "7",
+                  "Point positionX": 450,
+                  "Point positionY": 430
+                }
+              ]
+            }
+          ]
+        },
+        "line_count": 8,
+        "line_information": {
+          "boundingBox": {
+            "height": 740,
+            "maxX": 990,
+            "maxY": 660,
+            "minX": 410,
+            "minY": -80,
+            "width": 580
+          },
+          "lineCount": 8,
+          "lines": [
+            {
+              "end": {
+                "x": 990,
+                "y": -80
+              },
+              "length": 580,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 700,
+                "y": -80
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 410,
+                "y": -80
+              }
+            },
+            {
+              "end": {
+                "x": 950,
+                "y": 430
+              },
+              "length": 511.56622314453125,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 970,
+                "y": 175
+              },
+              "midNorm": {
+                "x": 0.9655172228813171,
+                "y": 0.3445945978164673
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 990,
+                "y": -80
+              }
+            },
+            {
+              "end": {
+                "x": 890,
+                "y": 623.5999755859375
+              },
+              "length": 214.48895263671875,
+              "lineIndex": 2,
+              "location": "top-right",
+              "mid": {
+                "x": 920,
+                "y": 526.7999877929688
+              },
+              "midNorm": {
+                "x": 0.8793103694915771,
+                "y": 0.8199999928474426
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 950,
+                "y": 430
+              }
+            },
+            {
+              "end": {
+                "x": 790,
+                "y": 660
+              },
+              "length": 106.41880798339844,
+              "lineIndex": 3,
+              "location": "top-right",
+              "mid": {
+                "x": 840,
+                "y": 641.7999877929688
+              },
+              "midNorm": {
+                "x": 0.7413793206214905,
+                "y": 0.9754053950309753
+              },
+              "orientation": "diagonal",
+              "start": {
+                "x": 890,
+                "y": 623.5999755859375
+              }
+            },
+            {
+              "end": {
+                "x": 610,
+                "y": 660
+              },
+              "length": 191.2718963623047,
+              "lineIndex": 4,
+              "location": "top",
+              "mid": {
+                "x": 700,
+                "y": 660
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 790,
+                "y": 660
+              }
+            },
+            {
+              "end": {
+                "x": 510,
+                "y": 623.5999755859375
+              },
+              "length": 106.41880798339844,
+              "lineIndex": 5,
+              "location": "top-left",
+              "mid": {
+                "x": 560,
+                "y": 641.7999877929688
+              },
+              "midNorm": {
+                "x": 0.2586206793785095,
+                "y": 0.9754053950309753
+              },
+              "orientation": "diagonal",
+              "start": {
+                "x": 610,
+                "y": 660
+              }
+            },
+            {
+              "end": {
+                "x": 450,
+                "y": 430
+              },
+              "length": 214.48892211914062,
+              "lineIndex": 6,
+              "location": "top-left",
+              "mid": {
+                "x": 480,
+                "y": 526.7999877929688
+              },
+              "midNorm": {
+                "x": 0.12068965286016464,
+                "y": 0.8199999928474426
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 510,
+                "y": 623.5999755859375
+              }
+            },
+            {
+              "end": {
+                "x": 410,
+                "y": -80
+              },
+              "length": 511.56622314453125,
+              "lineIndex": 7,
+              "location": "left",
+              "mid": {
+                "x": 430,
+                "y": 175
+              },
+              "midNorm": {
+                "x": 0.03448275849223137,
+                "y": 0.3445945978164673
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 450,
+                "y": 430
+              }
+            }
+          ],
+          "patternIndex": 2,
+          "patternName": "Jacket_Back",
+          "status": "success"
+        },
+        "lines": [
+          {
+            "chord_mm": 580,
+            "curved": false,
+            "end_point": 1,
+            "native_length_mm": 580,
+            "start_point": 0
+          },
+          {
+            "chord_mm": 511.5662224971465,
+            "curved": false,
+            "end_point": 2,
+            "native_length_mm": 511.56622314453125,
+            "start_point": 1
+          },
+          {
+            "chord_mm": 213.749421971031,
+            "curved": true,
+            "end_point": 7,
+            "native_length_mm": 214.48895263671875,
+            "start_point": 2
+          },
+          {
+            "chord_mm": 106.41879533240356,
+            "curved": false,
+            "end_point": 8,
+            "native_length_mm": 106.41880798339844,
+            "start_point": 7
+          },
+          {
+            "chord_mm": 190.17840856796852,
+            "curved": true,
+            "end_point": 14,
+            "native_length_mm": 191.2718963623047,
+            "start_point": 8
+          },
+          {
+            "chord_mm": 106.41879533240356,
+            "curved": false,
+            "end_point": 15,
+            "native_length_mm": 106.41880798339844,
+            "start_point": 14
+          },
+          {
+            "chord_mm": 213.749421971031,
+            "curved": true,
+            "end_point": 20,
+            "native_length_mm": 214.48892211914062,
+            "start_point": 15
+          },
+          {
+            "chord_mm": 511.5662224971465,
+            "curved": false,
+            "end_point": 0,
+            "native_length_mm": 511.56622314453125,
+            "start_point": 20
+          }
+        ],
+        "name": "Jacket_Back",
+        "native_uuid": "b94e8bff-8670-4be6-8986-9a3cce44ea48",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 410,
+            "y": -80
+          },
+          {
+            "kind": "corner",
+            "x": 990,
+            "y": -80
+          },
+          {
+            "kind": "corner",
+            "x": 950,
+            "y": 430
+          },
+          {
+            "kind": "spline",
+            "x": 925,
+            "y": 443.83
+          },
+          {
+            "kind": "spline",
+            "x": 908,
+            "y": 476.1
+          },
+          {
+            "kind": "spline",
+            "x": 900,
+            "y": 531.41
+          },
+          {
+            "kind": "spline",
+            "x": 896,
+            "y": 586.73
+          },
+          {
+            "kind": "corner",
+            "x": 890,
+            "y": 623.6
+          },
+          {
+            "kind": "corner",
+            "x": 790,
+            "y": 660
+          },
+          {
+            "kind": "spline",
+            "x": 780,
+            "y": 650
+          },
+          {
+            "kind": "spline",
+            "x": 745,
+            "y": 642
+          },
+          {
+            "kind": "spline",
+            "x": 700,
+            "y": 640
+          },
+          {
+            "kind": "spline",
+            "x": 655,
+            "y": 642
+          },
+          {
+            "kind": "spline",
+            "x": 620,
+            "y": 650
+          },
+          {
+            "kind": "corner",
+            "x": 610,
+            "y": 660
+          },
+          {
+            "kind": "corner",
+            "x": 510,
+            "y": 623.6
+          },
+          {
+            "kind": "spline",
+            "x": 504,
+            "y": 586.73
+          },
+          {
+            "kind": "spline",
+            "x": 500,
+            "y": 531.41
+          },
+          {
+            "kind": "spline",
+            "x": 492,
+            "y": 476.1
+          },
+          {
+            "kind": "spline",
+            "x": 475,
+            "y": 443.83
+          },
+          {
+            "kind": "corner",
+            "x": 450,
+            "y": 430
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm",
+          "native_curved_line_length_bounds_mm"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "dispatched_at": 1791317320385,
+  "command_kinds": [
+    "pattern.create"
+  ],
+  "step_count": 1
+}

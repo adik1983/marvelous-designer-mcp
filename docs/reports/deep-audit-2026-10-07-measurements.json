@@ -1,0 +1,401 @@
+{
+ "schema_version": "1",
+ "date": "2026-10-07",
+ "host": "Marvelous Designer Personal 2026.1.219 (r58919), macOS arm64",
+ "method": "SDK v2 stdio client against a fresh dist/server.js; job phases: pre = created_at->dispatched_at, run = dispatched_at->host completed_at, post = host completed_at->updated_at. Concurrent load on the Mac: VM, Android emulator, iOS simulator (load 6-7).",
+ "before": {
+  "connect_ms": 458.6,
+  "tools_list_ms": 15.6,
+  "tool_count": 119,
+  "tool_list_bytes": 302224,
+  "calls": {
+   "md_bridge_status": {
+    "n": 3,
+    "ms": [
+     6.1,
+     5.3,
+     1.8
+    ],
+    "median_ms": 5.3,
+    "result_bytes": 818,
+    "job_phases_ms": []
+   },
+   "md_state_get": {
+    "n": 5,
+    "ms": [
+     100.9,
+     103.4,
+     133.2,
+     95.3,
+     128.1
+    ],
+    "median_ms": 103.4,
+    "result_bytes": 11848,
+    "job_phases_ms": [
+     {
+      "pre_dispatch": 41,
+      "run": 31,
+      "post": 16
+     },
+     {
+      "pre_dispatch": 44,
+      "run": 34,
+      "post": 13
+     },
+     {
+      "pre_dispatch": 45,
+      "run": 20,
+      "post": 58
+     },
+     {
+      "pre_dispatch": 44,
+      "run": 24,
+      "post": 15
+     },
+     {
+      "pre_dispatch": 43,
+      "run": 27,
+      "post": 45
+     }
+    ]
+   },
+   "md_system_info": {
+    "n": 5,
+    "ms": [
+     148.8,
+     136.8,
+     91.3,
+     101.4,
+     96.7
+    ],
+    "median_ms": 101.4,
+    "result_bytes": 7676,
+    "job_phases_ms": [
+     {
+      "pre_dispatch": 50,
+      "run": 31,
+      "post": 55
+     },
+     {
+      "pre_dispatch": 46,
+      "run": 24,
+      "post": 55
+     },
+     {
+      "pre_dispatch": 45,
+      "run": 21,
+      "post": 14
+     },
+     {
+      "pre_dispatch": 44,
+      "run": 17,
+      "post": 29
+     },
+     {
+      "pre_dispatch": 45,
+      "run": 28,
+      "post": 13
+     }
+    ]
+   }
+  }
+ },
+ "after_first_fixes": {
+  "connect_ms": 158.2,
+  "tools_list_ms": 8.8,
+  "tool_count": 119,
+  "tool_list_bytes": 288544,
+  "calls": {
+   "md_bridge_status": {
+    "n": 3,
+    "ms": [
+     4.4,
+     1.4,
+     1
+    ],
+    "median_ms": 1.4,
+    "result_bytes": 814,
+    "job_phases_ms": []
+   },
+   "md_capabilities_query": {
+    "n": 1,
+    "ms": [
+     15.4
+    ],
+    "median_ms": 15.4,
+    "result_bytes": 64976,
+    "job_phases_ms": []
+   },
+   "md_state_get": {
+    "n": 8,
+    "ms": [
+     52,
+     48.5,
+     53.2,
+     50.7,
+     49.1,
+     49,
+     52.2,
+     48.5
+    ],
+    "median_ms": 49.900000000000006,
+    "result_bytes": 22908,
+    "job_phases_ms": [
+     {
+      "pre_dispatch": 3,
+      "run": 26,
+      "post": 17
+     },
+     {
+      "pre_dispatch": 5,
+      "run": 33,
+      "post": 6
+     },
+     {
+      "pre_dispatch": 6,
+      "run": 24,
+      "post": 18
+     },
+     {
+      "pre_dispatch": 4,
+      "run": 28,
+      "post": 13
+     },
+     {
+      "pre_dispatch": 5,
+      "run": 18,
+      "post": 21
+     },
+     {
+      "pre_dispatch": 3,
+      "run": 31,
+      "post": 11
+     },
+     {
+      "pre_dispatch": 6,
+      "run": 19,
+      "post": 23
+     },
+     {
+      "pre_dispatch": 4,
+      "run": 35,
+      "post": 6
+     }
+    ]
+   },
+   "md_system_info": {
+    "n": 5,
+    "ms": [
+     108.6,
+     50.9,
+     50.4,
+     51.8,
+     51.6
+    ],
+    "median_ms": 51.6,
+    "result_bytes": 7668,
+    "job_phases_ms": [
+     {
+      "pre_dispatch": 4,
+      "run": 99,
+      "post": 3
+     },
+     {
+      "pre_dispatch": 2,
+      "run": 9,
+      "post": 38
+     },
+     {
+      "pre_dispatch": 2,
+      "run": 17,
+      "post": 27
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 29,
+      "post": 19
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 18,
+      "post": 29
+     }
+    ]
+   }
+  }
+ },
+ "after_all_fixes": {
+  "connect_ms": 146.4,
+  "tools_list_ms": 7.1,
+  "tool_count": 119,
+  "tool_list_bytes": 288544,
+  "calls": {
+   "md_state_get": {
+    "n": 8,
+    "ms": [
+     48.3,
+     19.6,
+     19.9,
+     19,
+     17.7,
+     23.8,
+     14.3,
+     19.9
+    ],
+    "median_ms": 19.75,
+    "result_bytes": 16040,
+    "job_phases_ms": [
+     {
+      "pre_dispatch": 3,
+      "run": 30,
+      "post": 12
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 9,
+      "post": 7
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 12,
+      "post": 5
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 11,
+      "post": 5
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 10,
+      "post": 5
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 16,
+      "post": 5
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 10,
+      "post": 2
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 11,
+      "post": 5
+     }
+    ]
+   },
+   "md_system_info": {
+    "n": 6,
+    "ms": [
+     41.3,
+     19.9,
+     16,
+     19.5,
+     42.8,
+     21.1
+    ],
+    "median_ms": 20.5,
+    "result_bytes": 7670,
+    "job_phases_ms": [
+     {
+      "pre_dispatch": 3,
+      "run": 31,
+      "post": 3
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 15,
+      "post": 1
+     },
+     {
+      "pre_dispatch": 1,
+      "run": 11,
+      "post": 1
+     },
+     {
+      "pre_dispatch": 2,
+      "run": 9,
+      "post": 6
+     },
+     {
+      "pre_dispatch": 4,
+      "run": 26,
+      "post": 6
+     },
+     {
+      "pre_dispatch": 2,
+      "run": 11,
+      "post": 5
+     }
+    ]
+   }
+  }
+ },
+ "mutation_pattern_set_after_all_fixes": [
+  {
+   "ms": 67,
+   "pre": 20,
+   "run": 36,
+   "post": 1
+  },
+  {
+   "ms": 56,
+   "pre": 16,
+   "run": 26,
+   "post": 5
+  },
+  {
+   "ms": 58,
+   "pre": 16,
+   "run": 27,
+   "post": 4
+  },
+  {
+   "ms": 352,
+   "pre": 17,
+   "run": 312,
+   "post": 3
+  },
+  {
+   "ms": 82,
+   "pre": 17,
+   "run": 48,
+   "post": 2
+  },
+  {
+   "ms": 56,
+   "pre": 18,
+   "run": 20,
+   "post": 5
+  }
+ ],
+ "mutation_pattern_set_before": "robust run 1: 161 ms (first), 95-108 ms; after P1-P3 but before P2 poll and hot tick: pre 16-19, post bimodal 2-49 ms",
+ "tshirt_recipe_seconds": {
+  "before": 42.127,
+  "after": [
+   36.09,
+   35.093
+  ]
+ },
+ "jacket_recipe_seconds": {
+  "before": 257.594,
+  "after": 232.533
+ },
+ "live_cancel": {
+  "job_cancel_5000_step_simulation": {
+   "status": "partial",
+   "code": "cancelled",
+   "steps_completed": 210,
+   "stopped_ms_after_cancel_about": 1000
+  },
+  "recipe_cancel_stopped_ms": 1025
+ },
+ "concurrent_second_client_reads_during_recipe": {
+  "calls": 12,
+  "failures": 0,
+  "max_wait_ms": 13927
+ }
+}

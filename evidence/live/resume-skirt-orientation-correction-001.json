@@ -1,0 +1,3898 @@
+{
+  "operation_id": "resume-skirt-orientation-correction-001",
+  "arguments_hash": "4c7f522125cddcd4ee490c8f8ed46e74b5aed71f5e3ee021dd6e9ef3ea6d879a",
+  "document_id": "doc-0a8ea751a386a732732d28bd",
+  "expected_observation": "obs-586844cce73456784143d58830d737aa",
+  "timeout_ms": 120000,
+  "requested_document_id": "doc-0a8ea751a386a732732d28bd",
+  "requested_observation": "obs-64c525a5391dc3fcc003d315045e9034",
+  "status": "succeeded",
+  "created_at": 1791247110573,
+  "updated_at": 1791247111925,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "852f9f7d5cd80864562d8303052f91327bcb9d10a488fe9f7fb5cd86aa6bd932",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-f31051b15909292ee2090c2ebb431e34",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "6a2a4db9f8198ddc167b80e828d0e55c726caf848eefdf9cd2d6190aa0b6da8c",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "377c4876b6c7d93c13e4f32fe11b32c162a1a97721792ee4b3a3548a2699c418",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-64c525a5391dc3fcc003d315045e9034",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791247110.86185,
+      "operation_id": "resume-skirt-orientation-correction-001-s1",
+      "result": {
+        "area_native": 167999.90625,
+        "axis": "vertical",
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 0,
+        "information": {
+          "id": 51566,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_front",
+          "thumbnail": "pattern2d_0.png",
+          "uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 90,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 280,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 370,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 0,
+                      "Point positionY": 0
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_front",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_front",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 90,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 280,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 370,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 0,
+                  "Point positionY": 0
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 370,
+            "maxY": 600,
+            "minX": 0,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 280,
+                "y": 600
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "top",
+              "mid": {
+                "x": 185,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 90,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 370,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 325,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 280,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 0
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "bottom",
+              "mid": {
+                "x": 185,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 370,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 90,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 45,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 0,
+                "y": 0
+              }
+            }
+          ],
+          "patternIndex": 0,
+          "patternName": "four_gore_skirt_front",
+          "status": "success"
+        },
+        "local_matrix": true,
+        "name": "four_gore_skirt_front",
+        "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+        "particle_distance_mm": 15,
+        "points_after_mm": {
+          "0": [
+            90,
+            600
+          ],
+          "1": [
+            280,
+            600
+          ],
+          "2": [
+            370,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "points_before_mm": {
+          "0": [
+            90,
+            0
+          ],
+          "1": [
+            280,
+            0
+          ],
+          "2": [
+            370,
+            600
+          ],
+          "3": [
+            0,
+            600
+          ]
+        },
+        "reflection_axis_coordinate_mm": 300,
+        "scope": "native indexed 2D point reflection and preserved UUID/name/selected properties/sewing; complete 3D arrangement and internal curves are not certified",
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_indexed_2d_axis_reflection",
+          "native_uuid_name_property_preservation",
+          "native_pattern_and_sewing_count_preservation",
+          "native_sewing_membership_and_stitch_properties_preservation"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "852f9f7d5cd80864562d8303052f91327bcb9d10a488fe9f7fb5cd86aa6bd932",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-0b4dd0110f35979a14027f98eda6c313",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "6a2a4db9f8198ddc167b80e828d0e55c726caf848eefdf9cd2d6190aa0b6da8c",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ec640d9155e7fc40bbd980e72c105da3496a81e42cee7b3dcad5ee59c8540f7f",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "82e3e26191aa21c0b272d7f6aab352c18dd16ef1a759e676dbf5c364fb8eb877",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "852f9f7d5cd80864562d8303052f91327bcb9d10a488fe9f7fb5cd86aa6bd932",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-f31051b15909292ee2090c2ebb431e34",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "6a2a4db9f8198ddc167b80e828d0e55c726caf848eefdf9cd2d6190aa0b6da8c",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791247111.151252,
+      "operation_id": "resume-skirt-orientation-correction-001-s2",
+      "result": {
+        "area_native": 168000.296875,
+        "axis": "vertical",
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 1,
+        "information": {
+          "id": 54739,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_right",
+          "thumbnail": "pattern2d_1.png",
+          "uuid": "fbc97e27-b611-48cb-9279-669d018f1c73"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 560,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 750,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 840,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 470,
+                      "Point positionY": 0
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_right",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_right",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 560,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 750,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 840,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 470,
+                  "Point positionY": 0
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 840,
+            "maxY": 600,
+            "minX": 470,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 750,
+                "y": 600
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "top",
+              "mid": {
+                "x": 655,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 560,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 840,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 795,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 750,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 470,
+                "y": 0
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "bottom",
+              "mid": {
+                "x": 655,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 840,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 560,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 515,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 470,
+                "y": 0
+              }
+            }
+          ],
+          "patternIndex": 1,
+          "patternName": "four_gore_skirt_right",
+          "status": "success"
+        },
+        "local_matrix": true,
+        "name": "four_gore_skirt_right",
+        "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+        "particle_distance_mm": 15,
+        "points_after_mm": {
+          "0": [
+            560,
+            600
+          ],
+          "1": [
+            750,
+            600
+          ],
+          "2": [
+            840,
+            0
+          ],
+          "3": [
+            470,
+            0
+          ]
+        },
+        "points_before_mm": {
+          "0": [
+            560,
+            0
+          ],
+          "1": [
+            750,
+            0
+          ],
+          "2": [
+            840,
+            600
+          ],
+          "3": [
+            470,
+            600
+          ]
+        },
+        "reflection_axis_coordinate_mm": 300,
+        "scope": "native indexed 2D point reflection and preserved UUID/name/selected properties/sewing; complete 3D arrangement and internal curves are not certified",
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_indexed_2d_axis_reflection",
+          "native_uuid_name_property_preservation",
+          "native_pattern_and_sewing_count_preservation",
+          "native_sewing_membership_and_stitch_properties_preservation"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "852f9f7d5cd80864562d8303052f91327bcb9d10a488fe9f7fb5cd86aa6bd932",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-252eb5d8971f14d262e5544c92f3c15a",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "6a2a4db9f8198ddc167b80e828d0e55c726caf848eefdf9cd2d6190aa0b6da8c",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ec640d9155e7fc40bbd980e72c105da3496a81e42cee7b3dcad5ee59c8540f7f",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "0da722b8b7ccdfd1a400230d7b83fcf36d8c38641f0495490dde322a7c932c5e",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "c127983698af433076c8d2234d6983133b5b6ffd6524acd553eb7d53171e56bb",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "852f9f7d5cd80864562d8303052f91327bcb9d10a488fe9f7fb5cd86aa6bd932",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-0b4dd0110f35979a14027f98eda6c313",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "6a2a4db9f8198ddc167b80e828d0e55c726caf848eefdf9cd2d6190aa0b6da8c",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ec640d9155e7fc40bbd980e72c105da3496a81e42cee7b3dcad5ee59c8540f7f",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791247111.4848058,
+      "operation_id": "resume-skirt-orientation-correction-001-s3",
+      "result": {
+        "area_native": 168000.125,
+        "axis": "vertical",
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 2,
+        "information": {
+          "id": 57912,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_back",
+          "thumbnail": "pattern2d_2.png",
+          "uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 1030,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 1220,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 1310,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 940,
+                      "Point positionY": 0
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_back",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_back",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 1030,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 1220,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 1310,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 940,
+                  "Point positionY": 0
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 1310,
+            "maxY": 600,
+            "minX": 940,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 1220,
+                "y": 600
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "top",
+              "mid": {
+                "x": 1125,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1030,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 1310,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 1265,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1220,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 940,
+                "y": 0
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "bottom",
+              "mid": {
+                "x": 1125,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1310,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1030,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 985,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 940,
+                "y": 0
+              }
+            }
+          ],
+          "patternIndex": 2,
+          "patternName": "four_gore_skirt_back",
+          "status": "success"
+        },
+        "local_matrix": true,
+        "name": "four_gore_skirt_back",
+        "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+        "particle_distance_mm": 15,
+        "points_after_mm": {
+          "0": [
+            1030,
+            600
+          ],
+          "1": [
+            1220,
+            600
+          ],
+          "2": [
+            1310,
+            0
+          ],
+          "3": [
+            940,
+            0
+          ]
+        },
+        "points_before_mm": {
+          "0": [
+            1030,
+            0
+          ],
+          "1": [
+            1220,
+            0
+          ],
+          "2": [
+            1310,
+            600
+          ],
+          "3": [
+            940,
+            600
+          ]
+        },
+        "reflection_axis_coordinate_mm": 300,
+        "scope": "native indexed 2D point reflection and preserved UUID/name/selected properties/sewing; complete 3D arrangement and internal curves are not certified",
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_indexed_2d_axis_reflection",
+          "native_uuid_name_property_preservation",
+          "native_pattern_and_sewing_count_preservation",
+          "native_sewing_membership_and_stitch_properties_preservation"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "852f9f7d5cd80864562d8303052f91327bcb9d10a488fe9f7fb5cd86aa6bd932",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-586844cce73456784143d58830d737aa",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "6a2a4db9f8198ddc167b80e828d0e55c726caf848eefdf9cd2d6190aa0b6da8c",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ec640d9155e7fc40bbd980e72c105da3496a81e42cee7b3dcad5ee59c8540f7f",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "0da722b8b7ccdfd1a400230d7b83fcf36d8c38641f0495490dde322a7c932c5e",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "8b7b25167476ce7dc920abb1ce46908f9f1c76234d01a8a0fed0bba9f64e1e70",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "02bcc84b47297c0064b182c5ffa5d0b88282b6bb14b75814aceb9836e6ffac71",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0a8ea751a386a732732d28bd",
+        "fabric_count": 4,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "14e090cca9536c603886aa7e4eb4ebab66f83bbf8285c7c67fda532c811702a4",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 2,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "V2_Woven_Poplin_1"
+          },
+          {
+            "index": 3,
+            "information_sha256": "852f9f7d5cd80864562d8303052f91327bcb9d10a488fe9f7fb5cd86aa6bd932",
+            "name": "Skirt_Poplin_Verified"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 2,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 58298,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_BASE_rgb_medium.png",
+                    "sha256": "1730e8942c0e78006b0c37752b0b1b9b61194e92d986bc960c8eb5e4b200b88f"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 3,
+                "maps": {
+                  "base_color": {
+                    "assigned": true,
+                    "bytes": 386,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+                    "sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+                  },
+                  "displacement": {
+                    "assigned": true,
+                    "bytes": 64430,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_DISP.png",
+                    "sha256": "cb6169160ee252f1128e5639116828cffc26f3c2a427ffd16d3a0aaf7a8b5b1d"
+                  },
+                  "metalness": {
+                    "assigned": true,
+                    "bytes": 4031,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_MTL.png",
+                    "sha256": "ff77eb49349e9bac17383e3d925f669ba1dd413313eeba6c2cd02c3159ee5b06"
+                  },
+                  "normal": {
+                    "assigned": true,
+                    "bytes": 121106,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_NRM.png",
+                    "sha256": "720dc04757fa9942bc24b4e2c96e1b69c71c0b72014803637500e53537dee413"
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": true,
+                    "bytes": 43267,
+                    "content_available": true,
+                    "native_path": "/Users/adrian/Library/Application Support/CLO Virtual Fashion/Marvelous Designer Personal/1459/1156/Woven_Poplin_1_ROUGH.png",
+                    "sha256": "6a22e601eedd00fe4ce47d1123d2f6dadff75171a35e97c64da2a2071c1a4c00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-252eb5d8971f14d262e5544c92f3c15a",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "6a2a4db9f8198ddc167b80e828d0e55c726caf848eefdf9cd2d6190aa0b6da8c",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ec640d9155e7fc40bbd980e72c105da3496a81e42cee7b3dcad5ee59c8540f7f",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "0da722b8b7ccdfd1a400230d7b83fcf36d8c38641f0495490dde322a7c932c5e",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "pre-orientation-fix",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/pre-orientation-fix.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791247111.841116,
+      "operation_id": "resume-skirt-orientation-correction-001-s4",
+      "result": {
+        "area_native": 167999.921875,
+        "axis": "vertical",
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 3,
+        "information": {
+          "id": 61085,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_left",
+          "thumbnail": "pattern2d_3.png",
+          "uuid": "37865767-a99e-4227-aa40-258287a875d1"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 1500,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 1690,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 1780,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 1410,
+                      "Point positionY": 0
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_left",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_left",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 1500,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 1690,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 1780,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 1410,
+                  "Point positionY": 0
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 1780,
+            "maxY": 600,
+            "minX": 1410,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 1690,
+                "y": 600
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "top",
+              "mid": {
+                "x": 1595,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1500,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 1780,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 1735,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1690,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 1410,
+                "y": 0
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "bottom",
+              "mid": {
+                "x": 1595,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1780,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1500,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 1455,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1410,
+                "y": 0
+              }
+            }
+          ],
+          "patternIndex": 3,
+          "patternName": "four_gore_skirt_left",
+          "status": "success"
+        },
+        "local_matrix": true,
+        "name": "four_gore_skirt_left",
+        "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+        "particle_distance_mm": 15,
+        "points_after_mm": {
+          "0": [
+            1500,
+            600
+          ],
+          "1": [
+            1690,
+            600
+          ],
+          "2": [
+            1780,
+            0
+          ],
+          "3": [
+            1410,
+            0
+          ]
+        },
+        "points_before_mm": {
+          "0": [
+            1500,
+            0
+          ],
+          "1": [
+            1690,
+            0
+          ],
+          "2": [
+            1780,
+            600
+          ],
+          "3": [
+            1410,
+            600
+          ]
+        },
+        "reflection_axis_coordinate_mm": 300,
+        "scope": "native indexed 2D point reflection and preserved UUID/name/selected properties/sewing; complete 3D arrangement and internal curves are not certified",
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_indexed_2d_axis_reflection",
+          "native_uuid_name_property_preservation",
+          "native_pattern_and_sewing_count_preservation",
+          "native_sewing_membership_and_stitch_properties_preservation"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "command_kinds": [
+    "pattern.flip",
+    "pattern.flip",
+    "pattern.flip",
+    "pattern.flip"
+  ],
+  "step_count": 4
+}

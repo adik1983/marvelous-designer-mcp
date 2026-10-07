@@ -1,0 +1,53 @@
+{
+  "kind": "uv.fit_all",
+  "description": "Fit all current pattern UVs at fixed coordinates (0,0), using relative margin only. Preserve observed 2D identity/properties/fabrics/sewing and texture bytes; actual UV range/layout must be checked in a separate export.",
+  "mutating": true,
+  "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "kind": { "const": "uv.fit_all" },
+      "margin_fraction": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4,
+        "default": 0.01,
+        "description": "Native relative-margin value; unit-tile ratio is unverified. The historic margin_fraction field name remains for replay compatibility; 0.01 must not be interpreted as a proven 1% tile margin. Native absolute-margin mode is not exposed."
+      }
+    },
+    "required": [ "kind" ]
+  },
+  "api_symbols": [
+    "utility_api.FitAllUV",
+    "pattern_api.GetPatternCount",
+    "pattern_api.GetPatternPieceName",
+    "pattern_api.GetPatternInformation",
+    "pattern_api.GetPatternInputInformation",
+    "pattern_api.GetPatternLineInfo",
+    "pattern_api.GetParticleDistanceOfPattern",
+    "pattern_api.GetBoundingBoxOfPattern",
+    "pattern_api.GetSeamlinePairGroupCount",
+    "pattern_api.GetSeamlinePairGroupListInPattern",
+    "pattern_api.GetAllStitchProperty",
+    "pattern_api.GetArrangementOfPattern",
+    "fabric_api.GetFabricCount",
+    "fabric_api.GetFabricName",
+    "fabric_api.GetFabricInfo",
+    "fabric_api.GetFabricIndexForPattern",
+    "fabric_api.GetBaseTextureMapImageFilePath",
+    "fabric_api.GetNormalMapImageFilePath",
+    "fabric_api.GetDisplacementMapImageFilePath",
+    "fabric_api.GetOpacityMapImageFilePath",
+    "fabric_api.GetRoughnessMapImageFilePath",
+    "fabric_api.GetMetalnessMapImageFilePath",
+    "export_api.GetAvatarCount",
+    "export_api.GetAvatarNameList",
+    "utility_api.IsShowAvatar",
+    "utility_api.GetAvatarProperties",
+    "utility_api.GetAvatarSubdivisionLevel",
+    "utility_api.GetAvatarSoftBodyStiffness",
+    "utility_api.GetClothPositions"
+  ],
+  "verification": "native_relative_uv_fit_observed_with_core_and_texture_byte_preservation",
+  "host_verified": false
+}

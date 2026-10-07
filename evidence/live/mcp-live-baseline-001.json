@@ -1,0 +1,2376 @@
+{
+  "operation_id": "mcp-live-baseline-001",
+  "arguments_hash": "d3a4507ac4b56efef0d0d035151b0700a79cf3d94363fae77e3c363f0b29f001",
+  "document_id": "doc-842c8ad83ef47a5db9c58a0f",
+  "expected_observation": "obs-2bb64f4cee7b795eb70ec6d2587d1639",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-94ea3c4d034cb995cbc64ac2",
+  "requested_observation": "obs-5215570631ac17c5c7e80b8aff1dae8e",
+  "status": "succeeded",
+  "created_at": 1791244028228,
+  "updated_at": 1791244031507,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-1552a6da5b241da1b48ad570e25a9426",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 1,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "f2f4a5addf3b4d97b509126b01a65a16e916ef44cc2d6d6b0648a2f24a4466e5",
+      "before": {
+        "document_id": "doc-94ea3c4d034cb995cbc64ac2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-5215570631ac17c5c7e80b8aff1dae8e",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 1,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/runtime/staging/live-checkpoint-001/initial.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244028.514621,
+      "operation_id": "mcp-live-baseline-001-s1",
+      "result": {
+        "archive_verified": true,
+        "artifact": {
+          "bytes": 47717,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+          "sha256": "24b086ce07b239afd907c8536f11593d97043b057f1e335f1fbe28589ea9a837"
+        },
+        "atomic_project_write": false,
+        "current_document_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "format": "zprj",
+        "native_api": "ExportZPrj",
+        "reopen_verified": false,
+        "side_effect": "Native ExportZPrj changes the current document path (Save As). Further manual Save may update this file."
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_returned_expected_path",
+          "zprj_zip_crc",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-1abfeb796722e6025b75b24d63fb616b",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "3baa8b0503bad048b315b9cdf2ca5390478cb487702317d4227d205ac3f19923",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-1552a6da5b241da1b48ad570e25a9426",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 1,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244028.6485791,
+      "operation_id": "mcp-live-baseline-001-s2",
+      "result": {
+        "area_native": 50000.0234375,
+        "bounds_native": {
+          "Height": "250.000000",
+          "Width": "200.000000"
+        },
+        "edge_lengths_mm": [
+          200,
+          250,
+          200,
+          250
+        ],
+        "expected_area_mm2": 50000,
+        "fabric_index": 0,
+        "index": 1,
+        "information": {
+          "id": 4729,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "mcp_pouch_back",
+          "thumbnail": "pattern2d_1.png",
+          "uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 260,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 460,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 460,
+                      "Point positionY": 250
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 260,
+                      "Point positionY": 250
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "mcp_pouch_back",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "mcp_pouch_back",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 260,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 460,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 460,
+                  "Point positionY": 250
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 260,
+                  "Point positionY": 250
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 250,
+            "maxX": 460,
+            "maxY": 250,
+            "minX": 260,
+            "minY": 0,
+            "width": 200
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 460,
+                "y": 0
+              },
+              "length": 200,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 360,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 260,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 460,
+                "y": 250
+              },
+              "length": 250,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 460,
+                "y": 125
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 460,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 260,
+                "y": 250
+              },
+              "length": 200,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 360,
+                "y": 250
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 460,
+                "y": 250
+              }
+            },
+            {
+              "end": {
+                "x": 260,
+                "y": 0
+              },
+              "length": 250,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 260,
+                "y": 125
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 260,
+                "y": 250
+              }
+            }
+          ],
+          "patternIndex": 1,
+          "patternName": "mcp_pouch_back",
+          "status": "success"
+        },
+        "name": "mcp_pouch_back",
+        "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 260,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 460,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 460,
+            "y": 250
+          },
+          {
+            "kind": "corner",
+            "x": 260,
+            "y": 250
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-4cf1498275ed9f94f928d813fe8a60d1",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "9077782bfcbdb152938dc6552ca0bcc01e2a37a5d25fbbb7ea3c06cedec3ca7f",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-1abfeb796722e6025b75b24d63fb616b",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244028.7567701,
+      "operation_id": "mcp-live-baseline-001-s3",
+      "result": {
+        "area_native": 50000.0078125,
+        "bounds_native": {
+          "Height": "250.000000",
+          "Width": "200.000000"
+        },
+        "fabric_index": 0,
+        "index": 0,
+        "information": {
+          "id": 1342,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "mcp_pouch_front",
+          "thumbnail": "pattern2d_0.png",
+          "uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 0,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 200,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 200,
+                      "Point positionY": 250
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 0,
+                      "Point positionY": 250
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "mcp_pouch_front",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "mcp_pouch_front",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 0,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 200,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 200,
+                  "Point positionY": 250
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 0,
+                  "Point positionY": 250
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 250,
+            "maxX": 200,
+            "maxY": 250,
+            "minX": 0,
+            "minY": 0,
+            "width": 200
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 200,
+                "y": 0
+              },
+              "length": 200,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 100,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 200,
+                "y": 250
+              },
+              "length": 250,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 200,
+                "y": 125
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 200,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 250
+              },
+              "length": 200,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 100,
+                "y": 250
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 200,
+                "y": 250
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 0
+              },
+              "length": 250,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 0,
+                "y": 125
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 0,
+                "y": 250
+              }
+            }
+          ],
+          "patternIndex": 0,
+          "patternName": "mcp_pouch_front",
+          "status": "success"
+        },
+        "name": "mcp_pouch_front",
+        "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+        "particle_distance_mm": 15,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_property_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-cd4bee44691799a7be944ee462ce696e",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "5ea92a6f2cae05981d2af52d006334c3198b1e12dfff52a006250eb0cec48e8a",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-4cf1498275ed9f94f928d813fe8a60d1",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244028.870552,
+      "operation_id": "mcp-live-baseline-001-s4",
+      "result": {
+        "area_native": 50000.01953125,
+        "bounds_native": {
+          "Height": "250.000000",
+          "Width": "200.000000"
+        },
+        "fabric_index": 0,
+        "index": 1,
+        "information": {
+          "id": 4729,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "mcp_pouch_back",
+          "thumbnail": "pattern2d_1.png",
+          "uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 250,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 260,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 460,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 460,
+                      "Point positionY": 250
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 260,
+                      "Point positionY": 250
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "mcp_pouch_back",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 250,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "mcp_pouch_back",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 260,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 460,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 460,
+                  "Point positionY": 250
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 260,
+                  "Point positionY": 250
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 250,
+            "maxX": 460,
+            "maxY": 250,
+            "minX": 260,
+            "minY": 0,
+            "width": 200
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 460,
+                "y": 0
+              },
+              "length": 200,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 360,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 260,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 460,
+                "y": 250
+              },
+              "length": 250,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 460,
+                "y": 125
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 460,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 260,
+                "y": 250
+              },
+              "length": 200,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 360,
+                "y": 250
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 460,
+                "y": 250
+              }
+            },
+            {
+              "end": {
+                "x": 260,
+                "y": 0
+              },
+              "length": 250,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 260,
+                "y": 125
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 260,
+                "y": 250
+              }
+            }
+          ],
+          "patternIndex": 1,
+          "patternName": "mcp_pouch_back",
+          "status": "success"
+        },
+        "name": "mcp_pouch_back",
+        "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+        "particle_distance_mm": 15,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_property_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-818fba25420554f7500e7ee58cbd04ba",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "f36f1f2c9a3c9792ce6f3b187bb0830865fbf261cc6d2630734296a35abf8347",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-cd4bee44691799a7be944ee462ce696e",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244028.987527,
+      "operation_id": "mcp-live-baseline-001-s5",
+      "result": {
+        "index": 0,
+        "information": {
+          "rollWidth": 44,
+          "styleChipList": [
+            {
+              "bIsBackFaceMaterial": false,
+              "bIsSideFaceMaterial": false,
+              "bUseFrontColorOnBack": false,
+              "bUseFrontColorOnSide": false,
+              "id": 4294966107,
+              "materialBack": {
+                "baseColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseColorName": "FFFFFF",
+                "iFileType": 0,
+                "id": 1188,
+                "metalness": 0,
+                "opacity": 1,
+                "reflectionIntensity": 0.15000000596046448,
+                "roughness": 0.5,
+                "type": "Fabric_Matte"
+              },
+              "materialFront": {
+                "baseColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseColorName": "FFFFFF",
+                "iFileType": 0,
+                "id": 1188,
+                "metalness": 0,
+                "opacity": 1,
+                "reflectionIntensity": 0.15000000596046448,
+                "roughness": 0.5,
+                "type": "Fabric_Matte"
+              },
+              "materialSide": {
+                "baseColor": [
+                  1,
+                  1,
+                  1
+                ],
+                "baseColorName": "FFFFFF",
+                "iFileType": 0,
+                "id": 1188,
+                "metalness": 0,
+                "opacity": 1,
+                "reflectionIntensity": 0.15000000596046448,
+                "roughness": 0.5,
+                "type": "Fabric_Matte"
+              },
+              "thumbnail": "fabric_4294966109_styleChip_4294966107.png"
+            }
+          ]
+        },
+        "name": "MCP_Test_Fabric"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-818fba25420554f7500e7ee58cbd04ba",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "53b4230c09b8f8d825f95d05cfbf428916b169719e91c04ebe8f68b09de5d09a",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-818fba25420554f7500e7ee58cbd04ba",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244029.105783,
+      "operation_id": "mcp-live-baseline-001-s6",
+      "result": {
+        "colorway_scope": "current",
+        "fabric_index": 0,
+        "pattern_index": 0
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-818fba25420554f7500e7ee58cbd04ba",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "41358e0e73623a36065d6271aaae8f2748c419e4c1905b78d03af4edf5d65d02",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-818fba25420554f7500e7ee58cbd04ba",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244029.219721,
+      "operation_id": "mcp-live-baseline-001-s7",
+      "result": {
+        "colorway_scope": "current",
+        "fabric_index": 0,
+        "pattern_index": 1
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-9c5302f7d4d52b19aa88d9d6f54ca03a",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 1
+      },
+      "arguments_hash": "0355a7079dc6ec613eaeef9fd208f2c6db808244a6031b8fa11aa880f809a6c9",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-818fba25420554f7500e7ee58cbd04ba",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791244029.6412082,
+      "operation_id": "mcp-live-baseline-001-s8",
+      "result": {
+        "group_index": 0,
+        "line_a": 0,
+        "line_b": 0,
+        "line_lengths_mm": [
+          200,
+          200
+        ],
+        "pattern_a": 0,
+        "pattern_b": 1
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_group_count_increment",
+          "native_group_membership_both_patterns"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-b1b4b3c7ab3abedac48b777788c51375",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 2
+      },
+      "arguments_hash": "c83a919ddc1d143f144ebe69b68c2cdc1fee18a7a5164df6dc78ebd38051ee4b",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-9c5302f7d4d52b19aa88d9d6f54ca03a",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 1
+      },
+      "completed_at": 1791244029.882142,
+      "operation_id": "mcp-live-baseline-001-s9",
+      "result": {
+        "group_index": 1,
+        "line_a": 1,
+        "line_b": 1,
+        "line_lengths_mm": [
+          250,
+          250
+        ],
+        "pattern_a": 0,
+        "pattern_b": 1
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_group_count_increment",
+          "native_group_membership_both_patterns"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-d79b29da654495f130f20386176f5ea2",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 3
+      },
+      "arguments_hash": "986743766c0c3b51f74460d31b949080ff609bc48d984c6fe6eb1439745ba906",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-b1b4b3c7ab3abedac48b777788c51375",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 2
+      },
+      "completed_at": 1791244030.048932,
+      "operation_id": "mcp-live-baseline-001-s10",
+      "result": {
+        "group_index": 2,
+        "line_a": 3,
+        "line_b": 3,
+        "line_lengths_mm": [
+          250,
+          250
+        ],
+        "pattern_a": 0,
+        "pattern_b": 1
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_group_count_increment",
+          "native_group_membership_both_patterns"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-d79b29da654495f130f20386176f5ea2",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 3
+      },
+      "arguments_hash": "48f36582dc3e97567bd9aad2954aa9b15aebcc4bc14efd45e8806718ef5a4c02",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-d79b29da654495f130f20386176f5ea2",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 3
+      },
+      "completed_at": 1791244031.0635579,
+      "operation_id": "mcp-live-baseline-001-s11",
+      "result": {
+        "cancellation": "between_native_calls_only",
+        "completed_steps": 5,
+        "convergence_verified": false,
+        "requested_steps": 5
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_simulate_returned_true_per_step"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-842c8ad83ef47a5db9c58a0f",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-2bb64f4cee7b795eb70ec6d2587d1639",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "project_name": "mcp-sewn-panels",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.zprj",
+        "sewing_count": 3
+      },
+      "arguments_hash": "7971decaef6193a35f7fa634dabc76de9d96fd8aaaea3f37d56c343f6239a466",
+      "before": {
+        "document_id": "doc-730115b5b01ad059ffc558dc",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-d79b29da654495f130f20386176f5ea2",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "project_name": "mcp-panels-before",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj",
+        "sewing_count": 3
+      },
+      "completed_at": 1791244031.37488,
+      "operation_id": "mcp-live-baseline-001-s12",
+      "result": {
+        "archive_verified": true,
+        "artifact": {
+          "bytes": 232999,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.zprj",
+          "sha256": "a43cd8850d7198431d14b8f8dad0afec385897c49089b4c0d78e7ed02888bb5d"
+        },
+        "atomic_project_write": false,
+        "current_document_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.zprj",
+        "format": "zprj",
+        "native_api": "ExportZPrj",
+        "reopen_verified": false,
+        "side_effect": "Native ExportZPrj changes the current document path (Save As). Further manual Save may update this file."
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_returned_expected_path",
+          "zprj_zip_crc",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-842c8ad83ef47a5db9c58a0f",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-2bb64f4cee7b795eb70ec6d2587d1639",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "project_name": "mcp-sewn-panels",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.zprj",
+        "sewing_count": 3
+      },
+      "arguments_hash": "85fd6c1faee8d4e8cad90e4525ee61f1d41a80ca9fd852ffca6ffea4f3ae5deb",
+      "before": {
+        "document_id": "doc-842c8ad83ef47a5db9c58a0f",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+            "name": "MCP_Test_Fabric"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "observation_id": "obs-2bb64f4cee7b795eb70ec6d2587d1639",
+        "observation_scope": "2D pattern geometry, selected properties, fabric information and sewing membership; not complete 3D simulation state",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "de1ab803eaa7702041931d9e3f47fbc3e4f1bf5b14c694a854ad83827ead0b23",
+            "index": 0,
+            "name": "mcp_pouch_front",
+            "native_uuid": "3f48213e-4f70-4461-9e4f-e2f17ab8c059",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "250.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "e5e8183294e812044727aeaa88de7f7ad4c32a00e870255e65c8989f6af42293",
+            "index": 1,
+            "name": "mcp_pouch_back",
+            "native_uuid": "7e590d5b-1d99-401b-864c-20fa4b83eb59",
+            "particle_distance_mm": 15,
+            "sewing_groups": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "project_name": "mcp-sewn-panels",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.zprj",
+        "sewing_count": 3
+      },
+      "completed_at": 1791244031.494903,
+      "operation_id": "mcp-live-baseline-001-s13",
+      "result": {
+        "artifacts": [
+          {
+            "bytes": 221,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.mtl",
+            "sha256": "d5b24185604c71b9e378561706209b490b1ff2ad59a49c652e9facced136d804"
+          },
+          {
+            "bytes": 140514,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.obj",
+            "sha256": "52e1059567ac7689640437cb4c422c0f7be25234fa27258f29484335399efb39"
+          }
+        ],
+        "faces": 1636,
+        "scale": 1,
+        "units": "native_obj_export_scale; independent unit audit required",
+        "vertices": 882
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_outputs_within_staging",
+          "obj_finite_vertices_and_nonempty_faces",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "command_kinds": [
+    "document.save",
+    "pattern.create",
+    "pattern.set",
+    "pattern.set",
+    "fabric.set",
+    "fabric.assign",
+    "fabric.assign",
+    "sewing.create",
+    "sewing.create",
+    "sewing.create",
+    "simulation.step",
+    "document.save",
+    "export.obj"
+  ],
+  "step_count": 13
+}

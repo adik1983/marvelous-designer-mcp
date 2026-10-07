@@ -1,0 +1,86 @@
+{
+  "operation_id": "tshirt-219b-01-avatar",
+  "arguments_hash": "49067004144a9d4ca32671074ea13e5a0eb3b4bc7ff1152e7d524718465ae334",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-82aa0b8db181d701d6399e6e47004342",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-909860365dad6a884196e743",
+  "requested_observation": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+  "status": "succeeded",
+  "created_at": 1791303820856,
+  "updated_at": 1791303821720,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "49067004144a9d4ca32671074ea13e5a0eb3b4bc7ff1152e7d524718465ae334",
+      "completed_at": 1791303821.60658,
+      "operation_id": "tshirt-219b-01-avatar",
+      "result": {
+        "append": true,
+        "avatars": [
+          {
+            "index": 0,
+            "name": "",
+            "properties": {
+              "DivideMesh": "0",
+              "KineticFriction": "0.050000",
+              "SkinOffsetMM": "3.000000",
+              "SoftBodySimulation": "0",
+              "StaticFriction": "0.800000"
+            },
+            "soft_body_stiffness": 8000,
+            "subdivision_level": 1,
+            "visible": true
+          }
+        ],
+        "pose_and_geometry_verified": false,
+        "recovery": {
+          "bytes": 9309,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+          "sha256": "af9066e0745127df35b197c596aa6647d398eb28b586bfafce48b97c789b9b2b"
+        },
+        "scope": "native count/name/property readback; AVT append and position behavior require host acceptance",
+        "source_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/FV2.1_Mannequin.avt",
+        "source_sha256": "a2f72a22066e588755ff9d3150dbb1f9d4494140f802afb2370f3baa146828f0"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "recovery_archive_saved",
+          "native_avatar_import_returned_true",
+          "native_avatar_count_and_properties"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-82aa0b8db181d701d6399e6e47004342",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303820921,
+  "command_kinds": [
+    "avatar.import"
+  ],
+  "step_count": 1
+}

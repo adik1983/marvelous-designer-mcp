@@ -1,0 +1,149 @@
+{
+  "operation_id": "coverage-core-2-00-new-scene",
+  "arguments_hash": "33f4752283fff1389d6351adc693353b761a1578cdd54b9caf416562a0abfa19",
+  "document_id": "doc-909860365dad6a884196e743",
+  "expected_observation": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-0fb4a931148090cd319bf153",
+  "requested_observation": "obs-00db466d6cb92d5da42a2b4b13918c32",
+  "status": "succeeded",
+  "created_at": 1791309344230,
+  "updated_at": 1791309344987,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "33f4752283fff1389d6351adc693353b761a1578cdd54b9caf416562a0abfa19",
+      "completed_at": 1791309344.903415,
+      "operation_id": "coverage-core-2-00-new-scene",
+      "result": {
+        "content_roundtrip_verified": false,
+        "core_snapshot_verified": false,
+        "native_scene_unavailable_sections": [],
+        "native_scene_verified_sections": [],
+        "recovery": {
+          "bytes": 3923360,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before.zprj",
+          "sha256": "235267dc9b1fb45c04f7d66092288f5914ce9a76c602947f466be397305639af"
+        },
+        "snapshot_comparison": null,
+        "source_current_path_verified": true,
+        "source_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "source_sha256": "b63bb1467b127d1273a5b7ec5357daa8b35c07fa300e48a23440e6f11ebe7701",
+        "state": {
+          "current_colorway_fabric_count": 0,
+          "document_id": "doc-909860365dad6a884196e743",
+          "fabric_count": 1,
+          "fabric_index_scope": "global_object_browser",
+          "fabrics": [
+            {
+              "index": 0,
+              "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+              "name": "FABRIC 1"
+            }
+          ],
+          "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+          "native_scene": {
+            "arrangement": {
+              "available": true,
+              "data": []
+            },
+            "avatars": {
+              "available": true,
+              "data": []
+            },
+            "cloth_positions": {
+              "available": true,
+              "bounds_native": null,
+              "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+              "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "vertex_count": 0
+            },
+            "fabric_textures": {
+              "available": true,
+              "content_complete": true,
+              "data": [
+                {
+                  "colorway_scope": "current",
+                  "index": 0,
+                  "maps": {
+                    "base_color": {
+                      "assigned": false,
+                      "content_available": true
+                    },
+                    "displacement": {
+                      "assigned": false,
+                      "content_available": true
+                    },
+                    "metalness": {
+                      "assigned": false,
+                      "content_available": true
+                    },
+                    "normal": {
+                      "assigned": false,
+                      "content_available": true
+                    },
+                    "opacity": {
+                      "assigned": false,
+                      "content_available": true
+                    },
+                    "roughness": {
+                      "assigned": false,
+                      "content_available": true
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+          "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+          "pattern_count": 0,
+          "patterns": [],
+          "project_name": "empty-project",
+          "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+          "sewing_count": 0
+        },
+        "verified_fabric_index_scope": null
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "input_zprj_archive",
+          "recovery_archive_saved",
+          "native_import_returned_true",
+          "native_current_project_path",
+          "native_scene_readback"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-0fb4a931148090cd319bf153",
+        "observation_id": "obs-00db466d6cb92d5da42a2b4b13918c32",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-1/recovery-before-avatar.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-909860365dad6a884196e743",
+        "observation_id": "obs-90bf9189992a6a9f8da763fa3b07ef43",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns": []
+      }
+    }
+  ],
+  "dispatched_at": 1791309344291,
+  "command_kinds": [
+    "document.open"
+  ],
+  "step_count": 1
+}

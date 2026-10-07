@@ -1,0 +1,1849 @@
+{
+ "uiVersion": 100,
+ "qsPatternTrimType": "None",
+ "qsName": "FABRIC",
+ "fabricContent": "None",
+ "qsTrimType": "None",
+ "qsAPIMetaDataUTF8": "{}",
+ "bIsNewColorway": true,
+ "uiFabricVersion": 100,
+ "uiPhysicalType": 0,
+ "qsItemNo": "None",
+ "qsOwnerUTF8": "None",
+ "qsTrimTypeUTF8": "None",
+ "mapCostInfo": {
+  "enMVCostElementType": 1,
+  "fMVCostSingleUnitQuantity": 914.40002,
+  "enMVCostQuantityUnitActive": 4,
+  "enMVCostCurrencyUnit": 148,
+  "enMVCostQuantityUnit": 0,
+  "enMVCostQuantityUnitToDisplay": 0,
+  "fMVCostSingleUnitCost": 1.0,
+  "fMVCostSingleUnitQuantityBase": 914.40002
+ },
+ "qsItemNoUTF8": "None",
+ "fProductionWarpPercent": 0.0,
+ "mapPhysical": {
+  "fLeftShearK_v2": 10000.0,
+  "listNonlinearLeftShearK": [],
+  "fBucklingStiffnessV": 0.0,
+  "mapStrainRangeProperty": {
+   "maxForceList": [
+    15.0,
+    15.0,
+    15.0,
+    15.0
+   ],
+   "maxStrainList": [
+    120.0,
+    120.0,
+    120.0,
+    120.0
+   ],
+   "bBlockedUpdateStrainRange": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "fSvK": 100000.0,
+  "fBLeftShearK_v2": 471.23892,
+  "fHK": 5000.0,
+  "fBuLR": 0.0,
+  "fDensity": 0.00030000001,
+  "enActivatePPType": 0,
+  "fBuK": 100.0,
+  "qsPhysicalPropertyNameUTF8": "Default",
+  "fRightShearK_v2": 10000.0,
+  "fexpRightShearK": 0.1,
+  "qsSoftwareVersionUTF8": "Unknown",
+  "fLeftShearK": 5000.0,
+  "listNonlinearSuK": [],
+  "qsPhysicalPropertyName": "Default",
+  "listNonlinearSvK": [],
+  "enFabricType": 0,
+  "fSuK": 100000.0,
+  "listNonlinearHK": [],
+  "qsMLModelVersion": "Unknown",
+  "qsMLModelVersionUTF8": "Unknown",
+  "fBRightShearK_v2": 471.23892,
+  "fexpSvK": 0.1,
+  "fBvLR": 0.0,
+  "fexpLeftShearK": 0.1,
+  "fBvK": 600.0,
+  "fFriction": 0.029999999,
+  "qsSoftwareVersion": "Unknown",
+  "fBhK": 150.0,
+  "bFromDefault": true,
+  "fexpSuK": 0.1,
+  "fBLeftShearK": 150.0,
+  "fIDS": 9.9999997e-05,
+  "fBvK_v2": 1884.9557,
+  "fBuK_v2": 314.15927,
+  "bEband": false,
+  "fBhLR": 0.0,
+  "fBucklingStiffnessH": 0.0,
+  "fBLeftShearLR": 0.0,
+  "bUseExpApproximation": false,
+  "fBucklingStiffnessU": 0.0,
+  "fBucklingStiffnessLeftShear": 0.0,
+  "fThickness": 0.5
+ },
+ "qsOwner": "None",
+ "fHeight": 10000.0,
+ "uiID": 0,
+ "qsNameUTF8": "FABRIC",
+ "bUseFrontColorOnBack": false,
+ "qsFabricNameUTF8": "FABRIC",
+ "qsFabricName": "FABRIC",
+ "fabricType": "None",
+ "fabricTypeUTF8": "None",
+ "qsPatternTrimTypeUTF8": "None",
+ "listMarkerColorwayLength": [
+  []
+ ],
+ "qsSupplierNameUTF8": "None",
+ "fabricContentUTF8": "None",
+ "qsSupplierName": "None",
+ "listFabricFileInfo": [
+  {
+   "qsUserId": "",
+   "qsUserIdUTF8": "",
+   "qsPPVersionUTF8": "V1 (Unknown)",
+   "qsClientVersionUTF8": "2026.1.219.58919",
+   "qsOwner": "None",
+   "qsSupplierUTF8": "None",
+   "qsDateUTF8": "",
+   "qsClientVersion": "2026.1.219.58919",
+   "qsPPDataStateUTF8": "Unknown",
+   "qsPPCreatedBy": "Default Fabric",
+   "qsTime": "",
+   "qsOwnerUTF8": "None",
+   "qsPPVersion": "V1 (Unknown)",
+   "qsTimeUTF8": "",
+   "qsPPDataState": "Unknown",
+   "qsDate": "",
+   "qsSupplier": "None",
+   "qsPPCreatedByUTF8": "Default Fabric"
+  }
+ ],
+ "bIsBackFaceMaterial": false,
+ "mapMaterial2D": {
+  "listFaceMaterial": [
+   {
+    "iVersion": 1,
+    "enYKKMetalPresetType": 5,
+    "v4Ambient": [
+     0.25713187,
+     0.25713187,
+     0.25713187,
+     1.0
+    ],
+    "fSSSRadius2": 0.0,
+    "mapDiffuseColor": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      0.81960785,
+      0.81960785,
+      0.81960785,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "v4Specular": [
+     0.075000003,
+     0.075000003,
+     0.075000003,
+     1.0
+    ],
+    "iMaterialType_v2": 0,
+    "fDisplacementEdgeLength": 4.0,
+    "mapEmissionColor": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "mapIridescenceColor2": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fIridescenceRoughness": 0.0,
+    "fReflectionIntensity": 0.15000001,
+    "iFileType": 0,
+    "fFurGravityVectorZ": 0.0,
+    "fFurSoftness": 0.0,
+    "mapSSSColor2": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fSSSWeight2": 0.0,
+    "fAbbe": 25.0,
+    "mapSSSColor1": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fFurMelanin": 0.0,
+    "fFurGravityVectorX": 0.0,
+    "bMetal": false,
+    "iFurType": 9,
+    "iShadowGray": 0,
+    "fMetalness": 0.0,
+    "v4Diffuse": [
+     0.81960785,
+     0.81960785,
+     0.81960785,
+     1.0
+    ],
+    "fFurDensity": 0.0,
+    "qsFurClusterInputXml": "",
+    "fEnvironmentLightIntensity": 1.0,
+    "fFurCurlRadiusVar": 0.0,
+    "fFurThickness": 0.0,
+    "iRoughnessUIType": 0,
+    "fFurGlossinessBoost": 0.0,
+    "flakesSaturationVar": 0.0,
+    "fBumpMode": 1.0,
+    "bUseFurCompensateEnergy": true,
+    "enCLOMetalPresetType": 1,
+    "mapElement": {
+     "qsNameUTF8": "FABRIC 1_FRONT_5498418",
+     "qsTrimTypeUTF8": "None",
+     "qsPatternTrimType": "None",
+     "bVisible": true,
+     "qsItemNo": "None",
+     "qsItemNoUTF8": "None",
+     "uiID": 5498419,
+     "bEditable": true,
+     "qsPatternTrimTypeUTF8": "None",
+     "qsTrimType": "None",
+     "qsName": "FABRIC 1_FRONT_5498418"
+    },
+    "fFrontColorMult": 1.0,
+    "mapFurTipColor": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fSideColorMult": 1.0,
+    "fRefractionIntensity": 0.0,
+    "fShininess": 28.763239,
+    "fFurGravityVectorY": -1.0,
+    "fFurCurlAngle": 0.0,
+    "fIOR": 1.5,
+    "fFurGravityVar": 0.0,
+    "fFogColorMult": 1.0,
+    "fFurGlossiness": 0.0,
+    "fDisplacementAmount": 0.0,
+    "mapFurStrand": {
+     "bIsFur": false,
+     "version": 1,
+     "seed": 0
+    },
+    "mapIridescenceColor5": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fCameraLightIntensity": 0.0,
+    "fFlakesNum": 0.0,
+    "fFurLength": 0.0,
+    "fFurBend": 0.0,
+    "bFixedAspectRatio": false,
+    "v3BaseColor": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "fFresnelIOR": 1.5,
+    "mapToon": {
+     "strSpecVersion": "",
+     "mapMatcapColor": {
+      "qsName": "",
+      "qsPLMIdUTF8": "",
+      "qsNameUTF8": "",
+      "v4Color": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "qsPLMId": ""
+     },
+     "mapToonShadeColor": {
+      "qsName": "",
+      "qsPLMIdUTF8": "",
+      "qsNameUTF8": "",
+      "v4Color": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "qsPLMId": ""
+     },
+     "nRenderQueueOffsetNum": 0,
+     "mapRimAdditive": {
+      "qsName": "",
+      "qsPLMIdUTF8": "",
+      "qsNameUTF8": "",
+      "v4Color": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "qsPLMId": ""
+     },
+     "fUVRotateSpeed": 0.0,
+     "fShadingShift": 0.0,
+     "strSpecVersionUTF8": "",
+     "enWidthMode": 0,
+     "mapWidthColor": {
+      "qsName": "",
+      "qsPLMIdUTF8": "",
+      "qsNameUTF8": "",
+      "v4Color": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "qsPLMId": ""
+     },
+     "fRimLightingMix": 0.0,
+     "fWidth": 0.0,
+     "fShadingToony": 1.0,
+     "fColorLightingMix": 0.0,
+     "fLightColorAttenuation": 0.89999998,
+     "fUVScrollSpeedX": 0.0,
+     "fRimFresnelPower": 0.0,
+     "fRimLift": 0.0,
+     "fUVScrollSpeedY": 0.0,
+     "bTransparentWithZWrite": false
+    },
+    "fFurTaper": 0.0,
+    "fZero": 0.0,
+    "fDisplacementShift": 0.0,
+    "iMaterialType": 0,
+    "fFurGravity": 10.0,
+    "fFurLengthVar": 0.0,
+    "fFurThicknessVar": 0.0,
+    "listTexture": [],
+    "mapIridescenceColor4": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fFurPheoMelanin": 0.0,
+    "enMaterialFaceType": 0,
+    "mapIridescenceColor3": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "v4BlendColor": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "bUseFurGradationColor": false,
+    "bUseFurInterpolationColor": true,
+    "fSSSRadius1": 0.0,
+    "qsFurClusterInputXmlUTF8": "",
+    "fFurMidPos": 0.33000001,
+    "fFurTipPos": 0.66000003,
+    "fBaseColorMult": 1.0,
+    "v4Emission": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "fGlossiness": 0.5,
+    "fSSSMix": 0.0,
+    "listFurClusterInputTextures": [],
+    "fFurDirectionVar": 0.0,
+    "bUseMetalnessRoughnessPBR": true,
+    "mapAmbientColor": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      0.25713187,
+      0.25713187,
+      0.25713187,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fSSSDensityScale": 0.0,
+    "fSSSWeight1": 0.0,
+    "fFurKnots": 0.0,
+    "fSSSWeight3": 0.0,
+    "fSSSRadius3": 0.0,
+    "mapDenim": {
+     "enWashType": 0,
+     "iMapIntensity": 150,
+     "mapDenimBaseColor": {
+      "qsName": "",
+      "qsPLMIdUTF8": "",
+      "qsNameUTF8": "",
+      "v4Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "qsPLMId": ""
+     },
+     "enBlendMode": 9,
+     "iShadowGray": 543779898,
+     "iSeamAbrasion": 10,
+     "iCycleDuration": 25,
+     "enPaintState": 540946210,
+     "iBlur": 5,
+     "iShadowIntensity": 1717858876
+    },
+    "fIridescenceHueShift": 0.0,
+    "iMaterialFileType": 0,
+    "uiBlendFuncDst": 771,
+    "mapIridescenceColor1": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "iShadowIntensity": 0,
+    "fIridescenceWeight": 0.0,
+    "uiBlendFuncSrc": 770,
+    "mapFlakesColor": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "enYKKButtonMetalPresetType": 0,
+    "mapBaseColor": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fDiffuseIntensity": 0.81960785,
+    "fAmbientIntensity": 0.25713187,
+    "knitwearMap": {
+     "iKnitwearModelType": 0,
+     "seamMeshLength": 5.0,
+     "baseXCurvatureRad": 1.0471976,
+     "graph": {
+      "p0": [
+       7.8046491e+31,
+       7.2059532e+31,
+       0.058211718
+      ],
+      "p1": [
+       4.5435597e+30,
+       1.6931347e+22,
+       7.7049552e+31
+      ],
+      "positions": ""
+     },
+     "plyMelangeSeed": 0,
+     "bIsKnitwear": false,
+     "yarnIrregularityScale": 0.5,
+     "bLinkGrainlineToKnitDirection": true,
+     "plyNum": 4.0,
+     "plyLength": 6.0,
+     "offsetYInMM": 0.0,
+     "bUseYarnPilling": false,
+     "plyMelangeFactor": 1.0,
+     "yarnRadius": 1.0,
+     "userFabricThickness": 0.0,
+     "yarnPillingLength": 20.0,
+     "plyHeight": 0.40000001,
+     "baseYCurvatureRad": -1.5009831,
+     "bIsGenerateSeamMesh": true,
+     "seamMeshResolution": 4,
+     "flatteningBaseStiff": 9.9999997e-05,
+     "plyTwist": 1.0,
+     "yarnPillingThickness": 2.0,
+     "seamMeshCurvature": 0.5,
+     "bUsePlyMelangeRandomization": true,
+     "needleGauge": 2.54,
+     "yarnIrregularityFrequency": 0.5,
+     "directionInDegree": 0.0,
+     "userCPI": 0.0,
+     "userWPI": 0.0,
+     "bApplyUserScale": false,
+     "gauge": 4.2756295,
+     "offsetXInMM": 0.0,
+     "bUseYarnIrregularity": false,
+     "version": 3,
+     "yarnPillingFrequency": 0.2,
+     "listPlys": [
+      {
+       "mapPlyColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "qsPLMId": ""
+       }
+      },
+      {
+       "mapPlyColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "qsPLMId": ""
+       }
+      },
+      {
+       "mapPlyColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "qsPLMId": ""
+       }
+      },
+      {
+       "mapPlyColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "qsPLMId": ""
+       }
+      },
+      {
+       "mapPlyColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "qsPLMId": ""
+       }
+      },
+      {
+       "mapPlyColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "qsPLMId": ""
+       }
+      }
+     ]
+    },
+    "enOpaqueMode": 0,
+    "bDisplacementKeepContinuity": false,
+    "fFurCurlRadius": 0.0,
+    "enOpaqueMode_v2": 0,
+    "fDesaturated": 0.0,
+    "fAlphaCutoff": 0.5,
+    "iNormalIntensityInPercentage": 0,
+    "mapFurMidColor": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "mapSSSColor3": {
+     "qsName": "",
+     "qsPLMIdUTF8": "",
+     "qsNameUTF8": "",
+     "v4Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "qsPLMId": ""
+    },
+    "fDisplacementWaterLevel": 0.0,
+    "enMappingType": 0,
+    "mapPrintType": {
+     "enPrintType": 0,
+     "bUseSameNormalWithParent": false,
+     "bUseSameRelfectionWithParent": false,
+     "bUseSameDisplacementWithParent": false,
+     "bUseSameOpacityWithParent": false
+    }
+   }
+  ]
+ },
+ "mapColorwayInfo": {
+  "uiCurrentCoordinationIndex": 0,
+  "listColorwayInfo": [
+   {
+    "listMaterial2D": [
+     {
+      "listFaceMaterial": [
+       {
+        "iVersion": 1,
+        "enYKKMetalPresetType": 5,
+        "v4Ambient": [
+         0.25713187,
+         0.25713187,
+         0.25713187,
+         1.0
+        ],
+        "fSSSRadius2": 0.0,
+        "mapDiffuseColor": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          0.81960785,
+          0.81960785,
+          0.81960785,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "v4Specular": [
+         0.075000003,
+         0.075000003,
+         0.075000003,
+         1.0
+        ],
+        "iMaterialType_v2": 0,
+        "fDisplacementEdgeLength": 4.0,
+        "mapEmissionColor": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "mapIridescenceColor2": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fIridescenceRoughness": 0.0,
+        "fReflectionIntensity": 0.15000001,
+        "iFileType": 0,
+        "fFurGravityVectorZ": 0.0,
+        "fFurSoftness": 0.0,
+        "mapSSSColor2": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fSSSWeight2": 0.0,
+        "fAbbe": 25.0,
+        "mapSSSColor1": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fFurMelanin": 0.0,
+        "fFurGravityVectorX": 0.0,
+        "bMetal": false,
+        "iFurType": 9,
+        "iShadowGray": 0,
+        "fMetalness": 0.0,
+        "v4Diffuse": [
+         0.81960785,
+         0.81960785,
+         0.81960785,
+         1.0
+        ],
+        "fFurDensity": 0.0,
+        "qsFurClusterInputXml": "",
+        "fEnvironmentLightIntensity": 1.0,
+        "fFurCurlRadiusVar": 0.0,
+        "fFurThickness": 0.0,
+        "iRoughnessUIType": 0,
+        "fFurGlossinessBoost": 0.0,
+        "flakesSaturationVar": 0.0,
+        "fBumpMode": 1.0,
+        "bUseFurCompensateEnergy": true,
+        "enCLOMetalPresetType": 1,
+        "mapElement": {
+         "qsNameUTF8": "FABRIC 1_FRONT_5498418",
+         "qsTrimTypeUTF8": "None",
+         "qsPatternTrimType": "None",
+         "bVisible": true,
+         "qsItemNo": "None",
+         "qsItemNoUTF8": "None",
+         "uiID": 5498419,
+         "bEditable": true,
+         "qsPatternTrimTypeUTF8": "None",
+         "qsTrimType": "None",
+         "qsName": "FABRIC 1_FRONT_5498418"
+        },
+        "fFrontColorMult": 1.0,
+        "mapFurTipColor": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fSideColorMult": 1.0,
+        "fRefractionIntensity": 0.0,
+        "fShininess": 28.763239,
+        "fFurGravityVectorY": -1.0,
+        "fFurCurlAngle": 0.0,
+        "fIOR": 1.5,
+        "fFurGravityVar": 0.0,
+        "fFogColorMult": 1.0,
+        "fFurGlossiness": 0.0,
+        "fDisplacementAmount": 0.0,
+        "mapFurStrand": {
+         "bIsFur": false,
+         "version": 1,
+         "seed": 0
+        },
+        "mapIridescenceColor5": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fCameraLightIntensity": 0.0,
+        "fFlakesNum": 0.0,
+        "fFurLength": 0.0,
+        "fFurBend": 0.0,
+        "bFixedAspectRatio": false,
+        "v3BaseColor": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fFresnelIOR": 1.5,
+        "mapToon": {
+         "strSpecVersion": "",
+         "mapMatcapColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           0.0,
+           0.0,
+           0.0,
+           0.0
+          ],
+          "qsPLMId": ""
+         },
+         "mapToonShadeColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           0.0,
+           0.0,
+           0.0,
+           0.0
+          ],
+          "qsPLMId": ""
+         },
+         "nRenderQueueOffsetNum": 0,
+         "mapRimAdditive": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           0.0,
+           0.0,
+           0.0,
+           0.0
+          ],
+          "qsPLMId": ""
+         },
+         "fUVRotateSpeed": 0.0,
+         "fShadingShift": 0.0,
+         "strSpecVersionUTF8": "",
+         "enWidthMode": 0,
+         "mapWidthColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           0.0,
+           0.0,
+           0.0,
+           0.0
+          ],
+          "qsPLMId": ""
+         },
+         "fRimLightingMix": 0.0,
+         "fWidth": 0.0,
+         "fShadingToony": 1.0,
+         "fColorLightingMix": 0.0,
+         "fLightColorAttenuation": 0.89999998,
+         "fUVScrollSpeedX": 0.0,
+         "fRimFresnelPower": 0.0,
+         "fRimLift": 0.0,
+         "fUVScrollSpeedY": 0.0,
+         "bTransparentWithZWrite": false
+        },
+        "fFurTaper": 0.0,
+        "fZero": 0.0,
+        "fDisplacementShift": 0.0,
+        "iMaterialType": 0,
+        "fFurGravity": 10.0,
+        "fFurLengthVar": 0.0,
+        "fFurThicknessVar": 0.0,
+        "listTexture": [],
+        "mapIridescenceColor4": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fFurPheoMelanin": 0.0,
+        "enMaterialFaceType": 0,
+        "mapIridescenceColor3": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "v4BlendColor": [
+         0.0,
+         0.0,
+         0.0,
+         1.0
+        ],
+        "bUseFurGradationColor": false,
+        "bUseFurInterpolationColor": true,
+        "fSSSRadius1": 0.0,
+        "qsFurClusterInputXmlUTF8": "",
+        "fFurMidPos": 0.33000001,
+        "fFurTipPos": 0.66000003,
+        "fBaseColorMult": 1.0,
+        "v4Emission": [
+         0.0,
+         0.0,
+         0.0,
+         1.0
+        ],
+        "fGlossiness": 0.5,
+        "fSSSMix": 0.0,
+        "listFurClusterInputTextures": [],
+        "fFurDirectionVar": 0.0,
+        "bUseMetalnessRoughnessPBR": true,
+        "mapAmbientColor": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          0.25713187,
+          0.25713187,
+          0.25713187,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fSSSDensityScale": 0.0,
+        "fSSSWeight1": 0.0,
+        "fFurKnots": 0.0,
+        "fSSSWeight3": 0.0,
+        "fSSSRadius3": 0.0,
+        "mapDenim": {
+         "enWashType": 0,
+         "iMapIntensity": 150,
+         "mapDenimBaseColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           1.0,
+           1.0,
+           1.0,
+           1.0
+          ],
+          "qsPLMId": ""
+         },
+         "enBlendMode": 9,
+         "iShadowGray": 543779898,
+         "iSeamAbrasion": 10,
+         "iCycleDuration": 25,
+         "enPaintState": 540946210,
+         "iBlur": 5,
+         "iShadowIntensity": 1717858876
+        },
+        "fIridescenceHueShift": 0.0,
+        "iMaterialFileType": 0,
+        "uiBlendFuncDst": 771,
+        "mapIridescenceColor1": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "iShadowIntensity": 0,
+        "fIridescenceWeight": 0.0,
+        "uiBlendFuncSrc": 770,
+        "mapFlakesColor": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "enYKKButtonMetalPresetType": 0,
+        "mapBaseColor": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fDiffuseIntensity": 0.81960785,
+        "fAmbientIntensity": 0.25713187,
+        "knitwearMap": {
+         "iKnitwearModelType": 0,
+         "seamMeshLength": 5.0,
+         "baseXCurvatureRad": 1.0471976,
+         "graph": {
+          "p0": [
+           7.8046491e+31,
+           7.2059532e+31,
+           0.058211718
+          ],
+          "p1": [
+           4.5435597e+30,
+           1.6931347e+22,
+           7.7049552e+31
+          ],
+          "positions": ""
+         },
+         "plyMelangeSeed": 0,
+         "bIsKnitwear": false,
+         "yarnIrregularityScale": 0.5,
+         "bLinkGrainlineToKnitDirection": true,
+         "plyNum": 4.0,
+         "plyLength": 6.0,
+         "offsetYInMM": 0.0,
+         "bUseYarnPilling": false,
+         "plyMelangeFactor": 1.0,
+         "yarnRadius": 1.0,
+         "userFabricThickness": 0.0,
+         "yarnPillingLength": 20.0,
+         "plyHeight": 0.40000001,
+         "baseYCurvatureRad": -1.5009831,
+         "bIsGenerateSeamMesh": true,
+         "seamMeshResolution": 4,
+         "flatteningBaseStiff": 9.9999997e-05,
+         "plyTwist": 1.0,
+         "yarnPillingThickness": 2.0,
+         "seamMeshCurvature": 0.5,
+         "bUsePlyMelangeRandomization": true,
+         "needleGauge": 2.54,
+         "yarnIrregularityFrequency": 0.5,
+         "directionInDegree": 0.0,
+         "userCPI": 0.0,
+         "userWPI": 0.0,
+         "bApplyUserScale": false,
+         "gauge": 4.2756295,
+         "offsetXInMM": 0.0,
+         "bUseYarnIrregularity": false,
+         "version": 3,
+         "yarnPillingFrequency": 0.2,
+         "listPlys": [
+          {
+           "mapPlyColor": {
+            "qsName": "",
+            "qsPLMIdUTF8": "",
+            "qsNameUTF8": "",
+            "v4Color": [
+             1.0,
+             1.0,
+             1.0,
+             1.0
+            ],
+            "qsPLMId": ""
+           }
+          },
+          {
+           "mapPlyColor": {
+            "qsName": "",
+            "qsPLMIdUTF8": "",
+            "qsNameUTF8": "",
+            "v4Color": [
+             1.0,
+             1.0,
+             1.0,
+             1.0
+            ],
+            "qsPLMId": ""
+           }
+          },
+          {
+           "mapPlyColor": {
+            "qsName": "",
+            "qsPLMIdUTF8": "",
+            "qsNameUTF8": "",
+            "v4Color": [
+             1.0,
+             1.0,
+             1.0,
+             1.0
+            ],
+            "qsPLMId": ""
+           }
+          },
+          {
+           "mapPlyColor": {
+            "qsName": "",
+            "qsPLMIdUTF8": "",
+            "qsNameUTF8": "",
+            "v4Color": [
+             1.0,
+             1.0,
+             1.0,
+             1.0
+            ],
+            "qsPLMId": ""
+           }
+          },
+          {
+           "mapPlyColor": {
+            "qsName": "",
+            "qsPLMIdUTF8": "",
+            "qsNameUTF8": "",
+            "v4Color": [
+             1.0,
+             1.0,
+             1.0,
+             1.0
+            ],
+            "qsPLMId": ""
+           }
+          },
+          {
+           "mapPlyColor": {
+            "qsName": "",
+            "qsPLMIdUTF8": "",
+            "qsNameUTF8": "",
+            "v4Color": [
+             1.0,
+             1.0,
+             1.0,
+             1.0
+            ],
+            "qsPLMId": ""
+           }
+          }
+         ]
+        },
+        "enOpaqueMode": 0,
+        "bDisplacementKeepContinuity": false,
+        "fFurCurlRadius": 0.0,
+        "enOpaqueMode_v2": 0,
+        "fDesaturated": 0.0,
+        "fAlphaCutoff": 0.5,
+        "iNormalIntensityInPercentage": 0,
+        "mapFurMidColor": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "mapSSSColor3": {
+         "qsName": "",
+         "qsPLMIdUTF8": "",
+         "qsNameUTF8": "",
+         "v4Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+         ],
+         "qsPLMId": ""
+        },
+        "fDisplacementWaterLevel": 0.0,
+        "enMappingType": 0,
+        "mapPrintType": {
+         "enPrintType": 0,
+         "bUseSameNormalWithParent": false,
+         "bUseSameRelfectionWithParent": false,
+         "bUseSameDisplacementWithParent": false,
+         "bUseSameOpacityWithParent": false
+        }
+       }
+      ]
+     }
+    ],
+    "listFaceMaterial": [
+     {
+      "iVersion": 1,
+      "enYKKMetalPresetType": 5,
+      "v4Ambient": [
+       0.25713187,
+       0.25713187,
+       0.25713187,
+       1.0
+      ],
+      "fSSSRadius2": 0.0,
+      "mapDiffuseColor": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        0.81960785,
+        0.81960785,
+        0.81960785,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "v4Specular": [
+       0.075000003,
+       0.075000003,
+       0.075000003,
+       1.0
+      ],
+      "iMaterialType_v2": 0,
+      "fDisplacementEdgeLength": 4.0,
+      "mapEmissionColor": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "mapIridescenceColor2": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fIridescenceRoughness": 0.0,
+      "fReflectionIntensity": 0.15000001,
+      "iFileType": 0,
+      "fFurGravityVectorZ": 0.0,
+      "fFurSoftness": 0.0,
+      "mapSSSColor2": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fSSSWeight2": 0.0,
+      "fAbbe": 25.0,
+      "mapSSSColor1": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fFurMelanin": 0.0,
+      "fFurGravityVectorX": 0.0,
+      "bMetal": false,
+      "iFurType": 9,
+      "iShadowGray": 0,
+      "fMetalness": 0.0,
+      "v4Diffuse": [
+       0.81960785,
+       0.81960785,
+       0.81960785,
+       1.0
+      ],
+      "fFurDensity": 0.0,
+      "qsFurClusterInputXml": "",
+      "fEnvironmentLightIntensity": 1.0,
+      "fFurCurlRadiusVar": 0.0,
+      "fFurThickness": 0.0,
+      "iRoughnessUIType": 0,
+      "fFurGlossinessBoost": 0.0,
+      "flakesSaturationVar": 0.0,
+      "fBumpMode": 1.0,
+      "bUseFurCompensateEnergy": true,
+      "enCLOMetalPresetType": 1,
+      "mapElement": {
+       "qsNameUTF8": "FABRIC 1_FRONT_5498418",
+       "qsTrimTypeUTF8": "None",
+       "qsPatternTrimType": "None",
+       "bVisible": true,
+       "qsItemNo": "None",
+       "qsItemNoUTF8": "None",
+       "uiID": 5498419,
+       "bEditable": true,
+       "qsPatternTrimTypeUTF8": "None",
+       "qsTrimType": "None",
+       "qsName": "FABRIC 1_FRONT_5498418"
+      },
+      "fFrontColorMult": 1.0,
+      "mapFurTipColor": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fSideColorMult": 1.0,
+      "fRefractionIntensity": 0.0,
+      "fShininess": 28.763239,
+      "fFurGravityVectorY": -1.0,
+      "fFurCurlAngle": 0.0,
+      "fIOR": 1.5,
+      "fFurGravityVar": 0.0,
+      "fFogColorMult": 1.0,
+      "fFurGlossiness": 0.0,
+      "fDisplacementAmount": 0.0,
+      "mapFurStrand": {
+       "bIsFur": false,
+       "version": 1,
+       "seed": 0
+      },
+      "mapIridescenceColor5": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fCameraLightIntensity": 0.0,
+      "fFlakesNum": 0.0,
+      "fFurLength": 0.0,
+      "fFurBend": 0.0,
+      "bFixedAspectRatio": false,
+      "v3BaseColor": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "fFresnelIOR": 1.5,
+      "mapToon": {
+       "strSpecVersion": "",
+       "mapMatcapColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "qsPLMId": ""
+       },
+       "mapToonShadeColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "qsPLMId": ""
+       },
+       "nRenderQueueOffsetNum": 0,
+       "mapRimAdditive": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "qsPLMId": ""
+       },
+       "fUVRotateSpeed": 0.0,
+       "fShadingShift": 0.0,
+       "strSpecVersionUTF8": "",
+       "enWidthMode": 0,
+       "mapWidthColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "qsPLMId": ""
+       },
+       "fRimLightingMix": 0.0,
+       "fWidth": 0.0,
+       "fShadingToony": 1.0,
+       "fColorLightingMix": 0.0,
+       "fLightColorAttenuation": 0.89999998,
+       "fUVScrollSpeedX": 0.0,
+       "fRimFresnelPower": 0.0,
+       "fRimLift": 0.0,
+       "fUVScrollSpeedY": 0.0,
+       "bTransparentWithZWrite": false
+      },
+      "fFurTaper": 0.0,
+      "fZero": 0.0,
+      "fDisplacementShift": 0.0,
+      "iMaterialType": 0,
+      "fFurGravity": 10.0,
+      "fFurLengthVar": 0.0,
+      "fFurThicknessVar": 0.0,
+      "listTexture": [],
+      "mapIridescenceColor4": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fFurPheoMelanin": 0.0,
+      "enMaterialFaceType": 0,
+      "mapIridescenceColor3": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "v4BlendColor": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "bUseFurGradationColor": false,
+      "bUseFurInterpolationColor": true,
+      "fSSSRadius1": 0.0,
+      "qsFurClusterInputXmlUTF8": "",
+      "fFurMidPos": 0.33000001,
+      "fFurTipPos": 0.66000003,
+      "fBaseColorMult": 1.0,
+      "v4Emission": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "fGlossiness": 0.5,
+      "fSSSMix": 0.0,
+      "listFurClusterInputTextures": [],
+      "fFurDirectionVar": 0.0,
+      "bUseMetalnessRoughnessPBR": true,
+      "mapAmbientColor": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        0.25713187,
+        0.25713187,
+        0.25713187,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fSSSDensityScale": 0.0,
+      "fSSSWeight1": 0.0,
+      "fFurKnots": 0.0,
+      "fSSSWeight3": 0.0,
+      "fSSSRadius3": 0.0,
+      "mapDenim": {
+       "enWashType": 0,
+       "iMapIntensity": 150,
+       "mapDenimBaseColor": {
+        "qsName": "",
+        "qsPLMIdUTF8": "",
+        "qsNameUTF8": "",
+        "v4Color": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ],
+        "qsPLMId": ""
+       },
+       "enBlendMode": 9,
+       "iShadowGray": 543779898,
+       "iSeamAbrasion": 10,
+       "iCycleDuration": 25,
+       "enPaintState": 540946210,
+       "iBlur": 5,
+       "iShadowIntensity": 1717858876
+      },
+      "fIridescenceHueShift": 0.0,
+      "iMaterialFileType": 0,
+      "uiBlendFuncDst": 771,
+      "mapIridescenceColor1": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "iShadowIntensity": 0,
+      "fIridescenceWeight": 0.0,
+      "uiBlendFuncSrc": 770,
+      "mapFlakesColor": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "enYKKButtonMetalPresetType": 0,
+      "mapBaseColor": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fDiffuseIntensity": 0.81960785,
+      "fAmbientIntensity": 0.25713187,
+      "knitwearMap": {
+       "iKnitwearModelType": 0,
+       "seamMeshLength": 5.0,
+       "baseXCurvatureRad": 1.0471976,
+       "graph": {
+        "p0": [
+         7.8046491e+31,
+         7.2059532e+31,
+         0.058211718
+        ],
+        "p1": [
+         4.5435597e+30,
+         1.6931347e+22,
+         7.7049552e+31
+        ],
+        "positions": ""
+       },
+       "plyMelangeSeed": 0,
+       "bIsKnitwear": false,
+       "yarnIrregularityScale": 0.5,
+       "bLinkGrainlineToKnitDirection": true,
+       "plyNum": 4.0,
+       "plyLength": 6.0,
+       "offsetYInMM": 0.0,
+       "bUseYarnPilling": false,
+       "plyMelangeFactor": 1.0,
+       "yarnRadius": 1.0,
+       "userFabricThickness": 0.0,
+       "yarnPillingLength": 20.0,
+       "plyHeight": 0.40000001,
+       "baseYCurvatureRad": -1.5009831,
+       "bIsGenerateSeamMesh": true,
+       "seamMeshResolution": 4,
+       "flatteningBaseStiff": 9.9999997e-05,
+       "plyTwist": 1.0,
+       "yarnPillingThickness": 2.0,
+       "seamMeshCurvature": 0.5,
+       "bUsePlyMelangeRandomization": true,
+       "needleGauge": 2.54,
+       "yarnIrregularityFrequency": 0.5,
+       "directionInDegree": 0.0,
+       "userCPI": 0.0,
+       "userWPI": 0.0,
+       "bApplyUserScale": false,
+       "gauge": 4.2756295,
+       "offsetXInMM": 0.0,
+       "bUseYarnIrregularity": false,
+       "version": 3,
+       "yarnPillingFrequency": 0.2,
+       "listPlys": [
+        {
+         "mapPlyColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           1.0,
+           1.0,
+           1.0,
+           1.0
+          ],
+          "qsPLMId": ""
+         }
+        },
+        {
+         "mapPlyColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           1.0,
+           1.0,
+           1.0,
+           1.0
+          ],
+          "qsPLMId": ""
+         }
+        },
+        {
+         "mapPlyColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           1.0,
+           1.0,
+           1.0,
+           1.0
+          ],
+          "qsPLMId": ""
+         }
+        },
+        {
+         "mapPlyColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           1.0,
+           1.0,
+           1.0,
+           1.0
+          ],
+          "qsPLMId": ""
+         }
+        },
+        {
+         "mapPlyColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           1.0,
+           1.0,
+           1.0,
+           1.0
+          ],
+          "qsPLMId": ""
+         }
+        },
+        {
+         "mapPlyColor": {
+          "qsName": "",
+          "qsPLMIdUTF8": "",
+          "qsNameUTF8": "",
+          "v4Color": [
+           1.0,
+           1.0,
+           1.0,
+           1.0
+          ],
+          "qsPLMId": ""
+         }
+        }
+       ]
+      },
+      "enOpaqueMode": 0,
+      "bDisplacementKeepContinuity": false,
+      "fFurCurlRadius": 0.0,
+      "enOpaqueMode_v2": 0,
+      "fDesaturated": 0.0,
+      "fAlphaCutoff": 0.5,
+      "iNormalIntensityInPercentage": 0,
+      "mapFurMidColor": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "mapSSSColor3": {
+       "qsName": "",
+       "qsPLMIdUTF8": "",
+       "qsNameUTF8": "",
+       "v4Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ],
+       "qsPLMId": ""
+      },
+      "fDisplacementWaterLevel": 0.0,
+      "enMappingType": 0,
+      "mapPrintType": {
+       "enPrintType": 0,
+       "bUseSameNormalWithParent": false,
+       "bUseSameRelfectionWithParent": false,
+       "bUseSameDisplacementWithParent": false,
+       "bUseSameOpacityWithParent": false
+      }
+     }
+    ],
+    "ColorwayCostInfo": {
+     "enMVCostElementType": 1,
+     "fMVCostSingleUnitQuantity": 914.40002,
+     "enMVCostQuantityUnitActive": 4,
+     "enMVCostCurrencyUnit": 148,
+     "enMVCostQuantityUnit": 0,
+     "enMVCostQuantityUnitToDisplay": 0,
+     "fMVCostSingleUnitCost": 1.0,
+     "fMVCostSingleUnitQuantityBase": 914.40002
+    }
+   }
+  ],
+  "iSubSize": 1
+ },
+ "bIsSideFaceMaterial": false,
+ "bSwapFrontBackMaterial": false,
+ "bEditable": true,
+ "qsAPIMetaData": "{}",
+ "listMarkerColorwayData": [
+  []
+ ],
+ "fProductionWeftPercent": 0.0,
+ "bVisible": true,
+ "bFoldFabricPatternPhysicalProperty": false,
+ "bUseFrontColorOnSide": false,
+ "nProductionShrinkageType": 0,
+ "fWidth": 1117.6
+}

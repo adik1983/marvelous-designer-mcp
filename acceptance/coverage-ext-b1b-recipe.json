@@ -1,0 +1,139 @@
+[
+ {
+  "id": "fab-export",
+  "tool": "md_fabric_manage",
+  "args": {
+   "action": "export",
+   "fabric_index": 0,
+   "path": "${WORKSPACE}/artifacts/${RUN}/poplin.zfab"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "fab-item-no",
+  "tool": "md_fabric_manage",
+  "args": {
+   "action": "set_item_no",
+   "fabric_index": 0,
+   "item_no": "MCP-POPLIN-01"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "fab-info",
+  "tool": "md_fabric_manage",
+  "args": {
+   "action": "set_info",
+   "fabric_index": 0,
+   "information": {
+    "Content": "MCP probe"
+   }
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "fab-current",
+  "tool": "md_fabric_manage",
+  "args": {
+   "action": "set_current",
+   "fabric_index": 0
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "maps-get",
+  "tool": "md_fabric_maps",
+  "args": {
+   "action": "get",
+   "fabric_index": 0
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "maps-generate",
+  "tool": "md_fabric_maps",
+  "args": {
+   "action": "generate",
+   "fabric_index": 0,
+   "map": "roughness"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "maps-desat-on",
+  "tool": "md_fabric_maps",
+  "args": {
+   "action": "desaturate",
+   "fabric_index": 0,
+   "enabled": true
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "maps-desat-off",
+  "tool": "md_fabric_maps",
+  "args": {
+   "action": "desaturate",
+   "fabric_index": 0,
+   "enabled": false
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "maps-same-front",
+  "tool": "md_fabric_maps",
+  "args": {
+   "action": "same_as_front",
+   "fabric_index": 0,
+   "face": "back",
+   "same_color": true,
+   "same_material": true
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "aop-transform",
+  "tool": "md_fabric_aop",
+  "args": {
+   "action": "transform",
+   "fabric_index": 0,
+   "mode": "base_color_map",
+   "transform": {
+    "angle_deg": 0
+   }
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "mat-get",
+  "tool": "md_material_properties",
+  "args": {
+   "action": "get",
+   "object_type": "fabric",
+   "object_index": 0
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "fab-create",
+  "tool": "md_fabric_manage",
+  "args": {
+   "action": "create_from_textures",
+   "path": "${WORKSPACE}/artifacts/${RUN}/checker.zfab",
+   "textures": {
+    "base_color": "${WORKSPACE}/artifacts/private-fixtures/uv-checker.png"
+   }
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "ts-style-export",
+  "tool": "md_topstitch_style",
+  "args": {
+   "action": "export",
+   "style_index": 0,
+   "path": "${WORKSPACE}/artifacts/${RUN}/topstitch.sst"
+  },
+  "continue_on_error": true
+ }
+]

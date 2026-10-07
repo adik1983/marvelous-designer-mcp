@@ -1,0 +1,126 @@
+{
+  "operation_id": "coverage-core-2-19-trim-styles",
+  "arguments_hash": "357f5d7f9a09a3b8a2250c79b4ece2dfa3ef7a07b3fd2204fe7ad5f4e8f46f5f",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791309354159,
+  "updated_at": 1791309354319,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "357f5d7f9a09a3b8a2250c79b4ece2dfa3ef7a07b3fd2204fe7ad5f4e8f46f5f",
+      "completed_at": 1791309354.246489,
+      "operation_id": "coverage-core-2-19-trim-styles",
+      "result": {
+        "buttonholes": {
+          "available": true,
+          "count": 1,
+          "entries": [
+            {
+              "index": 0,
+              "name": "Default Buttonhole"
+            }
+          ],
+          "source": "GetObjectBrowserItems(OB_TYPE_BUTTON_HOLE, include unused)"
+        },
+        "buttons": {
+          "available": true,
+          "count": 1,
+          "entries": [
+            {
+              "index": 0,
+              "name": "Default Button",
+              "native": {
+                "Index": 0,
+                "Name": "Default Button"
+              }
+            }
+          ],
+          "source": "GetButtonHeadStyleListWithIndex"
+        },
+        "empty_categories": [
+          "trims",
+          "zippers",
+          "graphics"
+        ],
+        "graphics": {
+          "available": true,
+          "count": 0,
+          "entries": [],
+          "source": "GetGraphicStyleListWithIndex"
+        },
+        "note": "button.add needs a button head style and buttonhole.add a buttonhole style; button.add can load MD's bundled Basic_Button.btn, buttonhole styles have no API loader",
+        "object_browser_materials_list": "Fabrics \n1:FABRIC 1\n2:FABRIC 1\n3:V2_Woven_Poplin_1\nTrims \n1:Default Button\n2:Default Buttonhole\n",
+        "topstitch": {
+          "available": true,
+          "count": 1,
+          "entries": [
+            {
+              "index": 0,
+              "name": "Default Topstitch",
+              "native": {
+                "TopstitchStyleIndex": "0",
+                "TopstitchStyleName": "Default Topstitch"
+              }
+            }
+          ],
+          "source": "GetTopstitchStyleList"
+        },
+        "trims": {
+          "available": true,
+          "count": 0,
+          "entries": [],
+          "source": "GetTrimStyleListWithIndex"
+        },
+        "unknown_categories": [],
+        "zippers": {
+          "available": true,
+          "count": 0,
+          "entries": [],
+          "source": "GetObjectBrowserItems(OB_TYPE_ZIPPER, include unused)"
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_style_inventories"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "object browser order equals style index (assumed)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309354229,
+  "command_kinds": [
+    "trim.styles.list"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,366 @@
+[
+ {
+  "id": "new-scene",
+  "tool": "md_document_open",
+  "mutating": true,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/empty-project.zprj",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before.zprj"
+  }
+ },
+ {
+  "id": "api-inventory",
+  "tool": "md_sys_api_inventory",
+  "mutating": false,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/api-inventory.json"
+  }
+ },
+ {
+  "id": "sim-get",
+  "tool": "md_simulation_settings_get",
+  "mutating": false,
+  "args": {}
+ },
+ {
+  "id": "sim-set",
+  "tool": "md_simulation_settings_set",
+  "mutating": true,
+  "args": {
+   "quality": "normal",
+   "air_damping": 1.0,
+   "self_collision_iteration_count": 1
+  }
+ },
+ {
+  "id": "avatar",
+  "tool": "md_avatar_import",
+  "mutating": true,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/FV2.1_Mannequin.avt",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-avatar.zprj"
+  }
+ },
+ {
+  "id": "panel-a",
+  "tool": "md_pattern_create",
+  "mutating": true,
+  "args": {
+   "name": "Panel_A",
+   "outline": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 300,
+     "y": 0
+    },
+    {
+     "x": 300,
+     "y": 400
+    },
+    {
+     "x": 0,
+     "y": 400
+    }
+   ]
+  }
+ },
+ {
+  "id": "panel-b",
+  "tool": "md_pattern_create",
+  "mutating": true,
+  "args": {
+   "name": "Panel_B",
+   "outline": [
+    {
+     "x": 400,
+     "y": 0
+    },
+    {
+     "x": 700,
+     "y": 0
+    },
+    {
+     "x": 700,
+     "y": 400
+    },
+    {
+     "x": 400,
+     "y": 400
+    }
+   ]
+  }
+ },
+ {
+  "id": "symmetry",
+  "tool": "md_pattern_symmetry",
+  "mutating": true,
+  "args": {
+   "index": 0,
+   "mode": "copy_and_flip",
+   "offset_x_mm": 900
+  }
+ },
+ {
+  "id": "point-move",
+  "tool": "md_pattern_point_move",
+  "mutating": true,
+  "args": {
+   "pattern_index": 1,
+   "point_index": 2,
+   "x_mm": 710,
+   "y_mm": 410
+  }
+ },
+ {
+  "id": "edge-elastic",
+  "tool": "md_pattern_edge_set",
+  "mutating": true,
+  "args": {
+   "pattern_index": 0,
+   "line_index": 0,
+   "elastic": {
+    "enabled": true,
+    "strength_ratio": 90
+   }
+  }
+ },
+ {
+  "id": "sew",
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "args": {
+   "pattern_a": 0,
+   "line_a": 1,
+   "pattern_b": 1,
+   "line_b": 3,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "id": "delete-copy",
+  "tool": "md_pattern_delete",
+  "mutating": true,
+  "args": {
+   "index": 2,
+   "expected_native_uuid": "${UUID:2}"
+  }
+ },
+ {
+  "id": "json-export",
+  "tool": "md_pattern_json_export",
+  "mutating": false,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/patterns.json"
+  }
+ },
+ {
+  "id": "json-import",
+  "tool": "md_pattern_json_import",
+  "mutating": true,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/patterns.json",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-json.zprj"
+  }
+ },
+ {
+  "id": "fabric",
+  "tool": "md_fabric_add",
+  "mutating": true,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/V2_Woven_Poplin_1.zfab"
+  }
+ },
+ {
+  "id": "fab-0",
+  "tool": "md_fabric_assign",
+  "mutating": true,
+  "args": {
+   "pattern_index": 0,
+   "fabric_index": 1
+  }
+ },
+ {
+  "id": "fab-1",
+  "tool": "md_fabric_assign",
+  "mutating": true,
+  "args": {
+   "pattern_index": 1,
+   "fabric_index": 1
+  }
+ },
+ {
+  "id": "material-get",
+  "tool": "md_fabric_material_get",
+  "mutating": false,
+  "args": {
+   "index": 1
+  }
+ },
+ {
+  "id": "topstitch-styles",
+  "tool": "md_topstitch_styles_list",
+  "mutating": false,
+  "args": {}
+ },
+ {
+  "id": "trim-styles",
+  "tool": "md_trim_styles_list",
+  "mutating": false,
+  "args": {}
+ },
+ {
+  "id": "zipper-styles",
+  "tool": "md_zipper_styles_get",
+  "mutating": false,
+  "args": {}
+ },
+ {
+  "id": "graphic-add",
+  "tool": "md_graphic_add",
+  "mutating": true,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/uv-checker.png",
+   "pattern_index": 0,
+   "x_mm": 150,
+   "y_mm": 200,
+   "width_mm": 100,
+   "height_mm": 100,
+   "name": "Probe_Graphic"
+  }
+ },
+ {
+  "id": "graphic-list",
+  "tool": "md_graphic_list",
+  "mutating": false,
+  "args": {}
+ },
+ {
+  "id": "graphic-set",
+  "tool": "md_graphic_set",
+  "mutating": true,
+  "args": {
+   "style_index": 0,
+   "expected_name": "Probe_Graphic",
+   "pattern_index": 0,
+   "dimensions": {
+    "width_mm": 120,
+    "height_mm": 120
+   }
+  }
+ },
+ {
+  "id": "graphic-remove",
+  "tool": "md_graphic_remove",
+  "mutating": true,
+  "args": {
+   "style_index": 0,
+   "expected_name": "Probe_Graphic",
+   "mode": "pattern_and_browser"
+  }
+ },
+ {
+  "id": "collision-import",
+  "tool": "md_import_mesh",
+  "mutating": true,
+  "args": {
+   "path": "${WORKSPACE}/acceptance/fixtures/collision-box.obj",
+   "object_type": "collision",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-collision.zprj"
+  }
+ },
+ {
+  "id": "sim",
+  "tool": "md_simulation_run",
+  "mutating": true,
+  "args": {
+   "total_steps": 100,
+   "chunk_steps": 50
+  }
+ },
+ {
+  "id": "uv-get",
+  "tool": "md_uv_get",
+  "mutating": false,
+  "args": {
+   "all_patterns": true
+  }
+ },
+ {
+  "id": "uv-expansion",
+  "tool": "md_uv_expansion_set",
+  "mutating": true,
+  "args": {
+   "all_patterns": true,
+   "back": true,
+   "side": true
+  }
+ },
+ {
+  "id": "uv-udim",
+  "tool": "md_uv_udim",
+  "mutating": true,
+  "args": {
+   "operation": "move_to_tile",
+   "indices": [
+    0
+   ],
+   "tile_x": 1,
+   "tile_y": 0
+  }
+ },
+ {
+  "id": "alembic",
+  "tool": "md_export_alembic",
+  "mutating": true,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/probe.abc"
+  }
+ },
+ {
+  "id": "pose",
+  "tool": "md_avatar_pose_import",
+  "mutating": true,
+  "continue_on_error": true,
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/FemaleTemplate_Tpose.pos",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-pose.zprj"
+  }
+ },
+ {
+  "id": "animation",
+  "tool": "md_animation_record",
+  "mutating": true,
+  "continue_on_error": true,
+  "args": {
+   "start_frame": 0,
+   "end_frame": 10
+  }
+ },
+ {
+  "id": "zipper-part",
+  "tool": "md_zipper_part_register",
+  "mutating": true,
+  "continue_on_error": true,
+  "args": {
+   "object_type": "slider",
+   "obj_path": "${WORKSPACE}/acceptance/fixtures/zipper-slider.obj",
+   "path": "${WORKSPACE}/artifacts/${RUN}/probe-slider.zsl",
+   "scale_unit": "mm",
+   "add_to_object_browser": true
+  }
+ },
+ {
+  "id": "zipper-style",
+  "tool": "md_zipper_style_set",
+  "mutating": true,
+  "continue_on_error": true,
+  "args": {
+   "index": 0,
+   "name": "Probe Zipper"
+  }
+ }
+]

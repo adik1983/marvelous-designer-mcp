@@ -1,0 +1,3241 @@
+{
+  "operation_id": "a-review-check-jacket-final",
+  "arguments_hash": "5f145f4c4ef1ab28ca6425af3bc3a4db87e9c0b0781933c6cc652d00715ddfd0",
+  "document_id": "doc-55fe404bc48a3a8b4c20e973",
+  "expected_observation": "obs-117db1463729b8e6966d89c462dd681d",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791337694607,
+  "updated_at": 1791337694730,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "5f145f4c4ef1ab28ca6425af3bc3a4db87e9c0b0781933c6cc652d00715ddfd0",
+      "completed_at": 1791337694.716449,
+      "operation_id": "a-review-check-jacket-final",
+      "result": {
+        "data_sources": {
+          "cross_check": "native seam group names/count/membership vs JSON",
+          "inner_line_children": "GetPatternInputInformation",
+          "line_indices_and_lengths": "GetPatternLineInfo (native outline line index and arc length)",
+          "seams": "ExportPatternJSON (staged, deleted after parsing; geometry and seams unchanged, see side_effects)"
+        },
+        "does_not_prove": [
+          "2D seam topology and flat arc lengths only: no drape, fit, simulation, collision or layer-order check",
+          "twist rule: matched traversals must keep the two pieces' interiors on opposite sides (pieces shown outside-up in 2D, as MD shows them); intended reversed pieces cannot be told apart, groups MD marks bIsTurned are not judged",
+          "length mismatch can be intended ease (sleeve cap, gathers); tolerances are configurable",
+          "open edges are often intended (hems, necklines, openings) and are reported as info",
+          "seams on inner lines are checked for length and overlap, not for twist (fabric lies on both sides of an inner line)",
+          "seam allowance, notches, fold angle/strength, elastic, topstitches, buttons, zippers and trims are not checked",
+          "relies on ExportPatternJSON (MD validates nothing, the format is undocumented); JSON and native data are cross-checked"
+        ],
+        "findings": [
+          {
+            "id": "F1",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 0
+              },
+              {
+                "child": null,
+                "lines": [
+                  3
+                ],
+                "pattern": 3
+              }
+            ],
+            "measurements": {
+              "difference_mm": 2.64,
+              "length_a_mm": 222.24,
+              "length_b_mm": 224.88,
+              "ratio": 0.0117
+            },
+            "message": "Sewn lengths differ by 2.6 mm (1.2 %)",
+            "pair": 0,
+            "patterns": [
+              {
+                "index": 0,
+                "name": "Jacket_Front_L"
+              },
+              {
+                "index": 3,
+                "name": "Jacket_Sleeve_L"
+              }
+            ],
+            "seam_group": {
+              "index": 5,
+              "name": "Sewing_26889638"
+            },
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F2",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  6
+                ],
+                "pattern": 2
+              },
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 3
+              }
+            ],
+            "measurements": {
+              "difference_mm": 10.39,
+              "length_a_mm": 214.49,
+              "length_b_mm": 224.88,
+              "ratio": 0.0462
+            },
+            "message": "Sewn lengths differ by 10.4 mm (4.6 %)",
+            "pair": 0,
+            "patterns": [
+              {
+                "index": 2,
+                "name": "Jacket_Back"
+              },
+              {
+                "index": 3,
+                "name": "Jacket_Sleeve_L"
+              }
+            ],
+            "seam_group": {
+              "index": 6,
+              "name": "Sewing_26909402"
+            },
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F3",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  5
+                ],
+                "pattern": 1
+              },
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 4
+              }
+            ],
+            "measurements": {
+              "difference_mm": 2.64,
+              "length_a_mm": 222.24,
+              "length_b_mm": 224.88,
+              "ratio": 0.0117
+            },
+            "message": "Sewn lengths differ by 2.6 mm (1.2 %)",
+            "pair": 0,
+            "patterns": [
+              {
+                "index": 1,
+                "name": "Jacket_Front_R"
+              },
+              {
+                "index": 4,
+                "name": "Jacket_Sleeve_R"
+              }
+            ],
+            "seam_group": {
+              "index": 8,
+              "name": "Sewing_26947616"
+            },
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F4",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 2
+              },
+              {
+                "child": null,
+                "lines": [
+                  3
+                ],
+                "pattern": 4
+              }
+            ],
+            "measurements": {
+              "difference_mm": 10.39,
+              "length_a_mm": 214.49,
+              "length_b_mm": 224.88,
+              "ratio": 0.0462
+            },
+            "message": "Sewn lengths differ by 10.4 mm (4.6 %)",
+            "pair": 0,
+            "patterns": [
+              {
+                "index": 2,
+                "name": "Jacket_Back"
+              },
+              {
+                "index": 4,
+                "name": "Jacket_Sleeve_R"
+              }
+            ],
+            "seam_group": {
+              "index": 9,
+              "name": "Sewing_26967392"
+            },
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F5",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  0,
+                  5,
+                  6
+                ],
+                "pattern": 0
+              }
+            ],
+            "measurements": {
+              "open_mm": 980,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 310,
+                  "line": 0,
+                  "to_mm": 310,
+                  "whole_line": true
+                },
+                {
+                  "from_mm": 0,
+                  "length_mm": 20,
+                  "line": 5,
+                  "to_mm": 20,
+                  "whole_line": true
+                },
+                {
+                  "from_mm": 0,
+                  "length_mm": 650,
+                  "line": 6,
+                  "to_mm": 650,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 1960.55
+            },
+            "message": "980.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 0,
+                "name": "Jacket_Front_L"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F6",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  0,
+                  1,
+                  2
+                ],
+                "pattern": 1
+              }
+            ],
+            "measurements": {
+              "open_mm": 980,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 310,
+                  "line": 0,
+                  "to_mm": 310,
+                  "whole_line": true
+                },
+                {
+                  "from_mm": 0,
+                  "length_mm": 650,
+                  "line": 1,
+                  "to_mm": 650,
+                  "whole_line": true
+                },
+                {
+                  "from_mm": 0,
+                  "length_mm": 20,
+                  "line": 2,
+                  "to_mm": 20,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 1960.55
+            },
+            "message": "980.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 1,
+                "name": "Jacket_Front_R"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F7",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  0
+                ],
+                "pattern": 2
+              }
+            ],
+            "measurements": {
+              "open_mm": 580,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 580,
+                  "line": 0,
+                  "to_mm": 580,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 2436.22
+            },
+            "message": "580.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 2,
+                "name": "Jacket_Back"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F8",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  3,
+                  4,
+                  5
+                ],
+                "pattern": 5
+              }
+            ],
+            "measurements": {
+              "open_mm": 534.37,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 41.23,
+                  "line": 3,
+                  "to_mm": 41.23,
+                  "whole_line": true
+                },
+                {
+                  "from_mm": 0,
+                  "length_mm": 451.91,
+                  "line": 4,
+                  "to_mm": 451.91,
+                  "whole_line": true
+                },
+                {
+                  "from_mm": 0,
+                  "length_mm": 41.23,
+                  "line": 5,
+                  "to_mm": 41.23,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 1006.28
+            },
+            "message": "534.4 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 5,
+                "name": "Jacket_Collar"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F9",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  0
+                ],
+                "pattern": 6
+              }
+            ],
+            "measurements": {
+              "open_mm": 250,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 250,
+                  "line": 0,
+                  "to_mm": 250,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 620
+            },
+            "message": "250.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 6,
+                "name": "Jacket_Cuff_L"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F10",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  0
+                ],
+                "pattern": 7
+              }
+            ],
+            "measurements": {
+              "open_mm": 250,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 250,
+                  "line": 0,
+                  "to_mm": 250,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 620
+            },
+            "message": "250.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 7,
+                "name": "Jacket_Cuff_R"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F11",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 8
+              }
+            ],
+            "measurements": {
+              "open_mm": 150,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 150,
+                  "line": 2,
+                  "to_mm": 150,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 610.16
+            },
+            "message": "150.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 8,
+                "name": "Jacket_Pocket_L"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F12",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 9
+              }
+            ],
+            "measurements": {
+              "open_mm": 150,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 150,
+                  "line": 2,
+                  "to_mm": 150,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 610.16
+            },
+            "message": "150.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 9,
+                "name": "Jacket_Pocket_R"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          }
+        ],
+        "findings_truncated": false,
+        "pattern_scope": null,
+        "patterns": [
+          {
+            "index": 0,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": false,
+                "length_mm": 6,
+                "line_count": 1,
+                "outline_duplicate": false
+              },
+              {
+                "child": 1,
+                "closed": true,
+                "length_mm": 610.16,
+                "line_count": 4,
+                "outline_duplicate": false
+              },
+              {
+                "child": 2,
+                "closed": true,
+                "length_mm": 1960.55,
+                "line_count": 7,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 310,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 511.57,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 2,
+                "length_mm": 222.24,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 106.42,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 4,
+                "length_mm": 140.32,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 5,
+                "length_mm": 20,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 6,
+                "length_mm": 650,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Front_L",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 310,
+                "line": 0,
+                "to_mm": 310,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 20,
+                "line": 5,
+                "to_mm": 20,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 650,
+                "line": 6,
+                "to_mm": 650,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 980,
+            "perimeter_mm": 1960.55,
+            "seam_groups": [
+              0,
+              1,
+              3,
+              5,
+              11,
+              18,
+              19,
+              20
+            ],
+            "seam_sides_on_inner_lines": 4,
+            "seam_sides_on_outline": 4,
+            "sewn_outline_mm": 980.55
+          },
+          {
+            "index": 1,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": false,
+                "length_mm": 6,
+                "line_count": 1,
+                "outline_duplicate": false
+              },
+              {
+                "child": 1,
+                "closed": true,
+                "length_mm": 610.16,
+                "line_count": 4,
+                "outline_duplicate": false
+              },
+              {
+                "child": 2,
+                "closed": true,
+                "length_mm": 1960.55,
+                "line_count": 7,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 310,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 650,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 20,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 3,
+                "length_mm": 140.32,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 4,
+                "length_mm": 106.42,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 5,
+                "length_mm": 222.24,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 6,
+                "length_mm": 511.57,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Front_R",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 310,
+                "line": 0,
+                "to_mm": 310,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 650,
+                "line": 1,
+                "to_mm": 650,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 20,
+                "line": 2,
+                "to_mm": 20,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 980,
+            "perimeter_mm": 1960.55,
+            "seam_groups": [
+              0,
+              2,
+              4,
+              8,
+              13,
+              21,
+              22,
+              23
+            ],
+            "seam_sides_on_inner_lines": 4,
+            "seam_sides_on_outline": 4,
+            "sewn_outline_mm": 980.55
+          },
+          {
+            "index": 2,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 2436.22,
+                "line_count": 8,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 580,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 511.57,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 2,
+                "length_mm": 214.49,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 106.42,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 4,
+                "length_mm": 191.27,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 5,
+                "length_mm": 106.42,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 6,
+                "length_mm": 214.49,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 7,
+                "length_mm": 511.57,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Back",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 580,
+                "line": 0,
+                "to_mm": 580,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 580,
+            "perimeter_mm": 2436.22,
+            "seam_groups": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              12
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 7,
+            "sewn_outline_mm": 1856.22
+          },
+          {
+            "index": 3,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 1513.71,
+                "line_count": 5,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 250,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 406.97,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 2,
+                "length_mm": 224.88,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 3,
+                "length_mm": 224.88,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 4,
+                "length_mm": 406.97,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Sleeve_L",
+            "open_edges": [],
+            "open_outline_mm": 0,
+            "perimeter_mm": 1513.71,
+            "seam_groups": [
+              5,
+              6,
+              7,
+              14
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 5,
+            "sewn_outline_mm": 1513.71
+          },
+          {
+            "index": 4,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 1513.71,
+                "line_count": 5,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 250,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 406.97,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 2,
+                "length_mm": 224.88,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 3,
+                "length_mm": 224.88,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 4,
+                "length_mm": 406.97,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Sleeve_R",
+            "open_edges": [],
+            "open_outline_mm": 0,
+            "perimeter_mm": 1513.71,
+            "seam_groups": [
+              8,
+              9,
+              10,
+              16
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 5,
+            "sewn_outline_mm": 1513.71
+          },
+          {
+            "index": 5,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 1006.28,
+                "line_count": 6,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 140.32,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 191.27,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 140.32,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 41.23,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 4,
+                "length_mm": 451.91,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 5,
+                "length_mm": 41.23,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Collar",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 41.23,
+                "line": 3,
+                "to_mm": 41.23,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 451.91,
+                "line": 4,
+                "to_mm": 451.91,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 41.23,
+                "line": 5,
+                "to_mm": 41.23,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 534.37,
+            "perimeter_mm": 1006.28,
+            "seam_groups": [
+              11,
+              12,
+              13
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 3,
+            "sewn_outline_mm": 471.91
+          },
+          {
+            "index": 6,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 620,
+                "line_count": 4,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 250,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 60,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 250,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 60,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Cuff_L",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 250,
+                "line": 0,
+                "to_mm": 250,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 250,
+            "perimeter_mm": 620,
+            "seam_groups": [
+              14,
+              15
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 3,
+            "sewn_outline_mm": 370
+          },
+          {
+            "index": 7,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 620,
+                "line_count": 4,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 250,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 60,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 250,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 60,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Cuff_R",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 250,
+                "line": 0,
+                "to_mm": 250,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 250,
+            "perimeter_mm": 620,
+            "seam_groups": [
+              16,
+              17
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 3,
+            "sewn_outline_mm": 370
+          },
+          {
+            "index": 8,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 610.16,
+                "line_count": 4,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 140,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 160.08,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 150,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 160.08,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Pocket_L",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 150,
+                "line": 2,
+                "to_mm": 150,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 150,
+            "perimeter_mm": 610.16,
+            "seam_groups": [
+              18,
+              19,
+              20
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 3,
+            "sewn_outline_mm": 460.16
+          },
+          {
+            "index": 9,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 610.16,
+                "line_count": 4,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 140,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 160.08,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 150,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 160.08,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "Jacket_Pocket_R",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 150,
+                "line": 2,
+                "to_mm": 150,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 150,
+            "perimeter_mm": 610.16,
+            "seam_groups": [
+              21,
+              22,
+              23
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 3,
+            "sewn_outline_mm": 460.16
+          }
+        ],
+        "seam_groups": [
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 0,
+            "json_position": 0,
+            "name": "Sewing_26778784",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": 0,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0,
+                    "inner_line_id": "xnhciY",
+                    "length_mm": 6,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 6,
+                        "line": 0,
+                        "to_mm": 6,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  },
+                  {
+                    "child": 0,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0,
+                    "inner_line_id": "b0SxBf",
+                    "length_mm": 6,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 6,
+                        "line": 0,
+                        "to_mm": 6,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 1,
+            "json_position": 1,
+            "name": "Sewing_26806572",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.58668637,
+                    "fraction_start": 0.53240633,
+                    "inner_line_id": null,
+                    "length_mm": 106.42,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 106.42,
+                        "line": 3,
+                        "to_mm": 106.42,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.65829277,
+                    "fraction_start": 0.70197475,
+                    "inner_line_id": null,
+                    "length_mm": 106.42,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 106.42,
+                        "line": 5,
+                        "to_mm": 106.42,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      5
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 2,
+                      "name": "Jacket_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 2,
+            "json_position": 2,
+            "name": "Sewing_26827337",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.62571263,
+                    "fraction_start": 0.57143253,
+                    "inner_line_id": null,
+                    "length_mm": 106.42,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 106.42,
+                        "line": 4,
+                        "to_mm": 106.42,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      4
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.53609908,
+                    "fraction_start": 0.57978106,
+                    "inner_line_id": null,
+                    "length_mm": 106.42,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 106.42,
+                        "line": 3,
+                        "to_mm": 106.42,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 2,
+                      "name": "Jacket_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 3,
+            "json_position": 3,
+            "name": "Sewing_26848108",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.41904891,
+                    "fraction_start": 0.1581189,
+                    "inner_line_id": null,
+                    "length_mm": 511.57,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 511.57,
+                        "line": 1,
+                        "to_mm": 511.57,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.79001641,
+                    "fraction_start": 1,
+                    "inner_line_id": null,
+                    "length_mm": 511.57,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 511.57,
+                        "line": 7,
+                        "to_mm": 511.57,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      7
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 2,
+                      "name": "Jacket_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 4,
+            "json_position": 4,
+            "name": "Sewing_26868867",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0.73907006,
+                    "inner_line_id": null,
+                    "length_mm": 511.57,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 511.57,
+                        "line": 6,
+                        "to_mm": 511.57,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      6
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.23807377,
+                    "fraction_start": 0.44805735,
+                    "inner_line_id": null,
+                    "length_mm": 511.57,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 511.57,
+                        "line": 1,
+                        "to_mm": 511.57,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 2,
+                      "name": "Jacket_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 5,
+            "json_position": 5,
+            "name": "Sewing_26889638",
+            "pairs": [
+              {
+                "length_difference_mm": 2.64,
+                "length_ratio": 0.0117,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.53240633,
+                    "fraction_start": 0.41904891,
+                    "inner_line_id": null,
+                    "length_mm": 222.24,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 222.24,
+                        "line": 2,
+                        "to_mm": 222.24,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.58257878,
+                    "fraction_start": 0.73114312,
+                    "inner_line_id": null,
+                    "length_mm": 224.88,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 224.88,
+                        "line": 3,
+                        "to_mm": 224.88,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 3,
+                      "name": "Jacket_Sleeve_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 6,
+            "json_position": 6,
+            "name": "Sewing_26909402",
+            "pairs": [
+              {
+                "length_difference_mm": 10.39,
+                "length_ratio": 0.0462,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.79001641,
+                    "fraction_start": 0.70197475,
+                    "inner_line_id": null,
+                    "length_mm": 214.49,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 214.49,
+                        "line": 6,
+                        "to_mm": 214.49,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      6
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 2,
+                      "name": "Jacket_Back"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.43401447,
+                    "fraction_start": 0.58257878,
+                    "inner_line_id": null,
+                    "length_mm": 224.88,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 224.88,
+                        "line": 2,
+                        "to_mm": 224.88,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 3,
+                      "name": "Jacket_Sleeve_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 7,
+            "json_position": 7,
+            "name": "Sewing_26930373",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.43401447,
+                    "fraction_start": 0.16515751,
+                    "inner_line_id": null,
+                    "length_mm": 406.97,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 406.97,
+                        "line": 1,
+                        "to_mm": 406.97,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 3,
+                      "name": "Jacket_Sleeve_L"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.73114312,
+                    "fraction_start": 1,
+                    "inner_line_id": null,
+                    "length_mm": 406.97,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 406.97,
+                        "line": 4,
+                        "to_mm": 406.97,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      4
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 3,
+                      "name": "Jacket_Sleeve_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 8,
+            "json_position": 8,
+            "name": "Sewing_26947616",
+            "pairs": [
+              {
+                "length_difference_mm": 2.64,
+                "length_ratio": 0.0117,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.73907006,
+                    "fraction_start": 0.62571263,
+                    "inner_line_id": null,
+                    "length_mm": 222.24,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 222.24,
+                        "line": 5,
+                        "to_mm": 222.24,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      5
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.43401447,
+                    "fraction_start": 0.58257878,
+                    "inner_line_id": null,
+                    "length_mm": 224.88,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 224.88,
+                        "line": 2,
+                        "to_mm": 224.88,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 4,
+                      "name": "Jacket_Sleeve_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 9,
+            "json_position": 9,
+            "name": "Sewing_26967392",
+            "pairs": [
+              {
+                "length_difference_mm": 10.39,
+                "length_ratio": 0.0462,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.53609908,
+                    "fraction_start": 0.44805735,
+                    "inner_line_id": null,
+                    "length_mm": 214.49,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 214.49,
+                        "line": 2,
+                        "to_mm": 214.49,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 2,
+                      "name": "Jacket_Back"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.58257878,
+                    "fraction_start": 0.73114312,
+                    "inner_line_id": null,
+                    "length_mm": 224.88,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 224.88,
+                        "line": 3,
+                        "to_mm": 224.88,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 4,
+                      "name": "Jacket_Sleeve_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 10,
+            "json_position": 10,
+            "name": "Sewing_26988363",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.43401447,
+                    "fraction_start": 0.16515751,
+                    "inner_line_id": null,
+                    "length_mm": 406.97,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 406.97,
+                        "line": 1,
+                        "to_mm": 406.97,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 4,
+                      "name": "Jacket_Sleeve_R"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.73114312,
+                    "fraction_start": 1,
+                    "inner_line_id": null,
+                    "length_mm": 406.97,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 406.97,
+                        "line": 4,
+                        "to_mm": 406.97,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      4
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 4,
+                      "name": "Jacket_Sleeve_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 11,
+            "json_position": 11,
+            "name": "Sewing_27005606",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.65825915,
+                    "fraction_start": 0.58668637,
+                    "inner_line_id": null,
+                    "length_mm": 140.32,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140.32,
+                        "line": 4,
+                        "to_mm": 140.32,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      4
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0,
+                    "fraction_start": 0.13944401,
+                    "inner_line_id": null,
+                    "length_mm": 140.32,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140.32,
+                        "line": 0,
+                        "to_mm": 140.32,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 5,
+                      "name": "Jacket_Collar"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 12,
+            "json_position": 12,
+            "name": "Sewing_27022700",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.65829277,
+                    "fraction_start": 0.57978106,
+                    "inner_line_id": null,
+                    "length_mm": 191.27,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 191.27,
+                        "line": 4,
+                        "to_mm": 191.27,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      4
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 2,
+                      "name": "Jacket_Back"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.13944401,
+                    "fraction_start": 0.32951993,
+                    "inner_line_id": null,
+                    "length_mm": 191.27,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 191.27,
+                        "line": 1,
+                        "to_mm": 191.27,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 5,
+                      "name": "Jacket_Collar"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 13,
+            "json_position": 13,
+            "name": "Sewing_27041001",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.57143253,
+                    "fraction_start": 0.49985978,
+                    "inner_line_id": null,
+                    "length_mm": 140.32,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140.32,
+                        "line": 3,
+                        "to_mm": 140.32,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.32951993,
+                    "fraction_start": 0.46896392,
+                    "inner_line_id": null,
+                    "length_mm": 140.32,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140.32,
+                        "line": 2,
+                        "to_mm": 140.32,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 5,
+                      "name": "Jacket_Collar"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 14,
+            "json_position": 14,
+            "name": "Sewing_27058107",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.16515751,
+                    "fraction_start": 0,
+                    "inner_line_id": null,
+                    "length_mm": 250,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 250,
+                        "line": 0,
+                        "to_mm": 250,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 3,
+                      "name": "Jacket_Sleeve_L"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.5,
+                    "fraction_start": 0.90322578,
+                    "inner_line_id": null,
+                    "length_mm": 250,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 250,
+                        "line": 2,
+                        "to_mm": 250,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 6,
+                      "name": "Jacket_Cuff_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 15,
+            "json_position": 15,
+            "name": "Sewing_27075393",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.5,
+                    "fraction_start": 0.40322581,
+                    "inner_line_id": null,
+                    "length_mm": 60,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 60,
+                        "line": 1,
+                        "to_mm": 60,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 6,
+                      "name": "Jacket_Cuff_L"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.90322578,
+                    "fraction_start": 1,
+                    "inner_line_id": null,
+                    "length_mm": 60,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 60,
+                        "line": 3,
+                        "to_mm": 60,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 6,
+                      "name": "Jacket_Cuff_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 16,
+            "json_position": 16,
+            "name": "Sewing_27089946",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.16515751,
+                    "fraction_start": 0,
+                    "inner_line_id": null,
+                    "length_mm": 250,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 250,
+                        "line": 0,
+                        "to_mm": 250,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 4,
+                      "name": "Jacket_Sleeve_R"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.5,
+                    "fraction_start": 0.90322578,
+                    "inner_line_id": null,
+                    "length_mm": 250,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 250,
+                        "line": 2,
+                        "to_mm": 250,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 7,
+                      "name": "Jacket_Cuff_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 17,
+            "json_position": 17,
+            "name": "Sewing_27107232",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.5,
+                    "fraction_start": 0.40322581,
+                    "inner_line_id": null,
+                    "length_mm": 60,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 60,
+                        "line": 1,
+                        "to_mm": 60,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 7,
+                      "name": "Jacket_Cuff_R"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.90322578,
+                    "fraction_start": 1,
+                    "inner_line_id": null,
+                    "length_mm": 60,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 60,
+                        "line": 3,
+                        "to_mm": 60,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 7,
+                      "name": "Jacket_Cuff_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 18,
+            "json_position": 18,
+            "name": "Sewing_27121785",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.22944942,
+                    "fraction_start": 0,
+                    "inner_line_id": null,
+                    "length_mm": 140,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140,
+                        "line": 0,
+                        "to_mm": 140,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 8,
+                      "name": "Jacket_Pocket_L"
+                    }
+                  },
+                  {
+                    "child": 1,
+                    "direction": "forward",
+                    "fraction_end": 0.22944942,
+                    "fraction_start": 0,
+                    "inner_line_id": "bGFWAH",
+                    "length_mm": 140,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140,
+                        "line": 0,
+                        "to_mm": 140,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 19,
+            "json_position": 19,
+            "name": "Sewing_27138861",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.49180537,
+                    "fraction_start": 0.22944942,
+                    "inner_line_id": null,
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 1,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 8,
+                      "name": "Jacket_Pocket_L"
+                    }
+                  },
+                  {
+                    "child": 1,
+                    "direction": "forward",
+                    "fraction_end": 0.49180537,
+                    "fraction_start": 0.22944942,
+                    "inner_line_id": "bGFWAH",
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 1,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 20,
+            "json_position": 20,
+            "name": "Sewing_27155937",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0.73764402,
+                    "inner_line_id": null,
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 3,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 8,
+                      "name": "Jacket_Pocket_L"
+                    }
+                  },
+                  {
+                    "child": 1,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0.73764402,
+                    "inner_line_id": "bGFWAH",
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 3,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 0,
+                      "name": "Jacket_Front_L"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 21,
+            "json_position": 21,
+            "name": "Sewing_27173013",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.22944942,
+                    "fraction_start": 0,
+                    "inner_line_id": null,
+                    "length_mm": 140,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140,
+                        "line": 0,
+                        "to_mm": 140,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 9,
+                      "name": "Jacket_Pocket_R"
+                    }
+                  },
+                  {
+                    "child": 1,
+                    "direction": "forward",
+                    "fraction_end": 0.22944942,
+                    "fraction_start": 0,
+                    "inner_line_id": "QciJbr",
+                    "length_mm": 140,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 140,
+                        "line": 0,
+                        "to_mm": 140,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 22,
+            "json_position": 22,
+            "name": "Sewing_27190101",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.49180537,
+                    "fraction_start": 0.22944942,
+                    "inner_line_id": null,
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 1,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 9,
+                      "name": "Jacket_Pocket_R"
+                    }
+                  },
+                  {
+                    "child": 1,
+                    "direction": "forward",
+                    "fraction_end": 0.49180537,
+                    "fraction_start": 0.22944942,
+                    "inner_line_id": "QciJbr",
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 1,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 23,
+            "json_position": 23,
+            "name": "Sewing_27207189",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0.73764402,
+                    "inner_line_id": null,
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 3,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 9,
+                      "name": "Jacket_Pocket_R"
+                    }
+                  },
+                  {
+                    "child": 1,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0.73764402,
+                    "inner_line_id": "QciJbr",
+                    "length_mm": 160.08,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 160.08,
+                        "line": 3,
+                        "to_mm": 160.08,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 1,
+                      "name": "Jacket_Front_R"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          }
+        ],
+        "side_effects": [
+          {
+            "kind": "native_uuids_rewritten",
+            "note": "MD rewrote native pattern UUIDs into short ids during ExportPatternJSON (first export after a project load); names, 2D geometry and seams unchanged. The observation changed: use after.observation_id or md_state_get.",
+            "patterns": [
+              {
+                "after": "5ooOeN",
+                "before": "69ca8e47-98dc-4117-b380-dca703e1d466",
+                "index": 0
+              },
+              {
+                "after": "X8tDWV",
+                "before": "a031af08-0cc3-4fea-8470-5851ebbfdf5f",
+                "index": 1
+              },
+              {
+                "after": "3IKNSF",
+                "before": "b94e8bff-8670-4be6-8986-9a3cce44ea48",
+                "index": 2
+              },
+              {
+                "after": "s2HlS8",
+                "before": "6f3d379a-ffde-44ea-b1c0-78860467b7ef",
+                "index": 3
+              },
+              {
+                "after": "GCRFkZ",
+                "before": "f460e255-1756-4302-80b6-f333466631f4",
+                "index": 4
+              },
+              {
+                "after": "Kvo5tx",
+                "before": "80f6eb08-442c-4556-b9de-6adc462d6e87",
+                "index": 5
+              },
+              {
+                "after": "QA472L",
+                "before": "32e98864-e5cc-4c88-b825-d9f0eea6df60",
+                "index": 6
+              },
+              {
+                "after": "AsBGid",
+                "before": "17aaceae-676e-4b10-823f-deca0d3fb641",
+                "index": 7
+              },
+              {
+                "after": "JxgPCX",
+                "before": "f8354360-9465-4870-b312-380081aec3e9",
+                "index": 8
+              },
+              {
+                "after": "E5py1U",
+                "before": "4a6ddef6-d6df-42a7-909c-6a8f0edb191d",
+                "index": 9
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "checked_patterns": 10,
+          "data_consistent": true,
+          "findings_by_severity": {
+            "error": 0,
+            "info": 8,
+            "warning": 4
+          },
+          "findings_by_type": {
+            "length_mismatch": 4,
+            "open_edge": 8
+          },
+          "pattern_count": 10,
+          "seam_group_count": 24,
+          "seam_pair_count": 24,
+          "status": "warnings_found"
+        },
+        "tolerances": {
+          "length_error_ratio": 0.1,
+          "length_tolerance_mm": 2,
+          "length_tolerance_ratio": 0.01,
+          "max_findings": 200,
+          "min_open_mm": 1,
+          "overlap_tolerance_mm": 1
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "pattern_json_readback",
+        "checks": [
+          "pattern_json_export_parsed",
+          "native_line_info_read",
+          "json_native_geometry_match",
+          "seam_groups_names_count_membership_match_native"
+        ],
+        "level": "verified",
+        "scope": "2D seam topology and flat arc lengths; not drape, fit or simulation quality",
+        "unverified": [
+          "2D seam topology and flat arc lengths only: no drape, fit, simulation, collision or layer-order check",
+          "twist rule: matched traversals must keep the two pieces' interiors on opposite sides (pieces shown outside-up in 2D, as MD shows them); intended reversed pieces cannot be told apart, groups MD marks bIsTurned are not judged",
+          "length mismatch can be intended ease (sleeve cap, gathers); tolerances are configurable",
+          "open edges are often intended (hems, necklines, openings) and are reported as info",
+          "seams on inner lines are checked for length and overlap, not for twist (fabric lies on both sides of an inner line)",
+          "seam allowance, notches, fold angle/strength, elastic, topstitches, buttons, zippers and trims are not checked",
+          "relies on ExportPatternJSON (MD validates nothing, the format is undocumented); JSON and native data are cross-checked"
+        ]
+      },
+      "before": {
+        "document_id": "doc-55fe404bc48a3a8b4c20e973",
+        "observation_id": "obs-2250acc790e59f39f4e683d71666eb8d",
+        "project_name": "jacket-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/jacket-master.zprj",
+        "pattern_count": 10,
+        "sewing_count": 24,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-55fe404bc48a3a8b4c20e973",
+        "observation_id": "obs-117db1463729b8e6966d89c462dd681d",
+        "project_name": "jacket-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/jacket-master.zprj",
+        "pattern_count": 10,
+        "sewing_count": 24,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "5ooOeN",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "X8tDWV",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "3IKNSF",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "s2HlS8",
+            "fabric_index": 0
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "GCRFkZ",
+            "fabric_index": 0
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "Kvo5tx",
+            "fabric_index": 0
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "QA472L",
+            "fabric_index": 0
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "AsBGid",
+            "fabric_index": 0
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "JxgPCX",
+            "fabric_index": 0
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "E5py1U",
+            "fabric_index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "dispatched_at": 1791337694651,
+  "command_kinds": [
+    "sewing.check"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,68 @@
+{
+  "operation_id": "coverage-core-2-18-topstitch-styles",
+  "arguments_hash": "8a7220615706eaf54d24023cd01a48f4929a119ec78fab58e1215104988825f4",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791309353907,
+  "updated_at": 1791309354064,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "8a7220615706eaf54d24023cd01a48f4929a119ec78fab58e1215104988825f4",
+      "completed_at": 1791309353.9976552,
+      "operation_id": "coverage-core-2-18-topstitch-styles",
+      "result": {
+        "styles": [
+          {
+            "index": 0,
+            "name": "Default Topstitch",
+            "native": {
+              "TopstitchStyleIndex": "0",
+              "TopstitchStyleName": "Default Topstitch"
+            }
+          }
+        ],
+        "total": 1
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_style_list"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": []
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309353976,
+  "command_kinds": [
+    "topstitch.styles.list"
+  ],
+  "step_count": 1
+}

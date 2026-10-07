@@ -1,0 +1,77 @@
+{
+  "operation_id": "a-review-refresh-final",
+  "arguments_hash": "150b40a33e1bd308f0b85c5c3144090dd99ae00d9c5c3b3d6b9f29d7812958cb",
+  "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+  "expected_observation": "obs-dbff69685e3ed6456455b20a2918e2b9",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791337697191,
+  "updated_at": 1791337697272,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "150b40a33e1bd308f0b85c5c3144090dd99ae00d9c5c3b3d6b9f29d7812958cb",
+      "completed_at": 1791337697.252171,
+      "operation_id": "a-review-refresh-final",
+      "result": {
+        "document": "unchanged (observation re-read)",
+        "not_available": {
+          "2d_pattern_window": "MD 2026.1.219 binds no Python call that repaints the 2D pattern window (static analysis of the bound UtilityAPI/PatternAPI bodies); use md_pattern_diagram for a 2D picture drawn from MD's data"
+        },
+        "note": "Repaint requests only; MD exposes no readback of window contents.",
+        "refreshed": [
+          {
+            "native_call": "utility_api.Refresh3DWindow",
+            "native_return": null,
+            "target": "3d_window"
+          },
+          {
+            "native_call": "utility_api.UpdatePropertyWindow",
+            "native_return": null,
+            "target": "property_window"
+          }
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_only",
+        "checks": [
+          "native_calls_returned",
+          "scene_observation_unchanged"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "visible repaint of the requested windows"
+        ]
+      },
+      "before": {
+        "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+        "observation_id": "obs-dbff69685e3ed6456455b20a2918e2b9",
+        "project_name": "review-scene",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/review-scene.zprj",
+        "pattern_count": 4,
+        "sewing_count": 6,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+        "observation_id": "obs-dbff69685e3ed6456455b20a2918e2b9",
+        "project_name": "review-scene",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/review-scene.zprj",
+        "pattern_count": 4,
+        "sewing_count": 6,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791337697239,
+  "command_kinds": [
+    "view.refresh"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-10-06",
+  "checks": "passed",
+  "counts": {
+    "api_symbols": 680,
+    "documented_api_symbols": 509,
+    "runtime_only_symbols": 171,
+    "api_dispositions": {
+      "domain_candidate": 621,
+      "binding_internal_do_not_expose": 3,
+      "conditional_authoring_candidate": 20,
+      "account_context_restricted": 3,
+      "adapter_helper_candidate": 30,
+      "integration_helper_restricted": 3
+    },
+    "types_and_constants": 150,
+    "type_classes": 69,
+    "public_type_members": 580,
+    "manual_articles": 587,
+    "manual_sections": 36,
+    "supplemental_references": 140,
+    "unassigned_source_entries": 0,
+    "documented_symbols_absent_in_same_runtime_module": 0,
+    "documented_symbols_removed_from_runtime": [],
+    "atomic_semantic_coverage": "not_yet_proven",
+    "implemented_or_e2e_claimed": false
+  }
+}

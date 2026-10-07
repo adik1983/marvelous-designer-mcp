@@ -1,0 +1,189 @@
+{
+  "operation_id": "tshirt-219b-42-fbx",
+  "arguments_hash": "eef8be1720be53e04f4afc529e1e07208d1762011371e70e3a645f20617f8171",
+  "document_id": "doc-a912829778ad7741936c1199",
+  "expected_observation": "obs-63d846feb64c20d6b31983fd824c937d",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-a912829778ad7741936c1199",
+  "requested_observation": "obs-63d846feb64c20d6b31983fd824c937d",
+  "status": "succeeded",
+  "created_at": 1791303869763,
+  "updated_at": 1791303870018,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "eef8be1720be53e04f4afc529e1e07208d1762011371e70e3a645f20617f8171",
+      "completed_at": 1791303869.998407,
+      "operation_id": "tshirt-219b-42-fbx",
+      "result": {
+        "artifact": {
+          "bytes": 3453136,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/tshirt.fbx",
+          "sha256": "a28edd00ebd8dd8be6a1f9b5731576e1320ff4e88a3fde5d0851d7ebc78852f1"
+        },
+        "artifacts": [
+          {
+            "bytes": 3453136,
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/export/tshirt.fbx",
+            "sha256": "a28edd00ebd8dd8be6a1f9b5731576e1320ff4e88a3fde5d0851d7ebc78852f1"
+          }
+        ],
+        "companion_files": 0,
+        "content_summary": {
+          "bounds_file_units": {
+            "x": [
+              -404.9332275390625,
+              383.55194091796875
+            ],
+            "y": [
+              877.2107543945312,
+              1503.6104736328125
+            ],
+            "z": [
+              -181.82244873046875,
+              142.52890014648438
+            ]
+          },
+          "fbx_version": 7700,
+          "geometry_nodes": 1,
+          "global_settings": {
+            "CoordAxis": 0,
+            "FrontAxis": 2,
+            "OriginalUnitScaleFactor": 1,
+            "UnitScaleFactor": 1,
+            "UpAxis": 1,
+            "UpAxisSign": 1
+          },
+          "parsed": true,
+          "polygon_count": 127345,
+          "polygon_vertex_index_count": 382035,
+          "vertex_count": 71882
+        },
+        "file_format": {
+          "encoding": "binary",
+          "fbx_version": 7700,
+          "format": "fbx",
+          "magic": "Kaydara FBX Binary"
+        },
+        "format": "fbx",
+        "resource_note": "Companion files are published at their staged relative layout; embedded absolute texture paths inside binary formats are not rewritten.",
+        "resource_paths_rewritten": false,
+        "returned_files": [
+          "tshirt.fbx"
+        ],
+        "scale": 1,
+        "source_options": {
+          "bClothUnifiedUVCoordinates": true,
+          "bCreateUnifiedTexture": false,
+          "bExportAvatar": false,
+          "bExportFabric": true,
+          "bExportGarment": true,
+          "bIncludeHiddenObject": false,
+          "bSingleObject": true,
+          "bThin": true,
+          "bUnifiedUVCoordinates": true,
+          "scale": 1,
+          "weldType": "fully_welded"
+        },
+        "texture_bake_maps_requested": null,
+        "texture_bake_requested": false,
+        "units": "native export scale; FBX UnitScaleFactor reported when parsed; independent unit audit required"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "file_verified",
+        "checks": [
+          "native_returned_file_list_within_staging",
+          "format_magic_bytes",
+          "artifact_size_and_sha256",
+          "fbx_binary_geometry_vertices_and_polygons_parsed"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "axis/unit conventions in the target engine",
+          "texture and material fidelity",
+          "garment quality"
+        ]
+      },
+      "before": {
+        "document_id": "doc-a912829778ad7741936c1199",
+        "observation_id": "obs-63d846feb64c20d6b31983fd824c937d",
+        "project_name": "tshirt-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/tshirt-master.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-a912829778ad7741936c1199",
+        "observation_id": "obs-63d846feb64c20d6b31983fd824c937d",
+        "project_name": "tshirt-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/tshirt-master.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303869827,
+  "command_kinds": [
+    "export.fbx"
+  ],
+  "step_count": 1
+}

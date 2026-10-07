@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "sewing.remove",
+    "description": "Delete seam groups (MD has no native seam delete): saves recovery_path, exports the pattern JSON, drops the chosen groups and re-imports it. Select group_indices (native seam group indices) or between_patterns (every group shared by two patterns). Refuses documents with buttons (the import re-creates them as index-shifting trims). Keeps avatar, other seams, internal shapes and fabric assignment, and drops the exported copy of each base line that the import would otherwise duplicate; restores readable pattern physics (layer, particle distance, collision thickness, shrinkage, solidify). Side effects: patterns are re-placed at their arrangement points (simulate again), a default fabric can be prepended (fabric indices shift), write-only flags (strengthen, freeze, hide_3d, lock) reset, graphic styles are dropped (reported), the document becomes unsaved. Use before simulation and detail work.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "sewing.remove"},
+        "group_indices": {"type": "array", "minItems": 1, "maxItems": 500, "items": {"type": "integer", "minimum": 0, "maximum": 100000}},
+        "between_patterns": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 0, "maximum": 100000}},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "New .zprj under artifacts/ saved first; the edited JSON is written next to it."}
+      },
+      "required": ["kind", "recovery_path"]
+    },
+    "api_symbols": [
+      "pattern_api.GetSeamlinePairGroupCount", "pattern_api.GetSeamlinePairGroupName",
+      "pattern_api.GetSeamlinePairGroupListInPattern", "pattern_api.ExportPatternJSON", "pattern_api.ImportPatternJSON",
+      "pattern_api.GetPatternPieceName", "pattern_api.SetPatternLayer", "pattern_api.SetParticleDistanceOfPattern",
+      "pattern_api.SetAddlThicknessCollision", "pattern_api.SetWidthShrinkagePercentage",
+      "pattern_api.SetHeightShrinkagePercentage", "pattern_api.SetPatternPieceSolidify",
+      "pattern_api.SetPatternPieceSolidifyStrengthen", "utility_api.GetGraphicStyleCount",
+      "utility_api.GetGraphicStyleListWithIndex"
+    ],
+    "verification": "native_readback"
+  }
+]

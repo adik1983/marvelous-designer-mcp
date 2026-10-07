@@ -1,0 +1,245 @@
+{
+  "tools_has_answer": true,
+  "tool_count": 119,
+  "steps": [
+    {
+      "step": "inspect",
+      "dialogs": [
+        {
+          "title": "Open File",
+          "modal": true,
+          "buttons": [
+            {
+              "title": "back",
+              "enabled": false
+            },
+            {
+              "title": "forward",
+              "enabled": false
+            },
+            {
+              "title": "search",
+              "enabled": true
+            },
+            {
+              "title": "New Folder",
+              "enabled": true
+            },
+            {
+              "title": "Hide Options",
+              "enabled": true
+            },
+            {
+              "title": "Cancel",
+              "enabled": true
+            },
+            {
+              "title": "Open",
+              "enabled": false
+            }
+          ],
+          "cancel_button": null,
+          "default_button": null,
+          "texts": [
+            "Recents",
+            "Shared",
+            "Favorites",
+            "Applications",
+            "Desktop"
+          ],
+          "fingerprint": "d7c478a9a98093580ec3f219b211cd0f97bcb90ad4800758e083c26fa642d4d0",
+          "answers": {
+            "escape": {
+              "target": "button:Cancel",
+              "needs_confirm": false,
+              "destructive_hint": false,
+              "reason": "cancels the dialog's action"
+            },
+            "buttons": [
+              {
+                "title": "back",
+                "enabled": false,
+                "needs_confirm": true,
+                "destructive_hint": false,
+                "reason": "answer carries out the dialog action; its effect cannot be proven harmless"
+              },
+              {
+                "title": "forward",
+                "enabled": false,
+                "needs_confirm": true,
+                "destructive_hint": false,
+                "reason": "answer carries out the dialog action; its effect cannot be proven harmless"
+              },
+              {
+                "title": "search",
+                "enabled": true,
+                "needs_confirm": true,
+                "destructive_hint": false,
+                "reason": "answer carries out the dialog action; its effect cannot be proven harmless"
+              },
+              {
+                "title": "New Folder",
+                "enabled": true,
+                "needs_confirm": true,
+                "destructive_hint": false,
+                "reason": "answer carries out the dialog action; its effect cannot be proven harmless"
+              },
+              {
+                "title": "Hide Options",
+                "enabled": true,
+                "needs_confirm": true,
+                "destructive_hint": false,
+                "reason": "answer carries out the dialog action; its effect cannot be proven harmless"
+              },
+              {
+                "title": "Cancel",
+                "enabled": true,
+                "needs_confirm": false,
+                "destructive_hint": false,
+                "reason": "cancels the dialog's action"
+              },
+              {
+                "title": "Open",
+                "enabled": false,
+                "needs_confirm": true,
+                "destructive_hint": false,
+                "reason": "answer carries out the dialog action; its effect cannot be proven harmless"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "step": "stale_fingerprint",
+      "isError": true,
+      "data": {
+        "error": {
+          "code": "DIALOG_CHANGED",
+          "message": "No open MD dialog has this fingerprint (closed or changed since inspection); call md_ui_inspect and pass the current fingerprint",
+          "details": {
+            "open_dialogs": [
+              {
+                "title": "Open File",
+                "fingerprint": "d7c478a9a98093580ec3f219b211cd0f97bcb90ad4800758e083c26fa642d4d0"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "step": "disabled_open",
+      "isError": true,
+      "data": {
+        "error": {
+          "code": "BUTTON_DISABLED",
+          "message": "The button \"Open\" is disabled"
+        }
+      }
+    },
+    {
+      "step": "new_folder_without_confirm",
+      "isError": true,
+      "data": {
+        "error": {
+          "code": "CONFIRMATION_REQUIRED",
+          "message": "Pressing \"New Folder\" answer carries out the dialog action; its effect cannot be proven harmless; repeat with confirm=true only if that is intended, or use action \"escape\"",
+          "details": {
+            "classification": {
+              "title": "New Folder",
+              "enabled": true,
+              "needs_confirm": true,
+              "destructive_hint": false,
+              "reason": "answer carries out the dialog action; its effect cannot be proven harmless"
+            },
+            "title": "Open File",
+            "texts": [
+              "Recents",
+              "Shared",
+              "Favorites",
+              "Applications",
+              "Desktop"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "step": "still_open",
+      "count": 1
+    },
+    {
+      "step": "escape",
+      "isError": false,
+      "data": {
+        "status": "answered",
+        "dialog": {
+          "title": "Open File",
+          "texts": [
+            "Recents",
+            "Shared",
+            "Favorites",
+            "Applications",
+            "Desktop",
+            "Documents",
+            "Downloads",
+            "Locations",
+            "iCloud Drive",
+            "adrian"
+          ],
+          "buttons": [
+            "back",
+            "forward",
+            "search",
+            "New Folder",
+            "Hide Options",
+            "Cancel",
+            "Open"
+          ]
+        },
+        "pressed": "button:Cancel",
+        "dialog_gone": true,
+        "classification": {
+          "target": "button:Cancel",
+          "needs_confirm": false,
+          "destructive_hint": false,
+          "reason": "cancels the dialog's action"
+        },
+        "remaining_dialogs": [],
+        "persistent_bridge": {
+          "available": true,
+          "state": "serving",
+          "pid": 95247,
+          "heartbeat_age_s": 0.227,
+          "served": 195,
+          "errors": 0,
+          "driver": "runloop-timer"
+        },
+        "writer": {
+          "writer_blocked": false,
+          "blocked_by": null,
+          "reads_allowed": true,
+          "queue_length": 0,
+          "broker": {
+            "pid": 14111,
+            "started_at": "2026-10-07T01:53:20.773Z",
+            "helper_dispatch": false,
+            "persistent_autostart": true,
+            "helper_mode": "app"
+          }
+        },
+        "journal": "runtime/ui-dialog-journal.jsonl"
+      }
+    },
+    {
+      "step": "inspect_after",
+      "count": 0
+    },
+    {
+      "step": "state_get",
+      "isError": false,
+      "status": "succeeded"
+    }
+  ]
+}

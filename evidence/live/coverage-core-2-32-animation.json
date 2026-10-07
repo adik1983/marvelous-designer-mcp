@@ -1,0 +1,83 @@
+{
+  "operation_id": "coverage-core-2-32-animation",
+  "arguments_hash": "7e17a7a1fe47d0fd0a308cd6a4e79306ece13a0552b95e5f43a768117ebda02a",
+  "document_id": "doc-d0189d20b748323eaebb2adc",
+  "expected_observation": "obs-794b04d15292fcbd1622468db94fa84c",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-d0189d20b748323eaebb2adc",
+  "requested_observation": "obs-794b04d15292fcbd1622468db94fa84c",
+  "status": "succeeded",
+  "created_at": 1791309361984,
+  "updated_at": 1791309362141,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "7e17a7a1fe47d0fd0a308cd6a4e79306ece13a0552b95e5f43a768117ebda02a",
+      "completed_at": 1791309362.078773,
+      "operation_id": "coverage-core-2-32-animation",
+      "result": {
+        "elapsed_seconds": 0.0016,
+        "frames_after": {
+          "current_frame": 1,
+          "end_frame": 45,
+          "start_frame": 0,
+          "total_end_frame": 45
+        },
+        "frames_before": {
+          "current_frame": 1,
+          "end_frame": 45,
+          "start_frame": 0,
+          "total_end_frame": 45
+        },
+        "note": "RunAnimationRecording blocks MD until it returns; long ranges can exceed the request deadline.",
+        "recorded_cache_verified": false,
+        "requested_frames": [
+          0,
+          10
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_only",
+        "checks": [
+          "native_returned",
+          "animation_frame_getters_read"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "recorded cloth cache content",
+          "frame-range semantics",
+          "whether SetAnimationRecording is also required"
+        ]
+      },
+      "before": {
+        "document_id": "doc-d0189d20b748323eaebb2adc",
+        "observation_id": "obs-794b04d15292fcbd1622468db94fa84c",
+        "project_name": "recovery-before-pose",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-pose.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-d0189d20b748323eaebb2adc",
+        "observation_id": "obs-794b04d15292fcbd1622468db94fa84c",
+        "project_name": "recovery-before-pose",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-pose.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309362056,
+  "command_kinds": [
+    "animation.record"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,4710 @@
+{
+  "operation_id": "resume-skirt-create-001",
+  "arguments_hash": "76e4404a9b037fe664f1b9eb320e9ad34512e71a663fb4b49f64eeaace0fbde1",
+  "document_id": "doc-b655b621f8185b8a68ebd7e2",
+  "expected_observation": "obs-6f291c15b397d35d8c413e0590c3106d",
+  "timeout_ms": 120000,
+  "requested_document_id": "doc-b655b621f8185b8a68ebd7e2",
+  "requested_observation": "obs-3fc6bf70d5ebdd9bf9070264ab8124fe",
+  "status": "succeeded",
+  "created_at": 1791246376337,
+  "updated_at": 1791246381588,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-e2410e596cee59208a460b8f36c95134",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 1,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "708195204c9618c828f069cd8a9fb51e4e44278ea6fa2e234a507039ee6d8435",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 0,
+        "fabrics": [],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": []
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": true,
+            "bounds_native": null,
+            "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+            "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "vertex_count": 0
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": []
+          }
+        },
+        "observation_id": "obs-3fc6bf70d5ebdd9bf9070264ab8124fe",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 0,
+        "patterns": [],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246376.927669,
+      "operation_id": "resume-skirt-create-001-s1",
+      "result": {
+        "area_native": 167999.859375,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "edge_lengths_mm": [
+          190,
+          606.7124633789062,
+          370,
+          606.7124633789062
+        ],
+        "expected_area_mm2": 168000,
+        "fabric_index": 1,
+        "index": 0,
+        "information": {
+          "id": 51566,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_front",
+          "thumbnail": "pattern2d_0.png",
+          "uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 90,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 280,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 370,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 0,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_front",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_front",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 90,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 280,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 370,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 0,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 370,
+            "maxY": 600,
+            "minX": 0,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 280,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 185,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 90,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 370,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 325,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 280,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 185,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 370,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 90,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 45,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 0,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 0,
+          "patternName": "four_gore_skirt_front",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_front",
+        "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 90,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 280,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 370,
+            "y": 600
+          },
+          {
+            "kind": "corner",
+            "x": 0,
+            "y": 600
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-d69adbf5e1f424397fecd84707b2167e",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "675e40be96a27e3bc44e52a94a177f849d6c2df317e5ef265542cfe57acfc286",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-e2410e596cee59208a460b8f36c95134",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 1,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246377.6060631,
+      "operation_id": "resume-skirt-create-001-s2",
+      "result": {
+        "area_native": 167999.96875,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "edge_lengths_mm": [
+          190,
+          606.7124633789062,
+          370,
+          606.7124633789062
+        ],
+        "expected_area_mm2": 168000,
+        "fabric_index": 1,
+        "index": 1,
+        "information": {
+          "id": 54739,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_right",
+          "thumbnail": "pattern2d_1.png",
+          "uuid": "fbc97e27-b611-48cb-9279-669d018f1c73"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 560,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 750,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 840,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 470,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_right",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_right",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 560,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 750,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 840,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 470,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 840,
+            "maxY": 600,
+            "minX": 470,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 750,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 655,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 560,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 840,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 795,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 750,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 470,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 655,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 840,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 560,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 515,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 470,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 1,
+          "patternName": "four_gore_skirt_right",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_right",
+        "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 560,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 750,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 840,
+            "y": 600
+          },
+          {
+            "kind": "corner",
+            "x": 470,
+            "y": 600
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-b33b33f15d9279f78492c46f1bdd4ebf",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 3,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "abceb6a67ba66bbed2cbe1b75bb3da52d70737014e0071e7ea00615e050632a8",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-d69adbf5e1f424397fecd84707b2167e",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246378.239883,
+      "operation_id": "resume-skirt-create-001-s3",
+      "result": {
+        "area_native": 167999.828125,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "edge_lengths_mm": [
+          190,
+          606.7124633789062,
+          370,
+          606.7124633789062
+        ],
+        "expected_area_mm2": 168000,
+        "fabric_index": 1,
+        "index": 2,
+        "information": {
+          "id": 57912,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_back",
+          "thumbnail": "pattern2d_2.png",
+          "uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 1030,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 1220,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 1310,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 940,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_back",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_back",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 1030,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 1220,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 1310,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 940,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 1310,
+            "maxY": 600,
+            "minX": 940,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 1220,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 1125,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1030,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1310,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 1265,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1220,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 940,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 1125,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1310,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 1030,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 985,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 940,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 2,
+          "patternName": "four_gore_skirt_back",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_back",
+        "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 1030,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 1220,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 1310,
+            "y": 600
+          },
+          {
+            "kind": "corner",
+            "x": 940,
+            "y": 600
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-0fe6592feb8c720b7b1cae6ac38b0ede",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "89fa8a9529b33d2b7a4d7464149676e5ccf59e1c9a64148cc7a32c2038ef5464",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-b33b33f15d9279f78492c46f1bdd4ebf",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 3,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246378.887462,
+      "operation_id": "resume-skirt-create-001-s4",
+      "result": {
+        "area_native": 167999.984375,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "edge_lengths_mm": [
+          190,
+          606.7124633789062,
+          370,
+          606.7124633789062
+        ],
+        "expected_area_mm2": 168000,
+        "fabric_index": 1,
+        "index": 3,
+        "information": {
+          "id": 61085,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_left",
+          "thumbnail": "pattern2d_3.png",
+          "uuid": "37865767-a99e-4227-aa40-258287a875d1"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 1500,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 1690,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 1780,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 1410,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_left",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_left",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 1500,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 1690,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 1780,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 1410,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 1780,
+            "maxY": 600,
+            "minX": 1410,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 1690,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 1595,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1500,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1780,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 1735,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1690,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1410,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 1595,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1780,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 1500,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 1455,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1410,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 3,
+          "patternName": "four_gore_skirt_left",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_left",
+        "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 1500,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 1690,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 1780,
+            "y": 600
+          },
+          {
+            "kind": "corner",
+            "x": 1410,
+            "y": 600
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-7364face1eabc6702d737ab0f5c2743b",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "9077782bfcbdb152938dc6552ca0bcc01e2a37a5d25fbbb7ea3c06cedec3ca7f",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-0fe6592feb8c720b7b1cae6ac38b0ede",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246379.54285,
+      "operation_id": "resume-skirt-create-001-s5",
+      "result": {
+        "area_native": 167999.859375,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 0,
+        "information": {
+          "id": 51566,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_front",
+          "thumbnail": "pattern2d_0.png",
+          "uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 90,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 280,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 370,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 0,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_front",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_front",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 90,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 280,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 370,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 0,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 370,
+            "maxY": 600,
+            "minX": 0,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 280,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 185,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 90,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 370,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 325,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 280,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 185,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 370,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 90,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 45,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 0,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 0,
+          "patternName": "four_gore_skirt_front",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_front",
+        "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+        "particle_distance_mm": 15,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_property_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-68b7cca7555a211e755b8a7ac9dfb032",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "5ea92a6f2cae05981d2af52d006334c3198b1e12dfff52a006250eb0cec48e8a",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-7364face1eabc6702d737ab0f5c2743b",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246380.2136278,
+      "operation_id": "resume-skirt-create-001-s6",
+      "result": {
+        "area_native": 168000.21875,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 1,
+        "information": {
+          "id": 54739,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_right",
+          "thumbnail": "pattern2d_1.png",
+          "uuid": "fbc97e27-b611-48cb-9279-669d018f1c73"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 560,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 750,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 840,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 470,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_right",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_right",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 560,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 750,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 840,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 470,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 840,
+            "maxY": 600,
+            "minX": 470,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 750,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 655,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 560,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 840,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 795,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 750,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 470,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 655,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 840,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 560,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 515,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 470,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 1,
+          "patternName": "four_gore_skirt_right",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_right",
+        "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+        "particle_distance_mm": 15,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_property_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-ecfbae53e84e5b44c2e80e7895881cf1",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "609120de65efec2e0c3437fcbac50d0e56d36886a73a82cb9f6f2c7b11a94cdb",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-68b7cca7555a211e755b8a7ac9dfb032",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246380.862008,
+      "operation_id": "resume-skirt-create-001-s7",
+      "result": {
+        "area_native": 167999.96875,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 2,
+        "information": {
+          "id": 57912,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_back",
+          "thumbnail": "pattern2d_2.png",
+          "uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 1030,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 1220,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 1310,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 940,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_back",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_back",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 1030,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 1220,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 1310,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 940,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 1310,
+            "maxY": 600,
+            "minX": 940,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 1220,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 1125,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1030,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1310,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 1265,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1220,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 940,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 1125,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1310,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 1030,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 985,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 940,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 2,
+          "patternName": "four_gore_skirt_back",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_back",
+        "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+        "particle_distance_mm": 15,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_property_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    },
+    {
+      "after": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-6f291c15b397d35d8c413e0590c3106d",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "10933867d8e240d7125bab152da90f7f3962303d3ea1cde624206f1b59752d25",
+      "before": {
+        "document_id": "doc-b655b621f8185b8a68ebd7e2",
+        "fabric_count": 1,
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 3,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions did not populate its Python output list"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-ecfbae53e84e5b44c2e80e7895881cf1",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 4,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ddfeb6034cc948e9c00a5fe642b7053b42735bc18785f5cc9ac3671ea1229ef0",
+            "index": 0,
+            "name": "four_gore_skirt_front",
+            "native_uuid": "12dada8a-216b-4b28-947f-5fe828fc2f20",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ac27b221ebcae215ebff996d7e0f1c5b99bad910b3b0d35333ccd3f5d1d1e492",
+            "index": 1,
+            "name": "four_gore_skirt_right",
+            "native_uuid": "fbc97e27-b611-48cb-9279-669d018f1c73",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "ad7226495313d4d5a4280117d8ae3a8da796b63489513db90af1ef2413c05931",
+            "index": 2,
+            "name": "four_gore_skirt_back",
+            "native_uuid": "396d9f22-7b9b-489e-86f7-07d294589fb8",
+            "particle_distance_mm": 15,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "370.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "d38e513c92851fbe8731b41b81d8d58b58ac7c46d4fbd185e877f1d367732862",
+            "index": 3,
+            "name": "four_gore_skirt_left",
+            "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "initial-recovery",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/four-gore-skirt/initial-recovery.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246381.5191329,
+      "operation_id": "resume-skirt-create-001-s8",
+      "result": {
+        "area_native": 167999.75,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "370.000000"
+        },
+        "fabric_index": 1,
+        "index": 3,
+        "information": {
+          "id": 61085,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "four_gore_skirt_left",
+          "thumbnail": "pattern2d_3.png",
+          "uuid": "37865767-a99e-4227-aa40-258287a875d1"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 190,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 370,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 606.7124633789062,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 1500,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 1690,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 1780,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 1410,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "four_gore_skirt_left",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 190,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 370,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 606.7124633789062,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "four_gore_skirt_left",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 1500,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 1690,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 1780,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 1410,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 1780,
+            "maxY": 600,
+            "minX": 1410,
+            "minY": 0,
+            "width": 370
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 1690,
+                "y": 0
+              },
+              "length": 190,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 1595,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1500,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1780,
+                "y": 600
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 1735,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.8783783912658691,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1690,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 1410,
+                "y": 600
+              },
+              "length": 370,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 1595,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 1780,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 1500,
+                "y": 0
+              },
+              "length": 606.7124633789062,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 1455,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0.12162162363529205,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 1410,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 3,
+          "patternName": "four_gore_skirt_left",
+          "status": "success"
+        },
+        "name": "four_gore_skirt_left",
+        "native_uuid": "37865767-a99e-4227-aa40-258287a875d1",
+        "particle_distance_mm": 15,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_property_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "command_kinds": [
+    "pattern.create",
+    "pattern.create",
+    "pattern.create",
+    "pattern.create",
+    "pattern.set",
+    "pattern.set",
+    "pattern.set",
+    "pattern.set"
+  ],
+  "step_count": 8
+}

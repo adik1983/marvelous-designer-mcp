@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+if [ -n "${MARVELOUS_NODE:-}" ]; then
+  NODE_BIN=$MARVELOUS_NODE
+elif command -v node >/dev/null 2>&1; then
+  NODE_BIN=$(command -v node)
+else
+  NODE_BIN=/Users/adrian/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node
+fi
+if [ ! -x "$NODE_BIN" ]; then
+  echo 'Node.js 22+ is required; set MARVELOUS_NODE to its absolute executable path.' >&2
+  exit 1
+fi
+exec "$NODE_BIN" "$@"

@@ -1,0 +1,118 @@
+{
+  "operation_id": "tshirt-219b-19-sew-armhole-back-r",
+  "arguments_hash": "1f8e98f935a4cca68ca5161784f114424c66ddab5d6b9b3abd4751971aac165e",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-ce0e692c415bd8524a92a807cdcc9ed6",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-4d552aeebaaf95313fb17eaea01f9863",
+  "status": "succeeded",
+  "created_at": 1791303830439,
+  "updated_at": 1791303830585,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "1f8e98f935a4cca68ca5161784f114424c66ddab5d6b9b3abd4751971aac165e",
+      "completed_at": 1791303830.565963,
+      "operation_id": "tshirt-219b-19-sew-armhole-back-r",
+      "result": {
+        "group_index": 8,
+        "line_a": 2,
+        "line_b": 3,
+        "line_lengths_mm": [
+          229.92141723632812,
+          239.31175231933594
+        ],
+        "pattern_a": 1,
+        "pattern_b": 3
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_group_count_increment",
+          "native_group_membership_both_patterns"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-4d552aeebaaf95313fb17eaea01f9863",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 8,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-ce0e692c415bd8524a92a807cdcc9ed6",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 9,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303830498,
+  "command_kinds": [
+    "sewing.create"
+  ],
+  "step_count": 1
+}

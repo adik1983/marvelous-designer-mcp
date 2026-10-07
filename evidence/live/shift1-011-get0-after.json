@@ -1,0 +1,732 @@
+{
+  "operation_id": "23026994-e828-480b-a1b2--011",
+  "arguments_hash": "b9004c1353a489e441caf49af6210de00d018c02c00f253ef9c01d6913172d5c",
+  "document_id": "doc-8c25ca6a944e4098804ad0e1",
+  "expected_observation": "obs-3b71db8f00ea38d4e63d6ee4564d4657",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791316280338,
+  "updated_at": 1791316280493,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-8c25ca6a944e4098804ad0e1",
+        "fabric_count": 2,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "dc53925725213be1498c4001d8b1159e6d7b2e456e1f061f2d5032c4e73e746e",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": []
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-3b71db8f00ea38d4e63d6ee4564d4657",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 3,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "efc1b28b3dda4bf0ece6e06e5dbed409fb5701532ddb4273f92337d8d810aa89",
+            "geometry_signature": "5b97f051f8f593282e68c16b6e71f86bae966bcd8f7932e6eef801b1bfbbff9a",
+            "index": 0,
+            "name": "Under",
+            "native_uuid": "GaD36D",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "365cca39e51cf7b4681d5ebc7c39c67dbe5bac1cc18b84691dc9e7b58cff38ac",
+            "geometry_signature": "356acf82e42afa453e6606cc82f280d8c37b9cb91fe6a587701c306a5b2adbc8",
+            "index": 1,
+            "name": "Over",
+            "native_uuid": "U2IMgN",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "f1e715c0f193f0317bc9429f512b2b51411dd6cad46138755dfc351b1c319397",
+            "geometry_signature": "0f6e8b46a1944ee3996b2c39d55399c9c2dc267a8e94719bb0748d832c48f14d",
+            "index": 2,
+            "name": "Third",
+            "native_uuid": "0W68F7",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "sewing_count": 0
+      },
+      "arguments_hash": "b9004c1353a489e441caf49af6210de00d018c02c00f253ef9c01d6913172d5c",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-8c25ca6a944e4098804ad0e1",
+        "fabric_count": 2,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "dc53925725213be1498c4001d8b1159e6d7b2e456e1f061f2d5032c4e73e746e",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": []
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-3b71db8f00ea38d4e63d6ee4564d4657",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 3,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "efc1b28b3dda4bf0ece6e06e5dbed409fb5701532ddb4273f92337d8d810aa89",
+            "geometry_signature": "5b97f051f8f593282e68c16b6e71f86bae966bcd8f7932e6eef801b1bfbbff9a",
+            "index": 0,
+            "name": "Under",
+            "native_uuid": "GaD36D",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "365cca39e51cf7b4681d5ebc7c39c67dbe5bac1cc18b84691dc9e7b58cff38ac",
+            "geometry_signature": "356acf82e42afa453e6606cc82f280d8c37b9cb91fe6a587701c306a5b2adbc8",
+            "index": 1,
+            "name": "Over",
+            "native_uuid": "U2IMgN",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "f1e715c0f193f0317bc9429f512b2b51411dd6cad46138755dfc351b1c319397",
+            "geometry_signature": "0f6e8b46a1944ee3996b2c39d55399c9c2dc267a8e94719bb0748d832c48f14d",
+            "index": 2,
+            "name": "Third",
+            "native_uuid": "0W68F7",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "sewing_count": 0
+      },
+      "completed_at": 1791316280.4289238,
+      "operation_id": "23026994-e828-480b-a1b2--011",
+      "result": {
+        "area_native": 119999.984375,
+        "bounds_native": {
+          "Height": "600.000000",
+          "Width": "200.000000"
+        },
+        "fabric_index": 1,
+        "index": 0,
+        "information": {
+          "id": 20216874,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "Under",
+          "thumbnail": "pattern2d_0.png",
+          "uuid": "GaD36D"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "3"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 600,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 600,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 0,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 200,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 200,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 0,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "Under",
+                  "Shape type": "Base Line"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 600,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 200,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 600,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 0,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 200,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 200,
+                      "Point positionY": 600
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 0,
+                      "Point positionY": 600
+                    }
+                  ],
+                  "Shape index": "1",
+                  "Shape name": "Under",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 600,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 200,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 600,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "Under",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 0,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 200,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 200,
+                  "Point positionY": 600
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 0,
+                  "Point positionY": 600
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 600,
+            "maxX": 200,
+            "maxY": 600,
+            "minX": 0,
+            "minY": 0,
+            "width": 200
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 200,
+                "y": 0
+              },
+              "length": 200,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 100,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 0,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 200,
+                "y": 600
+              },
+              "length": 600,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 200,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 200,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 600
+              },
+              "length": 200,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 100,
+                "y": 600
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 200,
+                "y": 600
+              }
+            },
+            {
+              "end": {
+                "x": 0,
+                "y": 0
+              },
+              "length": 600,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 0,
+                "y": 300
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 0,
+                "y": 600
+              }
+            }
+          ],
+          "patternIndex": 0,
+          "patternName": "Under",
+          "status": "success"
+        },
+        "name": "Under",
+        "native_uuid": "GaD36D",
+        "particle_distance_mm": 20,
+        "physics": {
+          "additional_collision_thickness_mm": 2.5,
+          "archived": false,
+          "grain_direction_deg": 0,
+          "layer": 0,
+          "mesh_counts_native": {
+            "Face Count": "1054",
+            "Mesh Type": "Triangle",
+            "Vertex Count": "570"
+          },
+          "mesh_type": "Triangle",
+          "particle_distance_mm": 20,
+          "shrinkage_height_pct": 100,
+          "shrinkage_native": {
+            "Height": "100.000000",
+            "Width": "100.000000"
+          },
+          "shrinkage_width_pct": 100,
+          "solidify": false,
+          "solidify_strengthen": 534070.75,
+          "solidify_strengthen_unset_sentinel": true,
+          "unavailable": {},
+          "units": {
+            "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+            "grain_direction_deg": "degrees"
+          },
+          "uv_back_expansion": false,
+          "uv_side_expansion": false,
+          "write_only_without_getter": [
+            "strengthen",
+            "freeze",
+            "hide_3d",
+            "lock"
+          ]
+        },
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "dispatched_at": 1791316280403,
+  "command_kinds": [
+    "pattern.get"
+  ],
+  "step_count": 1
+}

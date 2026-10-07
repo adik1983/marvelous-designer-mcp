@@ -1,0 +1,694 @@
+{
+  "operation_id": "jacket-219a-77-pd-fine",
+  "arguments_hash": "98b1861b823d6ad8c731da6557b228691311fa4be9374537b7031b71daed9f67",
+  "document_id": "doc-4f402c17c74d4903204b6d9b",
+  "expected_observation": "obs-e3cf97cb8ce7218085c0af4e272cb158",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-4f402c17c74d4903204b6d9b",
+  "requested_observation": "obs-4326d78e872c07bc3e6876985f84bb48",
+  "status": "succeeded",
+  "created_at": 1791306027250,
+  "updated_at": 1791306027708,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "98b1861b823d6ad8c731da6557b228691311fa4be9374537b7031b71daed9f67",
+      "completed_at": 1791306027.608781,
+      "operation_id": "jacket-219a-77-pd-fine",
+      "result": {
+        "bulk_particle_distance": true,
+        "checks": {
+          "0.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "1.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "10.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "2.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "3.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "4.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "5.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "6.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "7.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "8.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          },
+          "9.particle_distance_mm": {
+            "actual": 10,
+            "expected": 10,
+            "status": "matched"
+          }
+        },
+        "native_calls": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "6103",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "3150"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 1,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "6137",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "3167"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 2,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "12590",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "6419"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 3,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "5762",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "2960"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 4,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "5790",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "2974"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 5,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "662",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "385"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 6,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "543",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "305"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 7,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "543",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "305"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 8,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "1884",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "1055"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 9,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "830",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "448"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 10,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 0,
+              "mesh_counts_native": {
+                "Face Count": "838",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "452"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 10,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          }
+        ],
+        "requested": {
+          "particle_distance_mm": 10
+        },
+        "targets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "workflow_note": "Layers above 0 are a build-time aid; collapse trims to layer 0 and re-simulate before final export (community-measured)."
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "per_pattern_native_getter_readback",
+          "native_uuid_order_preserved"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "SetParticleDistanceOfPatterns scope (all vs selected) beyond per-pattern readback",
+          "simulation effect"
+        ]
+      },
+      "before": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-4326d78e872c07bc3e6876985f84bb48",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 11,
+        "sewing_count": 29,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 1
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 1
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 1
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 1
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 1
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 1
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+            "fabric_index": 1
+          },
+          {
+            "index": 10,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "01402574-ca1d-4918-96fb-d1643c675b0d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-e3cf97cb8ce7218085c0af4e272cb158",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 11,
+        "sewing_count": 29,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 1
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 1
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 1
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 1
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 1
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 1
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+            "fabric_index": 1
+          },
+          {
+            "index": 10,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "01402574-ca1d-4918-96fb-d1643c675b0d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791306027316,
+  "command_kinds": [
+    "pattern.physics.set"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "kind": "fabric.physics.get",
+    "description": "Read a fabric's complete physics through MD's JSON fabric export: named values (weight g/m2, thickness mm, friction, damping, stretch/shear/bending/buckling weft and warp), every scalar raw mapPhysical key, roll width, production shrinkage and the scalar render-face parameters. Fabrics downloaded from CLO-SET/CLOSET CONNECT are protected (MD refuses their JSON export with a blocking dialog): they are detected first and refused with protected_fabric, without opening any dialog.",
+    "mutating": false,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "fabric.physics.get"},
+        "fabric_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Global fabric index (md_fabric_get / md_fabric_manage get)."},
+        "expected_name": {"type": "string", "minLength": 1, "maxLength": 256}
+      },
+      "required": ["kind", "fabric_index"]
+    },
+    "api_symbols": [
+      "fabric_api.ExportFabric", "fabric_api.ExportZFab", "fabric_api.GetFabricInformation", "fabric_api.GetFabricName",
+      "fabric_api.GetFabricCount"
+    ],
+    "verification": "file_verified"
+  },
+  {
+    "kind": "fabric.physics",
+    "description": "Set or create fabric physics (MD has no physics setters): exports the fabric as JSON, changes the requested values, loads it back and verifies every value by a fresh export. set: replaces the fabric in place (index, name and pattern assignments stay; optional recovery_path saves the project first). create: appends a new fabric from base_fabric_index (editable) or MD's default fabric template, optionally combined with the look (textures, colours) of look_from_fabric_index via MD's CombineZfab (works with protected CLO-SET fabrics; physics then reported via information Weight/Thickness). Protected CLO-SET fabrics cannot be edited in place (protected_fabric). Simulate again to see the drape effect.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "fabric.physics"},
+        "action": {"type": "string", "enum": ["set", "create"], "description": "Allowed: set, create."},
+        "fabric_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "set: fabric to change."},
+        "expected_name": {"type": "string", "minLength": 1, "maxLength": 256, "description": "set: guard against index shifts."},
+        "name": {"type": "string", "minLength": 1, "maxLength": 128, "description": "create: name of the new fabric."},
+        "base_fabric_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "create: editable fabric to start from (default: MD default fabric template)."},
+        "look_from_fabric_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "create: keep this fabric's look (CombineZfab)."},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "set: optional .zprj under artifacts/ saved first."},
+        "physical": {"type": "object", "additionalProperties": false, "minProperties": 1, "properties": {"weight_gsm": {"type": "number", "minimum": 1, "maximum": 3000, "description": "Fabric weight g/m2 (fDensity)."}, "thickness_mm": {"type": "number", "minimum": 0.01, "maximum": 50}, "friction": {"type": "number", "minimum": 0, "maximum": 10}, "internal_damping": {"type": "number", "minimum": 0, "maximum": 10}, "stretch_weft": {"type": "number", "minimum": 0, "maximum": 1000000000.0}, "stretch_warp": {"type": "number", "minimum": 0, "maximum": 1000000000.0}, "bending_weft": {"type": "number", "minimum": 0, "maximum": 1000000000.0}, "bending_warp": {"type": "number", "minimum": 0, "maximum": 1000000000.0}, "buckling_ratio_weft": {"type": "number", "minimum": 0, "maximum": 1}, "buckling_ratio_warp": {"type": "number", "minimum": 0, "maximum": 1}, "buckling_stiffness_weft": {"type": "number", "minimum": 0, "maximum": 1000000000.0}, "buckling_stiffness_warp": {"type": "number", "minimum": 0, "maximum": 1000000000.0}}, "description": "Named physical values (raw MD solver units except weight_gsm and thickness_mm; read current values with md_fabric_physics_get)."},
+        "raw_physical": {"type": "object", "minProperties": 1, "maxProperties": 64, "additionalProperties": true, "description": "Any other scalar mapPhysical key from md_fabric_physics_get raw_physical, same type as the current value. Shear: fHK, fLeftShearK(_v2), fRightShearK_v2; bias bending: fBhK, fBLeftShearK(_v2), fBRightShearK_v2; nonlinearity exponents fexp*."},
+        "render": {"type": "object", "minProperties": 1, "maxProperties": 64, "additionalProperties": true, "description": "Scalar render-face keys from md_fabric_physics_get render (fur, SSS, iridescence, IOR, displacement ...), applied to every face and colorway. Colours/maps: use md_material_properties."},
+        "width_mm": {"type": "number", "minimum": 10, "maximum": 100000, "description": "Fabric roll width (fWidth)."},
+        "shrinkage_warp_pct": {"type": "number", "minimum": -50, "maximum": 50, "description": "Production shrinkage warp % (fProductionWarpPercent)."},
+        "shrinkage_weft_pct": {"type": "number", "minimum": -50, "maximum": 50, "description": "Production shrinkage weft % (fProductionWeftPercent)."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "fabric_api.ExportFabric", "fabric_api.ExportZFab", "fabric_api.ReplaceFabric", "fabric_api.AddFabric",
+      "fabric_api.SetFabricName", "fabric_api.GetFabricName", "fabric_api.GetFabricCount",
+      "fabric_api.GetFabricInformation", "fabric_api.CombineZfab", "export_api.ExportZPrj", "fabric_api.DeleteFabric"
+    ],
+    "verification": "native_readback"
+  }
+]

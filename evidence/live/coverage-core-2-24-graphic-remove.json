@@ -1,0 +1,78 @@
+{
+  "operation_id": "coverage-core-2-24-graphic-remove",
+  "arguments_hash": "f5d551d243dd281f034e15171e6fdabf5352e3466d4fbe4eec950f139a1db56a",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "requested_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "status": "succeeded",
+  "created_at": 1791309356475,
+  "updated_at": 1791309356634,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "f5d551d243dd281f034e15171e6fdabf5352e3466d4fbe4eec950f139a1db56a",
+      "completed_at": 1791309356.577301,
+      "operation_id": "coverage-core-2-24-graphic-remove",
+      "result": {
+        "colorway_index": 0,
+        "graphic_style_count_after": 0,
+        "graphic_style_count_before": 1,
+        "graphic_style_index": 0,
+        "mode": "pattern_and_browser",
+        "name": "Probe_Graphic",
+        "native": {
+          "message": "Graphic style deleted From Object browser successfully",
+          "status": "Success"
+        },
+        "native_mode": 2,
+        "native_status": "success",
+        "note": "Graphic style indices above the removed index shift down by one.",
+        "pattern_indices_before": [
+          0
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_status_success",
+          "graphic_style_count_decrement"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "other colorways' graphic lists"
+        ]
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309356545,
+  "command_kinds": [
+    "graphic.remove"
+  ],
+  "step_count": 1
+}

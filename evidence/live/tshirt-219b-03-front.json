@@ -1,0 +1,669 @@
+{
+  "operation_id": "tshirt-219b-03-front",
+  "arguments_hash": "c758864df134e8b93597b4a6fb56896549adfe9c2fbde3aebfd53d6bc890bd3a",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-da5f422b379d8de8e9ab12482e18d204",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-82aa0b8db181d701d6399e6e47004342",
+  "status": "succeeded",
+  "created_at": 1791303822308,
+  "updated_at": 1791303822460,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "c758864df134e8b93597b4a6fb56896549adfe9c2fbde3aebfd53d6bc890bd3a",
+      "completed_at": 1791303822.444362,
+      "operation_id": "tshirt-219b-03-front",
+      "result": {
+        "area_basis": "control polygon through all outline points",
+        "area_native": 291921.59375,
+        "bounds_native": {
+          "Height": "660.000000",
+          "Width": "500.000000"
+        },
+        "curve_note": "Spline interiors are not exposed by GetPatternInputInformation; curved lines are verified by chord-length bounds only",
+        "curve_shape_verified": false,
+        "edge_lengths_mm": [
+          500,
+          430,
+          237.6609344482422,
+          101.98039245605469,
+          280.77447509765625,
+          101.98039245605469,
+          237.66094970703125,
+          430
+        ],
+        "expected_area_mm2": 292385,
+        "fabric_index": 0,
+        "index": 0,
+        "information": {
+          "id": 2826,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "TShirt_Front",
+          "thumbnail": "pattern2d_0.png",
+          "uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "8"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 500,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 430,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 237.6609344482422,
+                      "Line type": ""
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 101.98039245605469,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "4",
+                      "Line length": 280.77447509765625,
+                      "Line type": ""
+                    },
+                    {
+                      "Line index": "5",
+                      "Line length": 101.98039245605469,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "6",
+                      "Line length": 237.66094970703125,
+                      "Line type": ""
+                    },
+                    {
+                      "Line index": "7",
+                      "Line length": 430,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "8"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": -250,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 250,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 250,
+                      "Point positionY": 430
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 190,
+                      "Point positionY": 640
+                    },
+                    {
+                      "Point index": "4",
+                      "Point positionX": 90,
+                      "Point positionY": 660
+                    },
+                    {
+                      "Point index": "5",
+                      "Point positionX": -90,
+                      "Point positionY": 660
+                    },
+                    {
+                      "Point index": "6",
+                      "Point positionX": -190,
+                      "Point positionY": 640
+                    },
+                    {
+                      "Point index": "7",
+                      "Point positionX": -250,
+                      "Point positionY": 430
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "TShirt_Front",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "8"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 500,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 430,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 237.6609344482422,
+                  "Line type": ""
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 101.98039245605469,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "4",
+                  "Line length": 280.77447509765625,
+                  "Line type": ""
+                },
+                {
+                  "Line index": "5",
+                  "Line length": 101.98039245605469,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "6",
+                  "Line length": 237.66094970703125,
+                  "Line type": ""
+                },
+                {
+                  "Line index": "7",
+                  "Line length": 430,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "TShirt_Front",
+              "PointList": [
+                {
+                  "Point count": "8"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": -250,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 250,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 250,
+                  "Point positionY": 430
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 190,
+                  "Point positionY": 640
+                },
+                {
+                  "Point index": "4",
+                  "Point positionX": 90,
+                  "Point positionY": 660
+                },
+                {
+                  "Point index": "5",
+                  "Point positionX": -90,
+                  "Point positionY": 660
+                },
+                {
+                  "Point index": "6",
+                  "Point positionX": -190,
+                  "Point positionY": 640
+                },
+                {
+                  "Point index": "7",
+                  "Point positionX": -250,
+                  "Point positionY": 430
+                }
+              ]
+            }
+          ]
+        },
+        "line_count": 8,
+        "line_information": {
+          "boundingBox": {
+            "height": 660,
+            "maxX": 250,
+            "maxY": 660,
+            "minX": -250,
+            "minY": 0,
+            "width": 500
+          },
+          "lineCount": 8,
+          "lines": [
+            {
+              "end": {
+                "x": 250,
+                "y": 0
+              },
+              "length": 500,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 0,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": -250,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 250,
+                "y": 430
+              },
+              "length": 430,
+              "lineIndex": 1,
+              "location": "bottom-right",
+              "mid": {
+                "x": 250,
+                "y": 215
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.32575756311416626
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 250,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 190,
+                "y": 640
+              },
+              "length": 237.6609344482422,
+              "lineIndex": 2,
+              "location": "top-right",
+              "mid": {
+                "x": 220,
+                "y": 535
+              },
+              "midNorm": {
+                "x": 0.9399999976158142,
+                "y": 0.810606062412262
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 250,
+                "y": 430
+              }
+            },
+            {
+              "end": {
+                "x": 90,
+                "y": 660
+              },
+              "length": 101.98039245605469,
+              "lineIndex": 3,
+              "location": "top-right",
+              "mid": {
+                "x": 140,
+                "y": 650
+              },
+              "midNorm": {
+                "x": 0.7799999713897705,
+                "y": 0.9848484992980957
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 190,
+                "y": 640
+              }
+            },
+            {
+              "end": {
+                "x": -90,
+                "y": 660
+              },
+              "length": 280.77447509765625,
+              "lineIndex": 4,
+              "location": "top",
+              "mid": {
+                "x": 0,
+                "y": 660
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 90,
+                "y": 660
+              }
+            },
+            {
+              "end": {
+                "x": -190,
+                "y": 640
+              },
+              "length": 101.98039245605469,
+              "lineIndex": 5,
+              "location": "top-left",
+              "mid": {
+                "x": -140,
+                "y": 650
+              },
+              "midNorm": {
+                "x": 0.2199999988079071,
+                "y": 0.9848484992980957
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": -90,
+                "y": 660
+              }
+            },
+            {
+              "end": {
+                "x": -250,
+                "y": 430
+              },
+              "length": 237.66094970703125,
+              "lineIndex": 6,
+              "location": "top-left",
+              "mid": {
+                "x": -220,
+                "y": 535
+              },
+              "midNorm": {
+                "x": 0.05999999865889549,
+                "y": 0.810606062412262
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": -190,
+                "y": 640
+              }
+            },
+            {
+              "end": {
+                "x": -250,
+                "y": 0
+              },
+              "length": 430,
+              "lineIndex": 7,
+              "location": "bottom-left",
+              "mid": {
+                "x": -250,
+                "y": 215
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.32575756311416626
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": -250,
+                "y": 430
+              }
+            }
+          ],
+          "patternIndex": 0,
+          "patternName": "TShirt_Front",
+          "status": "success"
+        },
+        "lines": [
+          {
+            "chord_mm": 500,
+            "curved": false,
+            "end_point": 1,
+            "native_length_mm": 500,
+            "start_point": 0
+          },
+          {
+            "chord_mm": 430,
+            "curved": false,
+            "end_point": 2,
+            "native_length_mm": 430,
+            "start_point": 1
+          },
+          {
+            "chord_mm": 236.52374313582882,
+            "curved": true,
+            "end_point": 7,
+            "native_length_mm": 237.6609344482422,
+            "start_point": 2
+          },
+          {
+            "chord_mm": 101.9803902718557,
+            "curved": false,
+            "end_point": 8,
+            "native_length_mm": 101.98039245605469,
+            "start_point": 7
+          },
+          {
+            "chord_mm": 279.2242407306533,
+            "curved": true,
+            "end_point": 16,
+            "native_length_mm": 280.77447509765625,
+            "start_point": 8
+          },
+          {
+            "chord_mm": 101.9803902718557,
+            "curved": false,
+            "end_point": 17,
+            "native_length_mm": 101.98039245605469,
+            "start_point": 16
+          },
+          {
+            "chord_mm": 236.52374313582885,
+            "curved": true,
+            "end_point": 22,
+            "native_length_mm": 237.66094970703125,
+            "start_point": 17
+          },
+          {
+            "chord_mm": 430,
+            "curved": false,
+            "end_point": 0,
+            "native_length_mm": 430,
+            "start_point": 22
+          }
+        ],
+        "name": "TShirt_Front",
+        "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": -250,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 250,
+            "y": 0
+          },
+          {
+            "kind": "corner",
+            "x": 250,
+            "y": 430
+          },
+          {
+            "kind": "spline",
+            "x": 215,
+            "y": 445
+          },
+          {
+            "kind": "spline",
+            "x": 200,
+            "y": 480
+          },
+          {
+            "kind": "spline",
+            "x": 196,
+            "y": 540
+          },
+          {
+            "kind": "spline",
+            "x": 194,
+            "y": 600
+          },
+          {
+            "kind": "corner",
+            "x": 190,
+            "y": 640
+          },
+          {
+            "kind": "corner",
+            "x": 90,
+            "y": 660
+          },
+          {
+            "kind": "spline",
+            "x": 80,
+            "y": 620
+          },
+          {
+            "kind": "spline",
+            "x": 55,
+            "y": 590
+          },
+          {
+            "kind": "spline",
+            "x": 28,
+            "y": 575
+          },
+          {
+            "kind": "spline",
+            "x": 0,
+            "y": 570
+          },
+          {
+            "kind": "spline",
+            "x": -28,
+            "y": 575
+          },
+          {
+            "kind": "spline",
+            "x": -55,
+            "y": 590
+          },
+          {
+            "kind": "spline",
+            "x": -80,
+            "y": 620
+          },
+          {
+            "kind": "corner",
+            "x": -90,
+            "y": 660
+          },
+          {
+            "kind": "corner",
+            "x": -190,
+            "y": 640
+          },
+          {
+            "kind": "spline",
+            "x": -194,
+            "y": 600
+          },
+          {
+            "kind": "spline",
+            "x": -196,
+            "y": 540
+          },
+          {
+            "kind": "spline",
+            "x": -200,
+            "y": 480
+          },
+          {
+            "kind": "spline",
+            "x": -215,
+            "y": 445
+          },
+          {
+            "kind": "corner",
+            "x": -250,
+            "y": 430
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm",
+          "native_curved_line_length_bounds_mm"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-82aa0b8db181d701d6399e6e47004342",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 0,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-da5f422b379d8de8e9ab12482e18d204",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 1,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303822370,
+  "command_kinds": [
+    "pattern.create"
+  ],
+  "step_count": 1
+}

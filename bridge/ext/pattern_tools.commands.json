@@ -1,0 +1,242 @@
+[
+  {
+    "kind": "pattern.inspect",
+    "description": "Read-only pattern inspection. pattern: raw native rows (CLO docs: outline = segment endpoints, mm from the bbox top-left, Y down; internal shapes/baselines = pseudo-bounding-box frame, Y down, keyed by 0-based list index) plus a frame test per group (points_abs in the absolute frame of pattern.create, mm, Y up, when identified), 2D position, category, classification, piece fabric index, links, selection. overview: all patterns plus selection, linked/unused-single lists, object browser context. components, seam_groups (assemblies by seamline connectivity), on_body (upper/lower body labels), lookup (index by name), intersections (2D segments vs. an offline computation), settings (hi-res tolerance [min,max] mm, normal blending, pin count, 2D snapshot options).",
+    "mutating": false,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.inspect"},
+        "action": {"type": "string", "enum": ["pattern", "overview", "components", "seam_groups", "on_body", "lookup", "intersections", "settings"], "description": "Allowed: pattern, overview, components, seam_groups, on_body, lookup, intersections, settings."},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "pattern (required); components (omit = all)."},
+        "component_types": {"type": "array", "items": {"type": "string", "enum": ["button", "buttonhole", "graphic", "print", "zipper", "trim"], "description": "Allowed: button, buttonhole, graphic, print, zipper, trim."}, "maxItems": 6, "uniqueItems": true, "description": "components: filter (empty = all)."},
+        "include_attachments": {"type": "boolean", "description": "seam_groups only (semantics unverified)."},
+        "include_components": {"type": "boolean", "description": "seam_groups only."},
+        "pattern_name": {"type": "string", "minLength": 1, "maxLength": 256, "description": "lookup."},
+        "seam_group_name": {"type": "string", "minLength": 1, "maxLength": 256, "description": "lookup."},
+        "lines": {"type": "array", "minItems": 2, "maxItems": 64, "description": "intersections: 2D segments in mm.", "items": {"type": "object", "additionalProperties": false, "required": ["x1", "y1", "x2", "y2"], "properties": {"x1": {"type": "number", "minimum": -100000, "maximum": 100000}, "y1": {"type": "number", "minimum": -100000, "maximum": 100000}, "x2": {"type": "number", "minimum": -100000, "maximum": 100000}, "y2": {"type": "number", "minimum": -100000, "maximum": 100000}}}},
+        "snapshot_mode": {"type": "integer", "enum": [0, 1], "description": "settings. Allowed: 0 (2D pattern window, default), 1 (print layout window)."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "pattern_api.GetPatternOutlinePoints", "pattern_api.GetPatternInternalShapePoints",
+      "pattern_api.GetPatternBaselinePoints", "pattern_api.GetPatternPiecePos", "pattern_api.GetPatternPieceCategory",
+      "pattern_api.GetPatternPieceClassification", "pattern_api.GetPatternPieceFabricIndex",
+      "pattern_api.GetLinkedPatternIndex", "pattern_api.GetLinkedPatternLists", "pattern_api.GetSelectedPattern",
+      "pattern_api.GetSelectedPatternViaIndex", "pattern_api.GetUnusedSinglePatterns", "pattern_api.GetPatternSize",
+      "pattern_api.GetPatternComponents", "pattern_api.GetPatternGroupsBySeamlineConnectivity",
+      "pattern_api.GetPatternOnBodyDetails", "pattern_api.GetPatternIndex",
+      "pattern_api.GetSeamlinePairGroupIndexFromName", "pattern_api.GetSeamlinePairGroupName",
+      "utility_api.GetIntersectionPoints", "utility_api.GetObjectBrowserContext", "pattern_api.GetHiResTolerance",
+      "utility_api.GetNormalBlendingMethod", "pattern_api.GetPinListSize", "utility_api.GetPatternSnapShotImageOption",
+      "utility_api.GetPatternSnapShotInformationOption", "utility_api.GetPatternSnapShotLineOption",
+      "utility_api.GetPatternSnapShotSizeOption", "pattern_api.GetPatternLineInfo",
+      "utility_api.GetInternalShapeInformation"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "pattern.edit",
+    "description": "2D pattern edits with readbacks. delete_line/delete_point (outline indices; pre-validated), to_base_line/to_internal_line (shape_index = child index, e.g. internal_line.create child_index), unfold (along an outline line), distribute_lines (internal lines between two outline lines), flip_normal (toggle face side), set_position/move (GetPatternPiecePos frame, mm), copy_to, layer_clone, instance (linked copy), symmetry (by name; pattern.symmetry covers indices), create_base_shape (absolute frame points). recovery_path (optional) saves a .zprj first. Count-changing actions return every pattern afterwards (indices may shift).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.edit"},
+        "action": {"type": "string", "enum": ["delete_line", "delete_point", "to_base_line", "to_internal_line", "cut", "merge", "unfold", "trace_baseline", "distribute_lines", "flip_normal", "set_position", "move", "copy_to", "layer_clone", "instance", "symmetry", "create_base_shape"], "description": "Allowed: delete_line, delete_point, to_base_line, to_internal_line, cut, merge, unfold, trace_baseline, distribute_lines, flip_normal, set_position, move, copy_to, layer_clone, instance, symmetry, create_base_shape."},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "pattern_name": {"type": "string", "minLength": 1, "maxLength": 256, "description": "unfold/instance (instead of pattern_index); symmetry (required). Must be unique."},
+        "other_pattern_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "merge."},
+        "line_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Outline line (GetPatternLineInfo)."},
+        "point_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Straight outline point (PointList)."},
+        "shape_index": {"type": "integer", "minimum": -1, "maximum": 999, "description": "Child shape index for to_base_line/to_internal_line (e.g. md_internal_line_create child_index)."},
+        "line_indices": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 999}, "minItems": 2, "maxItems": 2, "description": "distribute_lines: the two outline lines."},
+        "count": {"type": "integer", "minimum": 1, "maximum": 100, "description": "distribute_lines."},
+        "flags": {"type": "array", "items": {"type": "boolean"}, "minItems": 3, "maxItems": 3, "description": "distribute_lines: [straight lines, perpendicular direction (reverses the target line), graduate segment lengths (extend to the outline)]; default all false."},
+        "indices": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 999}, "minItems": 1, "maxItems": 1000, "uniqueItems": true, "description": "flip_normal."},
+        "x_mm": {"type": "number", "minimum": -100000, "maximum": 100000, "description": "Target (set_position, copy_to, layer_clone relative=false) or offset (move, layer_clone)."},
+        "y_mm": {"type": "number", "minimum": -100000, "maximum": 100000},
+        "relative": {"type": "boolean", "description": "layer_clone: true = offset (default), false = position."},
+        "flag": {"type": "boolean", "description": "cut: Cut & Sew (pieces stay sewn); unfold: half symmetry; layer_clone: clone under. Default false."},
+        "with_sewing": {"type": "boolean", "description": "symmetry (default true)."},
+        "points": {"type": "array", "minItems": 2, "maxItems": 128, "description": "create_base_shape: absolute 2D points (mm).", "items": {"type": "object", "additionalProperties": false, "required": ["x", "y"], "properties": {"x": {"type": "number", "minimum": -10000, "maximum": 10000}, "y": {"type": "number", "minimum": -10000, "maximum": 10000}, "kind": {"type": "string", "enum": ["corner", "spline"], "description": "Allowed: corner, spline."}}}},
+        "closed": {"type": "boolean", "description": "create_base_shape (default false)."},
+        "recovery_path": {"type": "string", "maxLength": 4096, "description": "New .zprj saved before the edit."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "pattern_api.DeleteLine", "pattern_api.DeletePoint", "pattern_api.ConvertToBaseLine",
+      "pattern_api.ConvertToInternalLine", "pattern_api.CutPatternAlongInternalShapes", "pattern_api.MergeSewnPatterns",
+      "pattern_api.UnfoldPatternPiece", "pattern_api.UnfoldPatternPieceWithPatternName",
+      "pattern_api.TraceBaselineAsInternalShape", "pattern_api.DistribueInternalLinesbetweenSegments",
+      "pattern_api.FlipPatternNormal", "pattern_api.SetPatternPiecePos", "pattern_api.SetPatternPieceMove",
+      "pattern_api.CopyPatternPiecePos", "pattern_api.LayerClonePatternPieceMove",
+      "pattern_api.LayerClonePatternPiecePos", "pattern_api.InstancePatternPiece",
+      "pattern_api.InstancePatternPieceWithPatternName", "pattern_api.SymmetryPatternPieceWithPatternName",
+      "pattern_api.CreateBaseShapeWithPoints", "pattern_api.GetPatternPiecePos", "pattern_api.GetPatternBaselinePoints",
+      "pattern_api.GetLinkedPatternIndex", "pattern_api.GetPatternLineInfo", "pattern_api.GetPatternInputInformation",
+      "pattern_api.GetPatternPieceArea", "utility_api.GetInternalShapeInformation", "export_api.ExportZPrj"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "pattern.props",
+    "description": "Pattern properties with getter readback: archive, category (int), classification (text), piece_fabric_index, select (index/indices/all_patterns or pattern_name; replaces the selection unless keep_previous_selection; cannot deselect; every pattern read back). hi_res_tolerance: [min,max] mm range of the Hi-Res Garment dialog per type (global preference). normal_blending: global method index.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.props"},
+        "action": {"type": "string", "enum": ["archive", "category", "classification", "piece_fabric_index", "select", "activate_all", "hi_res_tolerance", "normal_blending"], "description": "Allowed: archive, category, classification, piece_fabric_index, select, activate_all, hi_res_tolerance, normal_blending."},
+        "index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "indices": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 999}, "minItems": 1, "maxItems": 1000, "uniqueItems": true},
+        "all_patterns": {"type": "boolean", "description": "Must be true when given."},
+        "pattern_name": {"type": "string", "minLength": 1, "maxLength": 256, "description": "select only."},
+        "archived": {"type": "boolean"},
+        "category": {"type": "integer", "minimum": 0, "maximum": 100},
+        "classification": {"type": "string", "minLength": 1, "maxLength": 256},
+        "fabric_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "selected": {"type": "boolean", "description": "select: only true (the API cannot deselect)."},
+        "keep_previous_selection": {"type": "boolean", "description": "select: keep the current selection (default false = replace)."},
+        "activate": {"type": "boolean", "description": "activate_all: true = activate, false = deactivate."},
+        "include_sewing": {"type": "boolean", "description": "activate_all: also toggle the connected sewing (default false)."},
+        "tolerance_type": {"type": "string", "enum": ["particle_distance", "collision_thickness", "skin_offset"], "description": "Allowed: particle_distance, collision_thickness, skin_offset."},
+        "range_mm": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1000}, "minItems": 2, "maxItems": 2, "description": "[min, max] mm."},
+        "method": {"type": "integer", "minimum": 0, "maximum": 16, "description": "normal_blending method index (meanings undocumented)."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "pattern_api.SetPatternArchiveState", "pattern_api.GetPatternArchiveState", "pattern_api.SetPatternPieceCategory",
+      "pattern_api.GetPatternPieceCategory", "pattern_api.SetPatternPieceClassification",
+      "pattern_api.GetPatternPieceClassification", "pattern_api.SetPatternPieceFabricIndex",
+      "pattern_api.GetPatternPieceFabricIndex", "pattern_api.SelectPatternViaIndex", "pattern_api.SelectPatternViaName",
+      "pattern_api.GetSelectedPatternViaIndex", "pattern_api.ActivateAllPatterns", "pattern_api.SetHiResTolerance",
+      "pattern_api.GetHiResTolerance", "utility_api.SetNormalBlendingMethod", "utility_api.GetNormalBlendingMethod",
+      "ApiTypes.HI_RES_TOLERANCE_TYPE"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "pattern.files",
+    "description": "Pattern files. export_cpx / convert_json_to_cpx (pattern JSON -> CPX, scene untouched) write under artifacts/; import_cpx (recovery_path required; verifies the pattern list changed). CPX calls return false on hosts without CPX support. snapshot_2d: ExportSnapshot2D image(s) under artifacts/ (PNG/JPEG checked). snapshot_options: set fields of the 2D snapshot option groups (names from pattern.inspect settings; value type must match the native field, enums by member name; size width/height in mm) with getter readback.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.files"},
+        "action": {"type": "string", "enum": ["export_cpx", "import_cpx", "convert_json_to_cpx", "snapshot_2d", "snapshot_options"], "description": "Allowed: export_cpx, import_cpx, convert_json_to_cpx, snapshot_2d, snapshot_options."},
+        "path": {"type": "string", "maxLength": 4096, "description": "Output (.cpx/.png/.jpg under artifacts/) or import_cpx input."},
+        "source_path": {"type": "string", "maxLength": 4096, "description": "convert_json_to_cpx: pattern JSON in the workspace."},
+        "recovery_path": {"type": "string", "maxLength": 4096, "description": "import_cpx: new .zprj saved first."},
+        "overwrite": {"type": "boolean"},
+        "snapshot_mode": {"type": "integer", "enum": [0, 1], "description": "Allowed: 0 (2D pattern window, default), 1 (print layout window)."},
+        "option_group": {"type": "string", "enum": ["image", "information", "line", "size"], "description": "Allowed: image, information, line, size."},
+        "values": {"type": "array", "minItems": 1, "maxItems": 64, "description": "snapshot_options: one of bool/number/text per field.", "items": {"type": "object", "additionalProperties": false, "required": ["field"], "properties": {
+          "field": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]{0,63}$", "description": "Native field name: letters, digits and underscores."},
+          "bool": {"type": "boolean"}, "number": {"type": "number", "minimum": -1000000, "maximum": 1000000}, "text": {"type": "string", "maxLength": 256}}}}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "pattern_api.ExportPatternCPX", "pattern_api.ImportPatternCPX", "pattern_api.ConvertPatternJSONToCPX", "export_api.ExportSnapshot2D",
+      "utility_api.GetPatternSnapShotImageOption", "utility_api.SetPatternSnapShotImageOption",
+      "utility_api.GetPatternSnapShotInformationOption", "utility_api.SetPatternSnapShotInformationOption",
+      "utility_api.GetPatternSnapShotLineOption", "utility_api.SetPatternSnapShotLineOption",
+      "utility_api.GetPatternSnapShotSizeOption", "utility_api.SetPatternSnapShotSizeOption", "export_api.ExportZPrj"
+    ],
+    "verification": "file_verified"
+  },
+  {
+    "kind": "sewing.create_partial",
+    "description": "Sew a sub-range of a line (AddSeamlinePairGroupPartial): start/end are fractions 0..1 of each line, start < end. No child = outline line; child_b only = outline-to-inner-shape overload; both = inner-to-inner (child = native inner-shape index, e.g. internal_line.create child_index). Rejects self-sewing and missing lines; maps the SeamlinePairGroupResult code; verifies group count and membership and records the pattern JSON LengthParams. Two CCW pieces face to face usually need direction_b=false.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "sewing.create_partial"},
+        "pattern_a": {"type": "integer", "minimum": 0, "maximum": 999},
+        "child_a": {"type": "integer", "minimum": 0, "maximum": 999},
+        "line_a": {"type": "integer", "minimum": 0, "maximum": 999},
+        "start_a": {"type": "number", "minimum": 0, "maximum": 1},
+        "end_a": {"type": "number", "minimum": 0, "maximum": 1},
+        "direction_a": {"type": "boolean", "description": "Default true."},
+        "pattern_b": {"type": "integer", "minimum": 0, "maximum": 999},
+        "child_b": {"type": "integer", "minimum": 0, "maximum": 999},
+        "line_b": {"type": "integer", "minimum": 0, "maximum": 999},
+        "start_b": {"type": "number", "minimum": 0, "maximum": 1},
+        "end_b": {"type": "number", "minimum": 0, "maximum": 1},
+        "direction_b": {"type": "boolean", "description": "Default true."},
+        "verify_with_pattern_json": {"type": "boolean", "description": "Default true."}
+      },
+      "required": ["kind", "pattern_a", "line_a", "start_a", "end_a", "pattern_b", "line_b", "start_b", "end_b"]
+    },
+    "api_symbols": [
+      "pattern_api.AddSeamlinePairGroupPartial", "pattern_api.GetSeamlinePairGroupListInPattern", "pattern_api.GetSeamlinePairGroupCount",
+      "pattern_api.GetPatternLineInfo", "pattern_api.GetLineLength", "pattern_api.ExportPatternJSON", "ApiTypes.SeamlinePairGroupResult"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "uv.place",
+    "description": "Place UV islands in a UV tile. Needs MD's UV data, which MD builds when the project is saved: before the first md_checkpoint_create/md_document_save the call is refused (precondition_failed). pattern: MovePatternToUVSpace packs one pattern into the tile, verified by its native toTile and the GetPatternUVSpace tile. non_fabric: MoveNonFabricObjectsToUVSpace packs the buttons/zippers/trims of the given patterns into the tile (no getter: verify with an OBJ export). offset_x/offset_y/padding: 0..1 of the tile; scale: pre-scale about the UV center; allow_rotation: 0/90/180/270. 2D identity, fabrics and sewing must stay unchanged.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "uv.place"},
+        "action": {"type": "string", "enum": ["pattern", "non_fabric"], "description": "Allowed: pattern, non_fabric."},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "pattern."},
+        "indices": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 999}, "minItems": 1, "maxItems": 1000, "uniqueItems": true, "description": "non_fabric."},
+        "tile_x": {"type": "integer", "minimum": 0, "maximum": 9},
+        "tile_y": {"type": "integer", "minimum": 0, "maximum": 9},
+        "offset_x": {"type": "number", "minimum": 0, "maximum": 1},
+        "offset_y": {"type": "number", "minimum": 0, "maximum": 1},
+        "allow_rotation": {"type": "boolean"},
+        "scale": {"type": "number", "minimum": 0.01, "maximum": 100, "description": "Default 1."},
+        "padding": {"type": "number", "minimum": 0, "maximum": 0.5},
+        "component_types": {"type": "array", "items": {"type": "string", "enum": ["button", "zipper", "trim"], "description": "Allowed: button, zipper, trim."}, "maxItems": 3, "uniqueItems": true, "description": "non_fabric filter (empty = all)."}
+      },
+      "required": ["kind", "action", "tile_x", "tile_y"]
+    },
+    "api_symbols": [
+      "pattern_api.MovePatternToUVSpace", "pattern_api.MoveNonFabricObjectsToUVSpace", "pattern_api.GetPatternUVSpace",
+      "pattern_api.GetAllStitchProperty"
+    ],
+    "verification": "native_uv_tile_readback"
+  },
+  {
+    "kind": "arrangement.tools",
+    "description": "3D arrangement and pins. redrape (ReDrape3DArrangement, default options), align_center (avatars and garment), set_apf (.apf file): 2D geometry must stay unchanged, cloth positions compared when readable. auto_hang: loads the garment (path) onto a hanger (second_path); recovery_path required; pattern list reported. remove_pin, remove_all_pins, add_validation_pins (four size values, meaning undocumented): verified by GetPinListSize.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "arrangement.tools"},
+        "action": {"type": "string", "enum": ["redrape", "align_center", "set_apf", "auto_hang", "remove_pin", "remove_all_pins", "add_validation_pins"], "description": "Allowed: redrape, align_center, set_apf, auto_hang, remove_pin, remove_all_pins, add_validation_pins."},
+        "path": {"type": "string", "maxLength": 4096, "description": "set_apf: .apf; auto_hang: garment .zprj (garment only) or .zpac."},
+        "second_path": {"type": "string", "maxLength": 4096, "description": "auto_hang: hanger .obj or .avt."},
+        "hang_type": {"type": "integer", "enum": [0, 1], "description": "auto_hang. Allowed: 0 (top hanger, default), 1 (bottom hanger)."},
+        "scale": {"type": "number", "minimum": 0.001, "maximum": 1000, "description": "auto_hang: .obj hanger import scale (file in cm -> 10)."},
+        "values": {"type": "array", "items": {"type": "number", "minimum": -100000, "maximum": 100000}, "minItems": 4, "maxItems": 4, "description": "add_validation_pins."},
+        "recovery_path": {"type": "string", "maxLength": 4096, "description": "auto_hang: new .zprj saved first."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.ReDrape3DArrangement", "utility_api.AlignAvatarsAndGarmentToCenter", "utility_api.SetAPF", "utility_api.AutoHang",
+      "pattern_api.RemovePin", "pattern_api.RemoveAllPins", "utility_api.AddPinsForFabricValidation", "pattern_api.GetPinListSize",
+      "pattern_api.GetArrangementList", "utility_api.GetClothPositions", "export_api.ExportZPrj"
+    ],
+    "verification": "native_readback"
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "operation_id": "mcp-live-baseline-001",
+  "document_id": "doc-94ea3c4d034cb995cbc64ac2",
+  "expected_observation": "obs-5215570631ac17c5c7e80b8aff1dae8e",
+  "commands": [
+    {
+      "kind": "document.save",
+      "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-panels-before.zprj"
+    },
+    {
+      "kind": "pattern.create",
+      "name": "mcp_pouch_back",
+      "units": "mm",
+      "space": "pattern_2d",
+      "outline": [
+        {
+          "x": 260,
+          "y": 0,
+          "kind": "corner"
+        },
+        {
+          "x": 460,
+          "y": 0,
+          "kind": "corner"
+        },
+        {
+          "x": 460,
+          "y": 250,
+          "kind": "corner"
+        },
+        {
+          "x": 260,
+          "y": 250,
+          "kind": "corner"
+        }
+      ]
+    },
+    {
+      "kind": "pattern.set",
+      "index": 0,
+      "particle_distance_mm": 15
+    },
+    {
+      "kind": "pattern.set",
+      "index": 1,
+      "particle_distance_mm": 15
+    },
+    {
+      "kind": "fabric.set",
+      "index": 0,
+      "name": "MCP_Test_Fabric"
+    },
+    {
+      "kind": "fabric.assign",
+      "fabric_index": 0,
+      "pattern_index": 0
+    },
+    {
+      "kind": "fabric.assign",
+      "fabric_index": 0,
+      "pattern_index": 1
+    },
+    {
+      "kind": "sewing.create",
+      "pattern_a": 0,
+      "line_a": 0,
+      "pattern_b": 1,
+      "line_b": 0,
+      "direction_a": true,
+      "direction_b": false
+    },
+    {
+      "kind": "sewing.create",
+      "pattern_a": 0,
+      "line_a": 1,
+      "pattern_b": 1,
+      "line_b": 1,
+      "direction_a": true,
+      "direction_b": false
+    },
+    {
+      "kind": "sewing.create",
+      "pattern_a": 0,
+      "line_a": 3,
+      "pattern_b": 1,
+      "line_b": 3,
+      "direction_a": true,
+      "direction_b": false
+    },
+    {
+      "kind": "simulation.step",
+      "steps": 5
+    },
+    {
+      "kind": "document.save",
+      "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.zprj"
+    },
+    {
+      "kind": "export.obj",
+      "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/mcp-sewn-panels.obj",
+      "thin": true,
+      "weld": "unwelded",
+      "scale": 1
+    }
+  ]
+}

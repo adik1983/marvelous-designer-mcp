@@ -1,0 +1,262 @@
+{
+  "operation_id": "tshirt-219b-27-sim-1",
+  "arguments_hash": "2bb98b3c20f9dba3a2de3a3044ec6da2298866f330e9d6f0544bed0efc9b72b6",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-f197df2529d3d73611c99cb08ff2bdc2",
+  "timeout_ms": 120000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-f197df2529d3d73611c99cb08ff2bdc2",
+  "status": "succeeded",
+  "created_at": 1791303834655,
+  "updated_at": 1791303841389,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "2bb98b3c20f9dba3a2de3a3044ec6da2298866f330e9d6f0544bed0efc9b72b6",
+      "completed_at": 1791303841.318911,
+      "operation_id": "tshirt-219b-27-sim-1",
+      "result": {
+        "calibration_chunk_steps": 10,
+        "cancellation": "between native chunks only",
+        "chunk_count": 9,
+        "chunk_steps": 100,
+        "chunks": [
+          {
+            "index": 0,
+            "probed": false,
+            "seconds": 0.8682,
+            "steps": 10,
+            "steps_completed_total": 10
+          },
+          {
+            "index": 1,
+            "max_displacement_mm": 231.236861154468,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 0.7249,
+            "steps": 100,
+            "steps_completed_total": 110,
+            "vertex_count": 3803
+          },
+          {
+            "index": 2,
+            "probed": false,
+            "seconds": 0.6693,
+            "steps": 100,
+            "steps_completed_total": 210
+          },
+          {
+            "index": 3,
+            "max_displacement_mm": 23.954906880569204,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 0.7135,
+            "steps": 100,
+            "steps_completed_total": 310,
+            "vertex_count": 3803
+          },
+          {
+            "index": 4,
+            "probed": false,
+            "seconds": 0.6663,
+            "steps": 100,
+            "steps_completed_total": 410
+          },
+          {
+            "index": 5,
+            "max_displacement_mm": 9.11286712693451,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 0.6744,
+            "steps": 100,
+            "steps_completed_total": 510,
+            "vertex_count": 3803
+          },
+          {
+            "index": 6,
+            "probed": false,
+            "seconds": 0.671,
+            "steps": 100,
+            "steps_completed_total": 610
+          },
+          {
+            "index": 7,
+            "max_displacement_mm": 10.57774166558466,
+            "probe_interval_chunks": 2,
+            "probed": true,
+            "seconds": 0.6733,
+            "steps": 100,
+            "steps_completed_total": 710,
+            "vertex_count": 3803
+          },
+          {
+            "index": 8,
+            "max_displacement_mm": 2.418944913764957,
+            "probe_interval_chunks": 1,
+            "probed": true,
+            "seconds": 0.5983,
+            "steps": 90,
+            "steps_completed_total": 800,
+            "vertex_count": 3803
+          }
+        ],
+        "cloth_positions_binding": "GetClothPositions(List[float]) -> None never fills the caller's list in MD 2026.1.149 (pybind copy); OBJ probe is the fallback",
+        "converged": false,
+        "convergence_observable": true,
+        "convergence_probe_requested": "auto",
+        "convergence_probe_used": "obj_export",
+        "convergence_rule": "max vertex displacement between consecutive probes (each probe interval spans probe_every_chunks full chunks, conservative) stays below settle_threshold_mm for settle_chunks probes",
+        "displacement_units": "cloth_positions: native mm; obj_export: OBJ units at scale 1.0 (expected mm, host unit audit pending)",
+        "elapsed_seconds": 6.5846,
+        "garment_quality_verified": false,
+        "last_max_displacement_mm": 2.418944913764957,
+        "min_steps": 300,
+        "probe_every_chunks": 2,
+        "probe_unavailable_reasons": {
+          "cloth_positions": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149"
+        },
+        "probes_run": 6,
+        "quality": {
+          "after": {
+            "available": true,
+            "mode": "gpu",
+            "quality": "normal",
+            "raw": [
+              0,
+              1
+            ]
+          },
+          "before": {
+            "available": true,
+            "mode": "gpu",
+            "quality": "normal",
+            "raw": [
+              0,
+              1
+            ]
+          },
+          "checks": {
+            "mode": {
+              "actual": 1,
+              "expected": 1,
+              "status": "matched"
+            },
+            "quality": {
+              "actual": 0,
+              "expected": 0,
+              "status": "matched"
+            }
+          },
+          "native_arguments": [
+            0,
+            1
+          ],
+          "requested": {
+            "mode": "gpu",
+            "quality": "normal"
+          }
+        },
+        "requested_steps": 800,
+        "settle_chunks": 2,
+        "settle_threshold_mm": 1.5,
+        "simulate_returned_true_per_chunk": true,
+        "steps_completed": 800,
+        "stop_reason": "completed"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_and_probe_measurement",
+        "checks": [
+          "native_simulate_returned_true_per_chunk",
+          "exact_completed_step_count",
+          "max_vertex_displacement_between_chunks_measured_by_obj_export"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "garment fit and drape quality",
+          "solver internal residuals",
+          "OBJ probe unit scale equals millimetres"
+        ]
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-f197df2529d3d73611c99cb08ff2bdc2",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-f197df2529d3d73611c99cb08ff2bdc2",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303834714,
+  "command_kinds": [
+    "simulation.run"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,313 @@
+{
+  "operation_id": "b1007-f-edit1",
+  "arguments_hash": "53c7f9981461e19c416cec09604172e858744d4645006696b455871b29cc11b1",
+  "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+  "expected_observation": "obs-287f8ad2459633e91000cff48b5bd7c4",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-6564a48c51e2e7d8b922aae6",
+  "requested_observation": "obs-ef49c874b6e25544c26f62de3aa2a837",
+  "status": "succeeded",
+  "created_at": 1791337326790,
+  "updated_at": 1791337327114,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "53c7f9981461e19c416cec09604172e858744d4645006696b455871b29cc11b1",
+      "completed_at": 1791337327.0972621,
+      "operation_id": "b1007-f-edit1",
+      "result": {
+        "base_lines": {
+          "dropped_copies": [
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Left",
+              "readable": true,
+              "removed": 1
+            },
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Right",
+              "readable": true,
+              "removed": 1
+            }
+          ],
+          "readback": {
+            "after": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "expected": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "status": "matched"
+          }
+        },
+        "button_counts": {
+          "json": {
+            "heads": 1,
+            "holes": 1
+          },
+          "native": {
+            "heads": 1,
+            "holes": 1
+          }
+        },
+        "edited_json": {
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/f1-edit.edited.json",
+          "sha256": "a8357419de8097435d36e75e58e59192b603ea8d273ede38345c672e56b420dc"
+        },
+        "fold": [
+          {
+            "angle_deg": 120,
+            "name": "Sewing_221492",
+            "seam_group": 0,
+            "strength": 8
+          }
+        ],
+        "operations_applied": [
+          {
+            "angle_deg": 0,
+            "distance_to_outline_mm": 100,
+            "item": 0,
+            "name": "B_Left",
+            "op": "button_add",
+            "pattern": 0,
+            "xy_mm": [
+              100,
+              200
+            ]
+          },
+          {
+            "angle_deg": 0,
+            "distance_to_outline_mm": 100,
+            "item": 0,
+            "name": "B_Right",
+            "op": "buttonhole_add",
+            "pattern": 1,
+            "xy_mm": [
+              360,
+              200
+            ]
+          },
+          {
+            "after": {
+              "angle_deg": 120,
+              "strength": 8
+            },
+            "before": {
+              "angle_deg": 180,
+              "strength": 5
+            },
+            "name": "Sewing_221492",
+            "op": "fold_set",
+            "seam_group": 0
+          }
+        ],
+        "patterns": [
+          {
+            "button_heads": [
+              [
+                100,
+                200,
+                0
+              ]
+            ],
+            "buttonholes": [],
+            "index": 0,
+            "name": "B_Left"
+          },
+          {
+            "button_heads": [],
+            "buttonholes": [
+              [
+                360,
+                200,
+                0
+              ]
+            ],
+            "index": 1,
+            "name": "B_Right"
+          }
+        ],
+        "physics_not_restored": [
+          {
+            "field": "layer",
+            "index": 0,
+            "value_before": 0
+          },
+          {
+            "field": "additional_collision_thickness_mm",
+            "index": 0,
+            "value_before": 2.5
+          },
+          {
+            "field": "shrinkage_width_pct",
+            "index": 0,
+            "value_before": 100
+          },
+          {
+            "field": "shrinkage_height_pct",
+            "index": 0,
+            "value_before": 100
+          },
+          {
+            "field": "particle_distance_mm",
+            "index": 0,
+            "value_before": 20
+          },
+          {
+            "field": "solidify",
+            "index": 0,
+            "value_before": false
+          },
+          {
+            "field": "solidify_strengthen",
+            "index": 0,
+            "value_before": 534070.75
+          },
+          {
+            "field": "layer",
+            "index": 1,
+            "value_before": 0
+          },
+          {
+            "field": "additional_collision_thickness_mm",
+            "index": 1,
+            "value_before": 2.5
+          },
+          {
+            "field": "shrinkage_width_pct",
+            "index": 1,
+            "value_before": 100
+          },
+          {
+            "field": "shrinkage_height_pct",
+            "index": 1,
+            "value_before": 100
+          },
+          {
+            "field": "particle_distance_mm",
+            "index": 1,
+            "value_before": 20
+          },
+          {
+            "field": "solidify",
+            "index": 1,
+            "value_before": false
+          },
+          {
+            "field": "solidify_strengthen",
+            "index": 1,
+            "value_before": 534070.75
+          }
+        ],
+        "physics_restored": [],
+        "readback_checks": {
+          "B_Left.ButtonHeadList": "matched",
+          "B_Left.ButtonHoleList": "matched",
+          "B_Left.NotchList.count": "matched",
+          "B_Left.OuterSeamAllowanceList.count": "matched",
+          "B_Right.ButtonHeadList": "matched",
+          "B_Right.ButtonHoleList": "matched",
+          "B_Right.NotchList.count": "matched",
+          "B_Right.OuterSeamAllowanceList.count": "matched",
+          "base_lines": "matched",
+          "fold.Sewing_221492": "matched",
+          "native_button_counts": "matched",
+          "seam_group_names": "matched"
+        },
+        "recovery": {
+          "bytes": 87676,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/f1-edit.zprj",
+          "sha256": "0666beeb8c0be081be02ac89ca26e1c7815ce790f9b907a6397ef0cfa87d65f2"
+        },
+        "side_effects": [
+          "the scene was replaced: 3D drape reset (patterns at their arrangement points), arrangement shape style back to Curved; simulate again",
+          "fabric list may gain a default 'FABRIC 1' at index 0 (fabric indices shift; assignments are kept by UUID)",
+          "the document is unsaved (project path cleared); save it with document.save",
+          "readable pattern physics were not restored (index space shifted by the imported button heads); see physics_not_restored"
+        ],
+        "trim_index_shift": {
+          "button_heads_ahead_of_patterns": 1,
+          "note": "ImportPatternJSON creates every button head as a trim ahead of all patterns in MD's trim-inclusive pattern index space (live MD 2026.1.219: GetAddlThicknessCollisionValue(0..k-1) read the k heads, AddGraphicStyleToPatternV2 on pattern 1 answered 'not a real pattern' with two heads, unchanged after save and reopen). Afterwards graphics and collision thickness must not be set by pattern index, and readable pattern physics are not restored."
+        },
+        "units": "mm in the pattern.create frame (pattern JSON ShapeInfo coordinates); angles in degrees"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "recovery_archive_saved",
+          "native_returned_true",
+          "pattern_names_and_order_preserved",
+          "json_readback_button_lists",
+          "notch_and_seam_allowance_counts_preserved",
+          "seam_group_names_preserved",
+          "json_readback_fold_data",
+          "native_button_pair_counts",
+          "base_line_not_duplicated"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "visible button rotation from fAngle (live 2026-10-07: 90 degrees kept in JSON, not visibly rotated in 3D)",
+          "fold angle/strength effect on the simulated drape",
+          "write-only pattern flags (strengthen, freeze, hide_3d, lock) are reset by the import"
+        ]
+      },
+      "before": {
+        "document_id": "doc-6564a48c51e2e7d8b922aae6",
+        "observation_id": "obs-ef49c874b6e25544c26f62de3aa2a837",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+        "observation_id": "obs-287f8ad2459633e91000cff48b5bd7c4",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 2,
+        "summarized": "full state: md_state_get",
+        "patterns": [
+          {
+            "index": 0,
+            "name": "B_Left",
+            "native_uuid": "pJwA1a",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "B_Right",
+            "native_uuid": "qIOsnT",
+            "fabric_index": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dispatched_at": 1791337326834,
+  "command_kinds": [
+    "pattern.json.edit"
+  ],
+  "step_count": 1
+}

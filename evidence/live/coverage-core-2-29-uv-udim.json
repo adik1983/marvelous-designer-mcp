@@ -1,0 +1,143 @@
+{
+  "operation_id": "coverage-core-2-29-uv-udim",
+  "arguments_hash": "d2c61ef33ef9b07a771bcd656e0f21eb58154cd0d20dafb5b2582d69d8fe94b8",
+  "document_id": "doc-07bc63162723e99c951d935a",
+  "expected_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-07bc63162723e99c951d935a",
+  "requested_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "status": "succeeded",
+  "created_at": 1791309359962,
+  "updated_at": 1791309360116,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "d2c61ef33ef9b07a771bcd656e0f21eb58154cd0d20dafb5b2582d69d8fe94b8",
+      "completed_at": 1791309360.062633,
+      "operation_id": "coverage-core-2-29-uv-udim",
+      "result": {
+        "checks": {
+          "0.tile": {
+            "actual": [
+              1,
+              0
+            ],
+            "expected": [
+              1,
+              0
+            ],
+            "status": "matched"
+          }
+        },
+        "expected_tile": [
+          1,
+          0
+        ],
+        "indices": [
+          0
+        ],
+        "native": {
+          "results": [
+            {
+              "bbox": {
+                "height": 1000,
+                "width": 750,
+                "x": 1000,
+                "y": 0
+              },
+              "fromTile": {
+                "x": 0,
+                "y": 0
+              },
+              "ok": true,
+              "patternIndex": 0,
+              "toTile": {
+                "x": 1,
+                "y": 0
+              }
+            }
+          ],
+          "status": "success"
+        },
+        "operation": "move_to_tile",
+        "patterns": [
+          {
+            "back_uv_expansion": true,
+            "index": 0,
+            "side_uv_expansion": true,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 1000,
+                "width": 750,
+                "x": 1000,
+                "y": 0
+              },
+              "native": {
+                "bbox": {
+                  "height": 1000,
+                  "width": 750,
+                  "x": 1000,
+                  "y": 0
+                },
+                "patternIndex": 0,
+                "status": "success",
+                "tile": {
+                  "x": 1,
+                  "y": 0
+                },
+                "uvSpace": 1
+              },
+              "tile": [
+                1,
+                0
+              ]
+            }
+          }
+        ],
+        "preserved_core_sha256": "a393d271d1a78f928dc0725960319f47245aa2f8dab50a80fbf5f80fa24fb5be"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_uv_tile_readback",
+          "observed_core_preserved"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "placement within the tile",
+          "fill ratio/padding units"
+        ]
+      },
+      "before": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309360029,
+  "command_kinds": [
+    "uv.udim"
+  ],
+  "step_count": 1
+}

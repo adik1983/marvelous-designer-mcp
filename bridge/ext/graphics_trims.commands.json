@@ -1,0 +1,242 @@
+[
+  {
+    "kind": "graphic.style",
+    "description": "Graphic (print) style library by style index (graphic.list). Actions: get (name, size, PBR map files), copy (independent copy, new index), open_file (.grp appended), import_image (import_mode style = new style from image, graphic = ImportAsGraphic), replace_image (image swap for all colorways, anchor held fixed; with colorway_index+width_mm+height_mm only that colorway at an explicit size), set_dimensions (width_mm/height_mm in mm; one side with keep_ratio scales the other), assign_to_graphic (set the style of placed graphic item graphic_index), set_base_color_map (current colorway only), desaturate (colorway_index, default 0), set_map / generate_map / delete_map (normal, displacement, opacity, roughness; metalness set only), unlink_colorways. Verified by getter readback; size and map getters read the current colorway, so readbacks for another colorway_index are reported, not enforced; base color image and desaturation readback need the Object Browser graphic entry to match the style name.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "graphic.style"},
+        "action": {"type": "string", "enum": ["get", "copy", "open_file", "import_image", "replace_image", "set_dimensions", "assign_to_graphic", "set_base_color_map", "desaturate", "set_map", "generate_map", "delete_map", "unlink_colorways"]},
+        "style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "Workspace input: .grp (open_file) or image."},
+        "import_mode": {"type": "string", "enum": ["style", "graphic"], "default": "style"},
+        "anchor": {"type": "string", "enum": ["center", "up", "right_up", "right", "right_down", "down", "left_down", "left", "left_up"], "default": "center"},
+        "colorway_index": {"type": "integer", "minimum": 0, "maximum": 99},
+        "width_mm": {"type": "number", "minimum": 0.1, "maximum": 10000},
+        "height_mm": {"type": "number", "minimum": 0.1, "maximum": 10000},
+        "keep_ratio": {"type": "boolean", "default": false},
+        "graphic_index": {"type": "integer", "minimum": 0, "maximum": 9999, "description": "assign_to_graphic: placed graphic item index."},
+        "assign_option": {"type": "string", "enum": ["current_colorway", "all_colorways_unlinked", "all_colorways_linked"]},
+        "enabled": {"type": "boolean"},
+        "map": {"type": "string", "enum": ["normal", "displacement", "opacity", "roughness", "metalness"]}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.CopyGraphicStyle", "utility_api.OpenGraphicStyleFileByIndex", "import_api.ImportGraphicStyleFromImage", "import_api.ImportAsGraphic",
+      "utility_api.ReplaceGraphicStyleFromImage", "utility_api.SetGraphicStyleDimensions", "utility_api.SetGraphicStyleWidth", "utility_api.SetGraphicStyleHeight",
+      "utility_api.SetGraphicStyleToGraphic", "utility_api.SetGraphicBaseColorMapTexture", "utility_api.SetGraphicStyleBaseColorMapTextureDesaturation",
+      "utility_api.GetGraphicNormalMapTexture", "utility_api.SetGraphicNormalMapTexture", "utility_api.AutoGenerateGraphicNormalMap", "utility_api.DeleteGraphicNormalMap",
+      "utility_api.GetGraphicDisplacementMapTexture", "utility_api.SetGraphicDisplacementMapTexture", "utility_api.AutoGenerateGraphicDisplacementMap",
+      "utility_api.DeleteGraphicDisplacementMap", "utility_api.GetGraphicOpacityMapTexture", "utility_api.SetGraphicOpacityMapTexture",
+      "utility_api.AutoGenerateGraphicOpacityMap", "utility_api.DeleteGraphicOpacityMap", "utility_api.GetGraphicRoughnessMapTexture",
+      "utility_api.SetGraphicRoughnessMapTexture", "utility_api.AutoGenerateGraphicRoughnessMap", "utility_api.DeleteGraphicRoughnessMap",
+      "utility_api.GetGraphicMetalnessMapTexture", "utility_api.SetGraphicMetalnessMapTexture", "utility_api.UnlinkGraphicStyleAllColorways",
+      "utility_api.GetGraphicStyleName", "utility_api.GetGraphicStyleDimensions", "utility_api.GetGraphicStyleCount", "utility_api.GetGraphicStyleListWithIndex",
+      "utility_api.GetGraphicStylePatternPieceIndices", "utility_api.GetTotalGraphicItemQuantity", "utility_api.GetMaterialProperties",
+      "utility_api.GetObjectBrowserItems", "utility_api.IsReadableImageFormat"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "graphic.place",
+    "description": "Place graphics with shape/anchor helpers. on_internal_shape fills the named internal shape (GetInternalShapeInformation name; names repeat per pattern and MD uses the first pattern having it) with the style (aspect ratio not kept; face front/back/both, z_offset). reposition moves a placed graphic so its anchor point lands at x_mm/y_mm in the pattern-local 2D frame (CLO: Y up), verified with placement points. draw_outline creates a closed internal shape along the graphic's corners (style_index placed on pattern_index) or along explicit corners (>= 3, pattern-local 2D), verified by the returned shape being listed on the pattern.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "graphic.place"},
+        "action": {"type": "string", "enum": ["on_internal_shape", "reposition", "draw_outline"]},
+        "style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "shape_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "face": {"type": "string", "enum": ["front", "back", "both"], "default": "front"},
+        "z_offset": {"type": "number", "minimum": -1000, "maximum": 1000, "default": 0},
+        "anchor": {"type": "string", "enum": ["center", "up", "right_up", "right", "right_down", "down", "left_down", "left", "left_up"], "default": "center"},
+        "x_mm": {"type": "number", "minimum": -10000, "maximum": 10000},
+        "y_mm": {"type": "number", "minimum": -10000, "maximum": 10000},
+        "corners": {"type": "array", "minItems": 3, "maxItems": 64, "items": {"type": "object", "additionalProperties": false,
+          "properties": {"x": {"type": "number", "minimum": -10000, "maximum": 10000}, "y": {"type": "number", "minimum": -10000, "maximum": 10000}}, "required": ["x", "y"]}},
+        "colorway_index": {"type": "integer", "minimum": 0, "maximum": 99, "default": 0}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.PlaceGraphicOnInternalShape", "utility_api.RepositionGraphicByAnchor", "utility_api.DrawInternalLinesAroundGraphic",
+      "utility_api.GetGraphicStylePlacementPoints", "utility_api.GetGraphicStylePatternPieceIndices", "utility_api.GetInternalShapeInformation",
+      "utility_api.GetGraphicStyleCount", "utility_api.GetGraphicStyleListWithIndex", "ApiTypes.CloApiAnchorPoint", "ApiTypes.CloApiGraphicPlacementPoints",
+      "ApiTypes.CloApiGraphicPosition", "ApiTypes.CloApiInternalShape"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "topstitch.style",
+    "description": "Topstitch style library (Object Browser topstitch index, topstitch.styles.list). Actions: get (name, offset index/value, model type, per-line number/width/distance/color/opacity), find (index by name), set (name, offset_index, model_type obj|texture, and for line stitch_count_index (1-based, default 1) number_of_lines, width, distance; color RGBA 0..255 and opacity for color_line_index (0-based, -1 = all lines for color)), import (.sst), export (.sst to artifacts/). Setters are verified by getter readback.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "topstitch.style"},
+        "action": {"type": "string", "enum": ["get", "find", "set", "import", "export"]},
+        "style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "offset_index": {"type": "integer", "minimum": 0, "maximum": 100},
+        "model_type": {"type": "string", "enum": ["obj", "texture"]},
+        "stitch_count_index": {"type": "integer", "minimum": 1, "maximum": 8, "default": 1},
+        "number_of_lines": {"type": "integer", "minimum": 1, "maximum": 8},
+        "width": {"type": "number", "minimum": 0, "maximum": 100, "description": "Stitch width (unit undocumented, mm assumed)."},
+        "distance": {"type": "number", "minimum": 0, "maximum": 200, "description": "Distance in the CLO display unit (mm/inch; mm assumed)."},
+        "color_line_index": {"type": "integer", "minimum": -1, "maximum": 7, "default": -1},
+        "color": {"type": "object", "additionalProperties": false, "description": "RGBA 0..255.",
+          "properties": {"r": {"type": "integer", "minimum": 0, "maximum": 255}, "g": {"type": "integer", "minimum": 0, "maximum": 255},
+                         "b": {"type": "integer", "minimum": 0, "maximum": 255}, "a": {"type": "integer", "minimum": 0, "maximum": 255}}, "required": ["r", "g", "b"]},
+        "opacity": {"type": "integer", "minimum": 0, "maximum": 100, "description": "Needs color_line_index >= 0; int range undocumented (0..100 assumed)."},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "import: workspace .sst; export: .sst under artifacts/."},
+        "overwrite": {"type": "boolean", "default": false}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.GetTopStitchCount", "utility_api.GetTopStitchIndex", "utility_api.GetTopStitchName", "utility_api.SetTopStitchName",
+      "utility_api.GetTopStitchColor", "utility_api.SetTopStitchColor", "utility_api.GetTopStitchOpacity", "utility_api.SetTopStitchOpacity",
+      "utility_api.GetTopStitchWidthValue", "utility_api.SetTopStitchWidthValue", "utility_api.GetTopStitchDistanceValue", "utility_api.SetTopStitchDistanceValue",
+      "utility_api.GetTopStitchNumberOfLines", "utility_api.SetTopStitchNumberOfLines", "utility_api.GetTopStitchOffsetIndex", "utility_api.SetTopStitchOffsetIndex",
+      "utility_api.GetTopStitchOffsetValue", "pattern_api.GetTopstitchStyleModelType", "pattern_api.SetTopstitchStyleModelType",
+      "pattern_api.ImportTopStitchStyle", "export_api.ExportTopStitchStyle", "pattern_api.GetTopstitchStyleList", "ApiTypes.CloApiRgba"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "topstitch.assigned",
+    "description": "Topstitches assigned to a pattern. list returns the assigned topstitches with per-stitch style index, curved, curved_right_angled, curved_length, extend_start, extend_end, z_offset. set changes these for stitch_index with getter readback (curved_length/z_offset units undocumented). place_on_internal_line applies a topstitch style to the internal line matching line.start/line.end (pattern-local 2D, as GetInternalShapeInformation reports) or closest to the anchor's point on that line.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "topstitch.assigned"},
+        "action": {"type": "string", "enum": ["list", "set", "place_on_internal_line"]},
+        "pattern_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "stitch_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "style_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Topstitch style index."},
+        "curved": {"type": "boolean"},
+        "curved_right_angled": {"type": "boolean"},
+        "curved_length": {"type": "integer", "minimum": 0, "maximum": 10000},
+        "extend_start": {"type": "boolean"},
+        "extend_end": {"type": "boolean"},
+        "z_offset": {"type": "number", "minimum": -100, "maximum": 100},
+        "line": {"type": "object", "additionalProperties": false, "description": "Target internal line (pattern-local 2D).",
+          "properties": {
+            "start": {"type": "object", "additionalProperties": false, "properties": {"x": {"type": "number", "minimum": -10000, "maximum": 10000}, "y": {"type": "number", "minimum": -10000, "maximum": 10000}}, "required": ["x", "y"]},
+            "end": {"type": "object", "additionalProperties": false, "properties": {"x": {"type": "number", "minimum": -10000, "maximum": 10000}, "y": {"type": "number", "minimum": -10000, "maximum": 10000}}, "required": ["x", "y"]},
+            "line_number": {"type": "integer", "minimum": 0, "maximum": 999}},
+          "required": ["start", "end"]},
+        "anchor": {"type": "string", "enum": ["center", "up", "right_up", "right", "right_down", "down", "left_down", "left", "left_up"], "default": "center"},
+        "colorway_index": {"type": "integer", "minimum": 0, "maximum": 99, "default": 0}
+      },
+      "required": ["kind", "action", "pattern_index"]
+    },
+    "api_symbols": [
+      "pattern_api.GetPatternAssignedTopstitch", "pattern_api.GetPatternAssignedTopstitchStyle", "pattern_api.GetPatternAssignedTopstitchCount",
+      "pattern_api.GetPatternAssignedTopstitchStyleIndex", "pattern_api.SetPatternAssignedTopstitchStyle", "pattern_api.IsPatternAssignedTopstitchCurved",
+      "pattern_api.SetPatternAssignedTopstitchCurved", "pattern_api.IsPatternAssignedTopstitchCurvedRightAngled", "pattern_api.SetPatternAssignedTopstitchCurvedRightAngled",
+      "pattern_api.GetPatternAssignedTopstitchCurvedLength", "pattern_api.SetPatternAssignedTopstitchCurvedLength", "pattern_api.IsPatternAssignedTopstitchExtendStart",
+      "pattern_api.SetPatternAssignedTopstitchExtendStart", "pattern_api.IsPatternAssignedTopstitchExtendEnd", "pattern_api.SetPatternAssignedTopstitchExtendEnd",
+      "pattern_api.GetPatternAssignedTopstitchZOffset", "pattern_api.SetPatternAssignedTopstitchZOffset", "utility_api.PlaceTopstitchOnInternalLine",
+      "utility_api.GetInternalShapeInformation", "utility_api.GetTopStitchCount", "pattern_api.GetTopstitchStyleList", "ApiTypes.CloApiLine", "ApiTypes.CloApiPoint",
+      "ApiTypes.CloApiAnchorPoint"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "trim.style",
+    "description": "Trim style library (Object Browser trim index). Actions: get (counts and list; with style_index name, mesh color and material map), find (index by name), set (color RGBA 0..255 for mesh_index, -1 = all meshes; material for mesh_index >= 0: material_type 0..14, metalness, normal_map_intensity, opacity, reflection_intensity, roughness, roughness_map_intensity, roughness_map_invert), open_file (.trm appended as style), import (ImportTrim .trm; translate_to_origin). Setters are verified by getter readback.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "trim.style"},
+        "action": {"type": "string", "enum": ["get", "find", "set", "open_file", "import"]},
+        "style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "mesh_index": {"type": "integer", "minimum": -1, "maximum": 999, "default": 0},
+        "name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "color": {"type": "object", "additionalProperties": false, "description": "RGBA 0..255.",
+          "properties": {"r": {"type": "integer", "minimum": 0, "maximum": 255}, "g": {"type": "integer", "minimum": 0, "maximum": 255},
+                         "b": {"type": "integer", "minimum": 0, "maximum": 255}, "a": {"type": "integer", "minimum": 0, "maximum": 255}}, "required": ["r", "g", "b"]},
+        "material": {"type": "object", "additionalProperties": false, "description": "Trim PBR material (native string map).",
+          "properties": {
+            "material_type": {"type": "integer", "minimum": 0, "maximum": 14},
+            "metalness": {"type": "number", "minimum": 0, "maximum": 1},
+            "normal_map_intensity": {"type": "number", "minimum": 0, "maximum": 1000},
+            "opacity": {"type": "number", "minimum": 0, "maximum": 1},
+            "reflection_intensity": {"type": "number", "minimum": 0, "maximum": 1},
+            "roughness": {"type": "number", "minimum": 0, "maximum": 1},
+            "roughness_map_intensity": {"type": "number", "minimum": 0, "maximum": 1000},
+            "roughness_map_invert": {"type": "boolean"}}},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "Workspace .trm."},
+        "translate_to_origin": {"type": "boolean", "default": false}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "utility_api.GetTrimStyleCount", "utility_api.GetTrimStyleIndex", "utility_api.GetTrimStyleName", "utility_api.GetTrimStyleColor",
+      "utility_api.SetTrimStyleColor", "utility_api.GetTrimMaterialProperties", "utility_api.SetTrimMaterialProperties", "utility_api.OpenTrimStyleFileByIndex",
+      "import_api.ImportTrim", "utility_api.GetTrimStyleListWithIndex", "ApiTypes.CloApiRgba"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "button.pairs",
+    "description": "Button + buttonhole pairs along a sewn edge (new in MD 2026.1.219; undocumented, partly inferred, see result 'unverified'). place puts pairs at distances_mm along button_line of button_pattern and hole_line of hole_pattern (measured from edge_origin), distribute spaces count pairs between start/end margins; edge_offset_mm insets them from the edge. Preconditions checked first: patterns differ and are sewn together, lines exist, a button head and a buttonhole style exist, neither pattern uses the Curved arrangement shape style (CURVED_PATTERN_NOT_SUPPORTED). Switching a pattern to Flat re-places it in 3D (drape lost): place buttons before draping (Flat), then switch back to Curved via md_arrangement_set and simulate. Native refusal codes are returned with a remedy; success is verified by button/buttonhole count deltas. info reads GetButtonPairInfoAsJson (pairs, fastened state) and style lists/colors; fasten / unfasten_all / create_buttonholes (heads without holes) / convert_trims (needs recovery_path) return counts checked against the info JSON; set_style_color sets button_head, button_thread, button_all or buttonhole style colors (RGBA 0..255).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "button.pairs"},
+        "action": {"type": "string", "enum": ["info", "place", "distribute", "fasten", "unfasten_all", "create_buttonholes", "convert_trims", "set_style_color"]},
+        "button_pattern": {"type": "integer", "minimum": 0, "maximum": 999},
+        "button_line": {"type": "integer", "minimum": 0, "maximum": 999},
+        "hole_pattern": {"type": "integer", "minimum": 0, "maximum": 999},
+        "hole_line": {"type": "integer", "minimum": 0, "maximum": 999},
+        "edge_offset_mm": {"type": "number", "minimum": 0.1, "maximum": 1000},
+        "distances_mm": {"type": "array", "minItems": 1, "maxItems": 50, "items": {"type": "number", "minimum": 0, "maximum": 10000}},
+        "count": {"type": "integer", "minimum": 1, "maximum": 50},
+        "start_margin_mm": {"type": "number", "minimum": 0, "maximum": 10000, "default": 0},
+        "end_margin_mm": {"type": "number", "minimum": 0, "maximum": 10000, "default": 0},
+        "edge_origin": {"type": "string", "enum": ["top", "bottom"]},
+        "head_style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "hole_style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "hole_width_mm": {"type": "number", "minimum": 0.1, "maximum": 200},
+        "hole_height_mm": {"type": "number", "minimum": 0.1, "maximum": 200},
+        "button_angle_deg": {"type": "number", "minimum": -360, "maximum": 360},
+        "hole_angle_deg": {"type": "number", "minimum": -360, "maximum": 360},
+        "max_distance_mm": {"type": "number", "minimum": 0.1, "maximum": 1000, "default": 50},
+        "misalignment_tolerance_mm": {"type": "number", "minimum": 0, "maximum": 1000, "default": 5},
+        "trim_style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "convert_flag": {"type": "boolean", "default": false, "description": "convert_trims: second native argument (meaning unverified)."},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "convert_trims: workspace .zprj saved first."},
+        "style_target": {"type": "string", "enum": ["button_head", "button_thread", "button_all", "buttonhole"]},
+        "style_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "color": {"type": "object", "additionalProperties": false, "description": "RGBA 0..255.",
+          "properties": {"r": {"type": "integer", "minimum": 0, "maximum": 255}, "g": {"type": "integer", "minimum": 0, "maximum": 255},
+                         "b": {"type": "integer", "minimum": 0, "maximum": 255}, "a": {"type": "integer", "minimum": 0, "maximum": 255}}, "required": ["r", "g", "b"]}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "pattern_api.PlaceButtonPairsOnEdge", "pattern_api.DistributeButtonPairsOnEdge", "utility_api.GetButtonPairInfoAsJson", "utility_api.FastenButtons",
+      "utility_api.UnfastenAllButtons", "utility_api.CreateButtonholesForButtonHeads", "utility_api.ConvertTrimsToButtons", "utility_api.GetButtonHeadStyleColor",
+      "utility_api.SetButtonHeadStyleColor", "utility_api.GetButtonHoleStyleColor", "utility_api.SetButtonHoleStyleColor", "utility_api.GetButtonHeadStyleListWithIndex",
+      "utility_api.GetObjectBrowserItems", "utility_api.GetTrimStyleCount", "pattern_api.GetSeamlinePairGroupListInPattern", "pattern_api.GetArrangementOfPattern",
+      "pattern_api.GetPatternLineInfo", "pattern_api.GetLineLength", "pattern_api.ExportPatternJSON", "export_api.ExportZPrj",
+      "ApiTypes.ButtonPairPlacementOption", "ApiTypes.ButtonPairEdgeOrigin"
+    ],
+    "verification": "native_readback"
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "kind": "fabric.manage",
+    "description": "Fabric management by global Object Browser fabric index. Actions: get (overview: count, names, current/primary index, first texture name; with fabric_index also information map, item no, length mm, patterns using it), find (index by name), delete (refused while patterns use the fabric unless force=true with recovery_path; indices above shift down), replace (contents from a workspace .zfab, optional recovery_path), export (.zfab or .jfab to artifacts/), create_from_textures (new .zfab from workspace images; scene unchanged), combine (physics of physical_zfab + image of image_zfab into a new .zfab), set_current, set_info (string map, e.g. Classification, Content, SupplierName, Owner), set_item_no. Setters are verified by getter readback, files by size/sha256 and container check.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "fabric.manage"},
+        "action": {"type": "string", "enum": ["get", "find", "delete", "replace", "export", "create_from_textures", "combine", "set_current", "set_info", "set_item_no"]},
+        "fabric_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Global fabric index (fabric.get)."},
+        "name": {"type": "string", "minLength": 1, "maxLength": 256, "description": "find: fabric name."},
+        "expected_name": {"type": "string", "minLength": 1, "maxLength": 256, "description": "Guard for delete/replace: current name at fabric_index."},
+        "force": {"type": "boolean", "default": false, "description": "delete: also delete a fabric assigned to patterns (they get the default fabric)."},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "Workspace .zprj saved before delete/replace."},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "replace: input .zfab. export: output .zfab/.jfab under artifacts/. create_from_textures/combine: output .zfab under artifacts/."},
+        "overwrite": {"type": "boolean", "default": false},
+        "textures": {"type": "object", "additionalProperties": false, "description": "create_from_textures: workspace image paths.",
+          "properties": {
+            "base_color": {"type": "string", "minLength": 1, "maxLength": 4096},
+            "normal": {"type": "string", "minLength": 1, "maxLength": 4096},
+            "displacement": {"type": "string", "minLength": 1, "maxLength": 4096},
+            "opacity": {"type": "string", "minLength": 1, "maxLength": 4096},
+            "roughness": {"type": "string", "minLength": 1, "maxLength": 4096},
+            "metalness": {"type": "string", "minLength": 1, "maxLength": 4096}},
+          "required": ["base_color"]},
+        "physical_zfab": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "combine: .zfab providing the physical properties."},
+        "image_zfab": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "combine: .zfab providing the image."},
+        "information": {"type": "object", "additionalProperties": {"type": "string", "maxLength": 1024}, "description": "set_info: 1..64 string entries."},
+        "item_no": {"type": "string", "maxLength": 256, "description": "set_item_no: item number."}
+      },
+      "required": ["kind", "action"]
+    },
+    "api_symbols": [
+      "fabric_api.GetCurrentFabricIndex", "fabric_api.SetCurrentFabricIndex", "fabric_api.GetPrimaryFabric", "fabric_api.GetFabricIndex",
+      "fabric_api.GetFabricInformation", "fabric_api.SetFabricInformation", "fabric_api.GetFabricItemNo", "fabric_api.SetFabricItemNo",
+      "fabric_api.GetFabricLength", "fabric_api.GetFirstFabricTextureName", "fabric_api.DeleteFabric", "fabric_api.ReplaceFabric",
+      "fabric_api.ExportFabric", "fabric_api.ExportZFab", "fabric_api.CreateZfabFromTextures", "fabric_api.CombineZfab",
+      "fabric_api.GetFabricCount", "fabric_api.GetFabricStyleNameList", "fabric_api.GetFabricName", "fabric_api.GetFabricInfo",
+      "fabric_api.GetFabricIndexForPattern", "utility_api.IsReadableImageFormat", "export_api.ExportZPrj"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "fabric.maps",
+    "description": "Fabric texture maps, material type and Substance. Actions: get (six map files with sha256, material type per face, same-as-front flags, displacement values), generate / delete (normal, displacement, opacity or roughness map from the base color texture; generate needs a base color texture), desaturate (base color texture on/off), custom_image (the fabric's Custom Image, .png/.jpg; no getter), displacement_map (image, 16-bit allowed; byte readback), material_type (front face only), same_as_front (back/side; same_material is written before same_color), substance_import (.sbsar, optionally as face), substance_preset, substance_resolution (no getters). Maps are read back for the current colorway.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "fabric.maps"},
+        "action": {"type": "string", "enum": ["get", "generate", "delete", "desaturate", "custom_image", "displacement_map", "material_type", "same_as_front", "substance_import", "substance_preset", "substance_resolution"]},
+        "fabric_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Global fabric index."},
+        "map": {"type": "string", "enum": ["normal", "displacement", "opacity", "roughness"]},
+        "colorway_index": {"type": "integer", "minimum": 0, "maximum": 99, "default": 0, "description": "generate/delete/desaturate: colorway."},
+        "enabled": {"type": "boolean", "description": "desaturate: on/off."},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "Workspace input: image (custom_image .png/.jpg, displacement_map) or .sbsar (substance_import)."},
+        "material_type": {"type": "integer", "minimum": 0, "maximum": 14, "description": "Native material type number (front face)."},
+        "face": {"type": "string", "enum": ["front", "back", "side"]},
+        "same_color": {"type": "boolean"},
+        "same_material": {"type": "boolean"},
+        "preset_index": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "resolution_index": {"type": "integer", "minimum": 0, "maximum": 100}
+      },
+      "required": ["kind", "action", "fabric_index"]
+    },
+    "api_symbols": [
+      "fabric_api.AutoGenerateFabricNormalMap", "fabric_api.AutoGenerateFabricDisplacementMap", "fabric_api.AutoGenerateFabricOpacityMap",
+      "fabric_api.AutoGenerateFabricRoughnessMap", "fabric_api.DeleteFabricNormalMap", "fabric_api.DeleteFabricDisplacementMap",
+      "fabric_api.DeleteFabricOpacityMap", "fabric_api.DeleteFabricRoughnessMap", "utility_api.SetBaseTextureMapImageDesaturation",
+      "fabric_api.SetCustomImage", "fabric_api.SetPBRMaterialDisplacementMap", "fabric_api.SetMaterialType", "fabric_api.GetMaterialType",
+      "fabric_api.SetUseSameColorAsFront", "fabric_api.GetUseSameColorAsFront", "fabric_api.SetUseSameMaterialAsFront",
+      "fabric_api.GetUseSameMaterialAsFront", "fabric_api.ImportSubstanceFile", "fabric_api.ImportSubstanceFileAsFaceType",
+      "fabric_api.SetSubstancePreset", "fabric_api.SetSubstanceResolution", "fabric_api.GetPBRMaterialDisplacementMapValue",
+      "fabric_api.GetBaseTextureMapImageFilePath", "fabric_api.GetNormalMapImageFilePath", "fabric_api.GetDisplacementMapImageFilePath",
+      "fabric_api.GetOpacityMapImageFilePath", "fabric_api.GetRoughnessMapImageFilePath", "fabric_api.GetMetalnessMapImageFilePath",
+      "utility_api.GetMaterialProperties", "utility_api.GetMaterialPropertiesAsJson", "utility_api.GetObjectBrowserItems",
+      "utility_api.IsReadableImageFormat"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "fabric.aop",
+    "description": "All-over print (AOP) textures on a fabric. add_texture applies a workspace image (.png/.jpg/... or .sbsar) as print (mode=print) or base color map (mode=base_color_map); colorway_index -1 = current colorway (default). transform rotates/scales/moves the AOP (angle_deg, width_mm|width_pct, height_mm|height_pct, pos_x_mm, pos_y_mm, aspect_ratio_fixed; angle/position units undocumented, degrees/mm assumed); colorway_index defaults to 0 (-1 = all colorways when 'Show all Colorways' is on) and is also the readback colorway. Print mode has no getter, so a print transform must be complete. style_chip_index (-1 all chips); transform uses it in print mode only. base_color_map results are verified by texture byte/transformation readback, print results are observed.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "fabric.aop"},
+        "action": {"type": "string", "enum": ["add_texture", "transform"]},
+        "fabric_index": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Global fabric index."},
+        "path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "add_texture: workspace image or .sbsar."},
+        "colorway_index": {"type": "integer", "minimum": -1, "maximum": 99},
+        "style_chip_index": {"type": "integer", "minimum": -1, "maximum": 999, "default": -1},
+        "mode": {"type": "string", "enum": ["print", "base_color_map"], "default": "print"},
+        "face": {"type": "string", "enum": ["front", "back", "side"], "default": "front"},
+        "transform": {"type": "object", "additionalProperties": false, "description": "transform: native TransformOptions fields.",
+          "properties": {
+            "angle_deg": {"type": "number", "minimum": -360, "maximum": 360},
+            "width_mm": {"type": "number", "minimum": 0.01, "maximum": 100000},
+            "width_pct": {"type": "number", "minimum": 0.01, "maximum": 100000},
+            "height_mm": {"type": "number", "minimum": 0.01, "maximum": 100000},
+            "height_pct": {"type": "number", "minimum": 0.01, "maximum": 100000},
+            "aspect_ratio_fixed": {"type": "boolean"},
+            "pos_x_mm": {"type": "number", "minimum": -100000, "maximum": 100000},
+            "pos_y_mm": {"type": "number", "minimum": -100000, "maximum": 100000}}}
+      },
+      "required": ["kind", "action", "fabric_index"]
+    },
+    "api_symbols": [
+      "fabric_api.AddTextureToPatterns", "fabric_api.TransformAOPOnFabric", "fabric_api.GetBaseTextureMapImageFilePath",
+      "utility_api.GetMaterialTextureTransformations", "utility_api.IsReadableImageFormat", "ApiTypes.TransformOptions"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "material.properties",
+    "description": "Generic material properties of Object Browser items via Get/SetMaterialProperties (CLO docs list fabric, button, graphic, buttonhole, puckering, trim, topstitch; zipper for set only; avatar undocumented). object_index is the Object Browser list index (include_unused list, default true; expected_name guards it; avatar has no list). component: fabric front/back/side, button button/thread, all others none (CLO: single-faced types use the front face stack). sub_item_index only for trim/zipper mesh, topstitch line, avatar mesh. set needs a context confirmed by GetMaterialPropertiesAsJson. get returns the face as a nested map. set writes values = {dotted path: value} relative to the selected face (e.g. base_color.color_hex_or_name, normal_map.intensity, reflection.roughness.map_intensity, opacity.opacity_value, displacement_map.amount_mm, base_color.map.transformation.angle) plus top level material_type, physical_type, physical_preset, physical_thickness_mm; image_path values take workspace images; has_* flags are read-only; every value is verified by readback. browser_context sets the Object Browser tab context (type, include_unused, show_all_colorways, folder_name).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "material.properties"},
+        "action": {"type": "string", "enum": ["get", "set", "browser_context"]},
+        "object_type": {"type": "string", "enum": ["fabric", "graphic", "trim", "button", "buttonhole", "puckering", "zipper", "topstitch", "avatar", "pom", "grading", "pattern"], "description": "pom, grading and pattern only for browser_context."},
+        "object_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "expected_name": {"type": "string", "minLength": 1, "maxLength": 256},
+        "colorway_index": {"type": "integer", "minimum": -1, "maximum": 99, "default": -1, "description": "-1 = current colorway."},
+        "component": {"type": "string", "enum": ["front", "back", "side", "button", "thread", "none"]},
+        "sub_item_index": {"type": "integer", "minimum": 0, "maximum": 999},
+        "include_unused": {"type": "boolean", "default": true},
+        "values": {"type": "object", "additionalProperties": true, "description": "set: 1..64 {dotted path: string|number|boolean}."},
+        "show_all_colorways": {"type": "boolean"},
+        "folder_name": {"type": "string", "maxLength": 256}
+      },
+      "required": ["kind", "action", "object_type"]
+    },
+    "api_symbols": [
+      "utility_api.GetMaterialProperties", "utility_api.SetMaterialProperties", "utility_api.SetObjectBrowserContext",
+      "utility_api.GetObjectBrowserContext", "utility_api.GetMaterialPropertiesAsJson", "utility_api.GetObjectBrowserItems",
+      "ApiTypes.MaterialPropertyOptions", "ApiTypes.ObjectBrowserContextOptions"
+    ],
+    "verification": "native_readback"
+  }
+]

@@ -1,0 +1,448 @@
+{
+  "operation_id": "jacket-219a-12-pocket-l",
+  "arguments_hash": "55d6321ed8db990025e8b407775d196c8cde87b081be1f000b5972d800e707fe",
+  "document_id": "doc-4f402c17c74d4903204b6d9b",
+  "expected_observation": "obs-42109761e53f01d7c15f451326bc522e",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-4f402c17c74d4903204b6d9b",
+  "requested_observation": "obs-5dc9b1370b43138ebbd6d5c259ef204d",
+  "status": "succeeded",
+  "created_at": 1791305948528,
+  "updated_at": 1791305948682,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "55d6321ed8db990025e8b407775d196c8cde87b081be1f000b5972d800e707fe",
+      "completed_at": 1791305948.648607,
+      "operation_id": "jacket-219a-12-pocket-l",
+      "result": {
+        "area_native": 23200.00390625,
+        "bounds_native": {
+          "Height": "160.000000",
+          "Width": "150.000000"
+        },
+        "edge_lengths_mm": [
+          140,
+          160.07810974121094,
+          150,
+          160.07810974121094
+        ],
+        "expected_area_mm2": 23200,
+        "fabric_index": 0,
+        "index": 9,
+        "information": {
+          "id": 862045,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "Jacket_Pocket_L",
+          "thumbnail": "pattern2d_9.png",
+          "uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 140,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 160.07810974121094,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 150,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 160.07810974121094,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 505,
+                      "Point positionY": 720
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 645,
+                      "Point positionY": 720
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 650,
+                      "Point positionY": 880
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 500,
+                      "Point positionY": 880
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "Jacket_Pocket_L",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 140,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 160.07810974121094,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 150,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 160.07810974121094,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "Jacket_Pocket_L",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 505,
+                  "Point positionY": 720
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 645,
+                  "Point positionY": 720
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 650,
+                  "Point positionY": 880
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 500,
+                  "Point positionY": 880
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 160,
+            "maxX": 650,
+            "maxY": 880,
+            "minX": 500,
+            "minY": 720,
+            "width": 150
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 645,
+                "y": 720
+              },
+              "length": 140,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 575,
+                "y": 720
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 505,
+                "y": 720
+              }
+            },
+            {
+              "end": {
+                "x": 650,
+                "y": 880
+              },
+              "length": 160.07810974121094,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 647.5,
+                "y": 800
+              },
+              "midNorm": {
+                "x": 0.9833333492279053,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 645,
+                "y": 720
+              }
+            },
+            {
+              "end": {
+                "x": 500,
+                "y": 880
+              },
+              "length": 150,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 575,
+                "y": 880
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 650,
+                "y": 880
+              }
+            },
+            {
+              "end": {
+                "x": 505,
+                "y": 720
+              },
+              "length": 160.07810974121094,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 502.5,
+                "y": 800
+              },
+              "midNorm": {
+                "x": 0.01666666753590107,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 500,
+                "y": 880
+              }
+            }
+          ],
+          "patternIndex": 9,
+          "patternName": "Jacket_Pocket_L",
+          "status": "success"
+        },
+        "name": "Jacket_Pocket_L",
+        "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": 505,
+            "y": 720
+          },
+          {
+            "kind": "corner",
+            "x": 645,
+            "y": 720
+          },
+          {
+            "kind": "corner",
+            "x": 650,
+            "y": 880
+          },
+          {
+            "kind": "corner",
+            "x": 500,
+            "y": 880
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-5dc9b1370b43138ebbd6d5c259ef204d",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 9,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 0
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 0
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 0
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 0
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 0
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-42109761e53f01d7c15f451326bc522e",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 10,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 0
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 0
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 0
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 0
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 0
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 0
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791305948593,
+  "command_kinds": [
+    "pattern.create"
+  ],
+  "step_count": 1
+}

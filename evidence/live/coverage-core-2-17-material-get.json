@@ -1,0 +1,177 @@
+{
+  "operation_id": "coverage-core-2-17-material-get",
+  "arguments_hash": "d98b2ba03e8ef14e94d972efbfebaf9030d876e9b2a8f513479797fc7911a579",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791309353658,
+  "updated_at": 1791309353812,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "d98b2ba03e8ef14e94d972efbfebaf9030d876e9b2a8f513479797fc7911a579",
+      "completed_at": 1791309353.742333,
+      "operation_id": "coverage-core-2-17-material-get",
+      "result": {
+        "colorway_scope": "current",
+        "fabric": {
+          "displacement": {
+            "amount_mm": 0,
+            "clipping_mm": 0,
+            "keep_continuity": false,
+            "particle_distance_mm": 0,
+            "shift_mm": 0
+          },
+          "texture_mapping": "repeat",
+          "texture_mapping_native": 0,
+          "unavailable": {}
+        },
+        "faces": {
+          "front": {
+            "base_color_rgba": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "material_type_native": 0,
+            "metalness": 0,
+            "normal_map_intensity_pct": 0,
+            "opacity_intensity_pct": 100,
+            "reflection_intensity": 15.000000953674316,
+            "reflection_roughness": 50,
+            "roughness_intensity": 50,
+            "roughness_map_intensity": 100,
+            "roughness_map_invert": true,
+            "roughness_type": 0,
+            "roughness_type_name": "intensity",
+            "unavailable": {}
+          }
+        },
+        "index": 1,
+        "material_properties_json": {
+          "front": {
+            "available": true,
+            "native": {
+              "properties": {
+                "contextOptions.materialType": "Fabric_Matte",
+                "contextOptions.printType": 0,
+                "contextOptions.targetComponent": 0,
+                "contextOptions.textureMappingType": 0,
+                "front.base_color.color_hex_or_name": "FFFFFF",
+                "front.opacity.opacity_value": 100,
+                "front.reflection.metalness": 0,
+                "front.reflection.reflection_intensity": 15,
+                "front.reflection.roughness.type": "Value",
+                "front.texture_mapping": "Repeat",
+                "front.type": "Fabric_Matte",
+                "material_type": "Fabric_Matte",
+                "physical_preset": "Default",
+                "physical_thickness_mm": 0.5,
+                "physical_type": "Fabric"
+              },
+              "status": "success"
+            },
+            "object_index": 0,
+            "object_index_basis": "unique fabric name in the include_unused Object Browser list"
+          }
+        },
+        "object_index_resolution": {
+          "attempts": [
+            {
+              "basis": "unique fabric name in the include_unused Object Browser list",
+              "include_unused": true,
+              "object_index": 0,
+              "ok": true
+            }
+          ],
+          "candidates": [
+            {
+              "basis": "unique fabric name in the include_unused Object Browser list",
+              "include_unused": true,
+              "object_index": 0
+            },
+            {
+              "basis": "unique fabric name in the used_only Object Browser list",
+              "include_unused": false,
+              "object_index": 0
+            }
+          ],
+          "fabric_index": 1,
+          "fabric_name": "FABRIC 1",
+          "object_browser_lists": {
+            "include_unused": [
+              "FABRIC 1"
+            ],
+            "used_only": [
+              "FABRIC 1"
+            ]
+          },
+          "reason": null,
+          "resolved": {
+            "basis": "unique fabric name in the include_unused Object Browser list",
+            "include_unused": true,
+            "object_index": 0
+          }
+        },
+        "texture_transformations_front": {
+          "base_color": {
+            "available": true,
+            "values": {
+              "angle_deg": 0,
+              "aspect_ratio_fixed": true,
+              "height_mm": 0,
+              "height_pct": 100,
+              "pos_x_mm": 0,
+              "pos_y_mm": 0,
+              "width_mm": 0,
+              "width_pct": 100
+            }
+          }
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_material_getters",
+          "object_browser_index_confirmed_by_material_json"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "native value scales (percent vs 0..1) of intensity fields",
+          "whether material calls honour bIncludeUnusedObjects (both Object Browser list variants are tried)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309353724,
+  "command_kinds": [
+    "fabric.material.get"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,62 @@
+{
+  "operation_id": "coverage-core-2-14-fabric",
+  "arguments_hash": "b4e2b0411115b775adc6cdab3ce1115a641d3470851ed2b4357da0a828d0e14b",
+  "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "expected_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "requested_observation": "obs-17637859039a821e118efb6417cde93b",
+  "status": "succeeded",
+  "created_at": 1791309352392,
+  "updated_at": 1791309352547,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "b4e2b0411115b775adc6cdab3ce1115a641d3470851ed2b4357da0a828d0e14b",
+      "completed_at": 1791309352.52104,
+      "operation_id": "coverage-core-2-14-fabric",
+      "result": {
+        "current_colorway_fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "global_fabric_count": 3,
+        "index": 2,
+        "name": "V2_Woven_Poplin_1"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-17637859039a821e118efb6417cde93b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 2,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309352460,
+  "command_kinds": [
+    "fabric.add"
+  ],
+  "step_count": 1
+}

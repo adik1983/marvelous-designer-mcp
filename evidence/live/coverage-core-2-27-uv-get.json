@@ -1,0 +1,129 @@
+{
+  "operation_id": "coverage-core-2-27-uv-get",
+  "arguments_hash": "fb217e8e0dcb89625442e546fd4cbb44c97bfc1fe84b4c06b0c7626f8ae65b5b",
+  "document_id": "doc-07bc63162723e99c951d935a",
+  "expected_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791309358957,
+  "updated_at": 1791309359114,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "fb217e8e0dcb89625442e546fd4cbb44c97bfc1fe84b4c06b0c7626f8ae65b5b",
+      "completed_at": 1791309359.045291,
+      "operation_id": "coverage-core-2-27-uv-get",
+      "result": {
+        "coordinate_scope": "native GetPatternUVSpace JSON (tile + bbox); units unverified",
+        "patterns": [
+          {
+            "back_uv_expansion": false,
+            "index": 0,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 400,
+                "width": 300,
+                "x": 0,
+                "y": 0
+              },
+              "native": {
+                "bbox": {
+                  "height": 400,
+                  "width": 300,
+                  "x": 0,
+                  "y": 0
+                },
+                "patternIndex": 0,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "back_uv_expansion": false,
+            "index": 1,
+            "side_uv_expansion": false,
+            "uv_space": {
+              "available": true,
+              "bbox": {
+                "height": 410,
+                "width": 310,
+                "x": 400,
+                "y": 0
+              },
+              "native": {
+                "bbox": {
+                  "height": 410,
+                  "width": 310,
+                  "x": 400,
+                  "y": 0
+                },
+                "patternIndex": 1,
+                "status": "success",
+                "tile": {
+                  "x": 0,
+                  "y": 0
+                },
+                "uvSpace": 0
+              },
+              "tile": [
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "total": 2
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_uv_space_readback"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "bbox units"
+        ]
+      },
+      "before": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309359024,
+  "command_kinds": [
+    "uv.get"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,104 @@
+{
+  "operation_id": "coverage-core-2-31-pose",
+  "arguments_hash": "75bca0dcf6382feb97cc4fb44bf3c6dbf7ed11a7407589dd0742000a2fd8244e",
+  "document_id": "doc-d0189d20b748323eaebb2adc",
+  "expected_observation": "obs-794b04d15292fcbd1622468db94fa84c",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-07bc63162723e99c951d935a",
+  "requested_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "status": "succeeded",
+  "created_at": 1791309360972,
+  "updated_at": 1791309361638,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "75bca0dcf6382feb97cc4fb44bf3c6dbf7ed11a7407589dd0742000a2fd8244e",
+      "completed_at": 1791309361.5648692,
+      "operation_id": "coverage-core-2-31-pose",
+      "result": {
+        "avatars": [
+          {
+            "index": 0,
+            "name": "",
+            "properties": {
+              "DivideMesh": "0",
+              "KineticFriction": "0.050000",
+              "SkinOffsetMM": "3.000000",
+              "SoftBodySimulation": "0",
+              "StaticFriction": "0.800000"
+            },
+            "soft_body_stiffness": 8000,
+            "subdivision_level": 1,
+            "visible": true
+          },
+          {
+            "index": 1,
+            "name": "collision-box",
+            "properties": {
+              "DivideMesh": "0",
+              "KineticFriction": "0.050000",
+              "SkinOffsetMM": "3.000000",
+              "SoftBodySimulation": "0",
+              "StaticFriction": "0.800000"
+            },
+            "soft_body_stiffness": 8000,
+            "subdivision_level": 1,
+            "visible": true
+          }
+        ],
+        "bottom_to_ground": true,
+        "pose_and_translation": false,
+        "pose_geometry_verified": false,
+        "recovery": {
+          "bytes": 3742501,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-pose.zprj",
+          "sha256": "ae6a81da4412bfb97c1534dab74d3a181e6dcc98b6649546fcdc1ccff19c37a0"
+        },
+        "source_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/FemaleTemplate_Tpose.pos",
+        "source_sha256": "f9d468f3defee90b133eaa46fb10149730033c1e739037435223c32dc747ff82"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_only",
+        "checks": [
+          "native_returned_true",
+          "avatar_count_preserved",
+          "recovery_archive_saved"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "avatar joint pose",
+          "garment re-drape after pose change"
+        ]
+      },
+      "before": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-d0189d20b748323eaebb2adc",
+        "observation_id": "obs-794b04d15292fcbd1622468db94fa84c",
+        "project_name": "recovery-before-pose",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-pose.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309361041,
+  "command_kinds": [
+    "avatar.pose.import"
+  ],
+  "step_count": 1
+}

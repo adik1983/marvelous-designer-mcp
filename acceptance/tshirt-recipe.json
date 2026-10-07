@@ -1,0 +1,819 @@
+[
+ {
+  "tool": "md_document_open",
+  "mutating": true,
+  "id": "new-scene",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/empty-project.zprj",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-tshirt.zprj"
+  },
+  "continue_on_error": true
+ },
+ {
+  "tool": "md_avatar_import",
+  "mutating": true,
+  "id": "avatar",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/FV2.1_Mannequin.avt",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-avatar.zprj"
+  }
+ },
+ {
+  "tool": "md_arrangement_list",
+  "id": "arrangements"
+ },
+ {
+  "tool": "md_pattern_create",
+  "mutating": true,
+  "id": "front",
+  "args": {
+   "name": "TShirt_Front",
+   "outline": [
+    {
+     "x": -250,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 250,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 250,
+     "y": 430,
+     "kind": "corner"
+    },
+    {
+     "x": 215,
+     "y": 445,
+     "kind": "spline"
+    },
+    {
+     "x": 200,
+     "y": 480,
+     "kind": "spline"
+    },
+    {
+     "x": 196,
+     "y": 540,
+     "kind": "spline"
+    },
+    {
+     "x": 194,
+     "y": 600,
+     "kind": "spline"
+    },
+    {
+     "x": 190,
+     "y": 640,
+     "kind": "corner"
+    },
+    {
+     "x": 90,
+     "y": 660,
+     "kind": "corner"
+    },
+    {
+     "x": 80,
+     "y": 620,
+     "kind": "spline"
+    },
+    {
+     "x": 55,
+     "y": 590,
+     "kind": "spline"
+    },
+    {
+     "x": 28,
+     "y": 575,
+     "kind": "spline"
+    },
+    {
+     "x": 0,
+     "y": 570,
+     "kind": "spline"
+    },
+    {
+     "x": -28,
+     "y": 575,
+     "kind": "spline"
+    },
+    {
+     "x": -55,
+     "y": 590,
+     "kind": "spline"
+    },
+    {
+     "x": -80,
+     "y": 620,
+     "kind": "spline"
+    },
+    {
+     "x": -90,
+     "y": 660,
+     "kind": "corner"
+    },
+    {
+     "x": -190,
+     "y": 640,
+     "kind": "corner"
+    },
+    {
+     "x": -194,
+     "y": 600,
+     "kind": "spline"
+    },
+    {
+     "x": -196,
+     "y": 540,
+     "kind": "spline"
+    },
+    {
+     "x": -200,
+     "y": 480,
+     "kind": "spline"
+    },
+    {
+     "x": -215,
+     "y": 445,
+     "kind": "spline"
+    },
+    {
+     "x": -250,
+     "y": 430,
+     "kind": "corner"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "md_pattern_create",
+  "mutating": true,
+  "id": "back",
+  "args": {
+   "name": "TShirt_Back",
+   "outline": [
+    {
+     "x": 450,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 950,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 950,
+     "y": 430,
+     "kind": "corner"
+    },
+    {
+     "x": 925,
+     "y": 445,
+     "kind": "spline"
+    },
+    {
+     "x": 908,
+     "y": 480,
+     "kind": "spline"
+    },
+    {
+     "x": 900,
+     "y": 540,
+     "kind": "spline"
+    },
+    {
+     "x": 896,
+     "y": 600,
+     "kind": "spline"
+    },
+    {
+     "x": 890,
+     "y": 640,
+     "kind": "corner"
+    },
+    {
+     "x": 790,
+     "y": 660,
+     "kind": "corner"
+    },
+    {
+     "x": 780,
+     "y": 650,
+     "kind": "spline"
+    },
+    {
+     "x": 745,
+     "y": 642,
+     "kind": "spline"
+    },
+    {
+     "x": 700,
+     "y": 640,
+     "kind": "spline"
+    },
+    {
+     "x": 655,
+     "y": 642,
+     "kind": "spline"
+    },
+    {
+     "x": 620,
+     "y": 650,
+     "kind": "spline"
+    },
+    {
+     "x": 610,
+     "y": 660,
+     "kind": "corner"
+    },
+    {
+     "x": 510,
+     "y": 640,
+     "kind": "corner"
+    },
+    {
+     "x": 504,
+     "y": 600,
+     "kind": "spline"
+    },
+    {
+     "x": 500,
+     "y": 540,
+     "kind": "spline"
+    },
+    {
+     "x": 492,
+     "y": 480,
+     "kind": "spline"
+    },
+    {
+     "x": 475,
+     "y": 445,
+     "kind": "spline"
+    },
+    {
+     "x": 450,
+     "y": 430,
+     "kind": "corner"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "md_pattern_create",
+  "mutating": true,
+  "id": "sleeve-l",
+  "args": {
+   "name": "Sleeve_L",
+   "outline": [
+    {
+     "x": 1220,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 1580,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 1600,
+     "y": 200,
+     "kind": "corner"
+    },
+    {
+     "x": 1570,
+     "y": 240,
+     "kind": "spline"
+    },
+    {
+     "x": 1520,
+     "y": 280,
+     "kind": "spline"
+    },
+    {
+     "x": 1460,
+     "y": 303,
+     "kind": "spline"
+    },
+    {
+     "x": 1400,
+     "y": 310,
+     "kind": "corner"
+    },
+    {
+     "x": 1340,
+     "y": 303,
+     "kind": "spline"
+    },
+    {
+     "x": 1280,
+     "y": 280,
+     "kind": "spline"
+    },
+    {
+     "x": 1230,
+     "y": 240,
+     "kind": "spline"
+    },
+    {
+     "x": 1200,
+     "y": 200,
+     "kind": "corner"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "md_pattern_create",
+  "mutating": true,
+  "id": "sleeve-r",
+  "args": {
+   "name": "Sleeve_R",
+   "outline": [
+    {
+     "x": 1720,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 2080,
+     "y": 0,
+     "kind": "corner"
+    },
+    {
+     "x": 2100,
+     "y": 200,
+     "kind": "corner"
+    },
+    {
+     "x": 2070,
+     "y": 240,
+     "kind": "spline"
+    },
+    {
+     "x": 2020,
+     "y": 280,
+     "kind": "spline"
+    },
+    {
+     "x": 1960,
+     "y": 303,
+     "kind": "spline"
+    },
+    {
+     "x": 1900,
+     "y": 310,
+     "kind": "corner"
+    },
+    {
+     "x": 1840,
+     "y": 303,
+     "kind": "spline"
+    },
+    {
+     "x": 1780,
+     "y": 280,
+     "kind": "spline"
+    },
+    {
+     "x": 1730,
+     "y": 240,
+     "kind": "spline"
+    },
+    {
+     "x": 1700,
+     "y": 200,
+     "kind": "corner"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "md_arrangement_set",
+  "mutating": true,
+  "id": "arr-front",
+  "args": {
+   "index": 0,
+   "arrangement_index": 60,
+   "shape_style": "Curved"
+  }
+ },
+ {
+  "tool": "md_arrangement_set",
+  "mutating": true,
+  "id": "arr-back",
+  "args": {
+   "index": 1,
+   "arrangement_index": 43,
+   "shape_style": "Curved"
+  }
+ },
+ {
+  "tool": "md_arrangement_set",
+  "mutating": true,
+  "id": "arr-sleeve-l",
+  "args": {
+   "index": 2,
+   "arrangement_index": 18,
+   "shape_style": "Curved"
+  }
+ },
+ {
+  "tool": "md_arrangement_set",
+  "mutating": true,
+  "id": "arr-sleeve-r",
+  "args": {
+   "index": 3,
+   "arrangement_index": 19,
+   "shape_style": "Curved"
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-shoulder-l",
+  "args": {
+   "pattern_a": 0,
+   "line_a": 3,
+   "pattern_b": 1,
+   "line_b": 5,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-shoulder-r",
+  "args": {
+   "pattern_a": 0,
+   "line_a": 5,
+   "pattern_b": 1,
+   "line_b": 3,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-side-l",
+  "args": {
+   "pattern_a": 0,
+   "line_a": 1,
+   "pattern_b": 1,
+   "line_b": 7,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-side-r",
+  "args": {
+   "pattern_a": 0,
+   "line_a": 7,
+   "pattern_b": 1,
+   "line_b": 1,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-armhole-front-l",
+  "args": {
+   "pattern_a": 0,
+   "line_a": 2,
+   "pattern_b": 2,
+   "line_b": 3,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-armhole-back-l",
+  "args": {
+   "pattern_a": 1,
+   "line_a": 6,
+   "pattern_b": 2,
+   "line_b": 2,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-underarm-l",
+  "args": {
+   "pattern_a": 2,
+   "line_a": 1,
+   "pattern_b": 2,
+   "line_b": 4,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-armhole-front-r",
+  "args": {
+   "pattern_a": 0,
+   "line_a": 6,
+   "pattern_b": 3,
+   "line_b": 2,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-armhole-back-r",
+  "args": {
+   "pattern_a": 1,
+   "line_a": 2,
+   "pattern_b": 3,
+   "line_b": 3,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_sewing_create",
+  "mutating": true,
+  "id": "sew-underarm-r",
+  "args": {
+   "pattern_a": 3,
+   "line_a": 1,
+   "pattern_b": 3,
+   "line_b": 4,
+   "direction_a": true,
+   "direction_b": false
+  }
+ },
+ {
+  "tool": "md_fabric_add",
+  "mutating": true,
+  "id": "fabric",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/V2_Woven_Poplin_1.zfab"
+  }
+ },
+ {
+  "tool": "md_fabric_assign",
+  "mutating": true,
+  "id": "fab-0",
+  "args": {
+   "fabric_index": 1,
+   "pattern_index": 0
+  }
+ },
+ {
+  "tool": "md_fabric_assign",
+  "mutating": true,
+  "id": "fab-1",
+  "args": {
+   "fabric_index": 1,
+   "pattern_index": 1
+  }
+ },
+ {
+  "tool": "md_fabric_assign",
+  "mutating": true,
+  "id": "fab-2",
+  "args": {
+   "fabric_index": 1,
+   "pattern_index": 2
+  }
+ },
+ {
+  "tool": "md_fabric_assign",
+  "mutating": true,
+  "id": "fab-3",
+  "args": {
+   "fabric_index": 1,
+   "pattern_index": 3
+  }
+ },
+ {
+  "tool": "md_pattern_physics_set",
+  "mutating": true,
+  "id": "pd-coarse",
+  "args": {
+   "all_patterns": true,
+   "particle_distance_mm": 20
+  }
+ },
+ {
+  "tool": "md_simulation_run",
+  "mutating": true,
+  "id": "sim-1",
+  "args": {
+   "total_steps": 800,
+   "chunk_steps": 100,
+   "settle_threshold_mm": 1.5,
+   "probe_every_chunks": 2,
+   "min_steps": 300,
+   "quality": "normal",
+   "timeout_ms": 120000
+  }
+ },
+ {
+  "tool": "md_view_capture3d",
+  "mutating": true,
+  "id": "cap-1",
+  "args": {
+   "views": [
+    "front",
+    "back",
+    "left",
+    "three_quarter_left"
+   ],
+   "path_prefix": "${WORKSPACE}/artifacts/${RUN}/sim1"
+  }
+ },
+ {
+  "tool": "md_pattern_physics_set",
+  "mutating": true,
+  "id": "pd-fine",
+  "args": {
+   "all_patterns": true,
+   "particle_distance_mm": 10
+  }
+ },
+ {
+  "tool": "md_topstitch_add",
+  "mutating": true,
+  "id": "hem-ts-0",
+  "args": {
+   "mode": "segment",
+   "style_index": 0,
+   "pattern_index": 0,
+   "line_index": 0
+  }
+ },
+ {
+  "tool": "md_topstitch_add",
+  "mutating": true,
+  "id": "hem-ts-1",
+  "args": {
+   "mode": "segment",
+   "style_index": 0,
+   "pattern_index": 1,
+   "line_index": 0
+  }
+ },
+ {
+  "tool": "md_topstitch_add",
+  "mutating": true,
+  "id": "hem-ts-2",
+  "args": {
+   "mode": "segment",
+   "style_index": 0,
+   "pattern_index": 2,
+   "line_index": 0
+  }
+ },
+ {
+  "tool": "md_topstitch_add",
+  "mutating": true,
+  "id": "hem-ts-3",
+  "args": {
+   "mode": "segment",
+   "style_index": 0,
+   "pattern_index": 3,
+   "line_index": 0
+  }
+ },
+ {
+  "tool": "md_fabric_material_set",
+  "mutating": true,
+  "id": "color",
+  "args": {
+   "index": 1,
+   "face": "front",
+   "base_color": {
+    "r": 0.85,
+    "g": 0.45,
+    "b": 0.18,
+    "a": 1.0
+   },
+   "roughness_type": "intensity",
+   "roughness_intensity": 85
+  },
+  "continue_on_error": true
+ },
+ {
+  "tool": "md_graphic_add",
+  "mutating": true,
+  "id": "chest-print",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/uv-checker.png",
+   "pattern_index": 0,
+   "x_mm": 250,
+   "y_mm": 190,
+   "width_mm": 120,
+   "height_mm": 120,
+   "name": "Chest_Print"
+  },
+  "continue_on_error": true
+ },
+ {
+  "tool": "md_simulation_run",
+  "mutating": true,
+  "id": "sim-2",
+  "args": {
+   "total_steps": 1500,
+   "chunk_steps": 150,
+   "settle_threshold_mm": 1.0,
+   "probe_every_chunks": 2,
+   "min_steps": 450,
+   "timeout_ms": 120000
+  }
+ },
+ {
+  "tool": "md_view_capture3d",
+  "mutating": true,
+  "id": "cap-2",
+  "args": {
+   "views": [
+    "front",
+    "back",
+    "three_quarter_left",
+    "three_quarter_right"
+   ],
+   "path_prefix": "${WORKSPACE}/artifacts/${RUN}/final"
+  }
+ },
+ {
+  "tool": "md_uv_reset_2d",
+  "mutating": true,
+  "id": "uv-reset"
+ },
+ {
+  "tool": "md_uv_pack",
+  "mutating": true,
+  "id": "uv-pack",
+  "args": {
+   "padding_native": 0.004,
+   "rotation_angles_deg": [
+    0,
+    90
+   ],
+   "advanced_search": true
+  }
+ },
+ {
+  "tool": "md_checkpoint_create",
+  "mutating": true,
+  "id": "master",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/tshirt-master.zprj"
+  }
+ },
+ {
+  "tool": "md_export_obj",
+  "mutating": true,
+  "id": "obj",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/export/tshirt.obj",
+   "thin": true,
+   "unified_uv": true,
+   "weld": "fully_welded"
+  }
+ },
+ {
+  "tool": "md_export_fbx",
+  "mutating": true,
+  "id": "fbx",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/export/tshirt.fbx",
+   "thin": true,
+   "unified_uv": true,
+   "weld": "fully_welded",
+   "single_object": true
+  }
+ },
+ {
+  "tool": "md_export_usd",
+  "mutating": true,
+  "id": "usd",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/export/tshirt.usd",
+   "thin": true,
+   "meters_per_unit": 0.001
+  },
+  "continue_on_error": true
+ }
+]

@@ -1,0 +1,1077 @@
+{
+  "operation_id": "a-review-check-final",
+  "arguments_hash": "5f145f4c4ef1ab28ca6425af3bc3a4db87e9c0b0781933c6cc652d00715ddfd0",
+  "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+  "expected_observation": "obs-dbff69685e3ed6456455b20a2918e2b9",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791337696896,
+  "updated_at": 1791337696988,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "5f145f4c4ef1ab28ca6425af3bc3a4db87e9c0b0781933c6cc652d00715ddfd0",
+      "completed_at": 1791337696.954768,
+      "operation_id": "a-review-check-final",
+      "result": {
+        "data_sources": {
+          "cross_check": "native seam group names/count/membership vs JSON",
+          "inner_line_children": "GetPatternInputInformation",
+          "line_indices_and_lengths": "GetPatternLineInfo (native outline line index and arc length)",
+          "seams": "ExportPatternJSON (staged, deleted after parsing; geometry and seams unchanged, see side_effects)"
+        },
+        "does_not_prove": [
+          "2D seam topology and flat arc lengths only: no drape, fit, simulation, collision or layer-order check",
+          "twist rule: matched traversals must keep the two pieces' interiors on opposite sides (pieces shown outside-up in 2D, as MD shows them); intended reversed pieces cannot be told apart, groups MD marks bIsTurned are not judged",
+          "length mismatch can be intended ease (sleeve cap, gathers); tolerances are configurable",
+          "open edges are often intended (hems, necklines, openings) and are reported as info",
+          "seams on inner lines are checked for length and overlap, not for twist (fabric lies on both sides of an inner line)",
+          "seam allowance, notches, fold angle/strength, elastic, topstitches, buttons, zippers and trims are not checked",
+          "relies on ExportPatternJSON (MD validates nothing, the format is undocumented); JSON and native data are cross-checked"
+        ],
+        "findings": [
+          {
+            "id": "F1",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  0
+                ],
+                "pattern": 0
+              },
+              {
+                "child": null,
+                "lines": [
+                  0
+                ],
+                "pattern": 1
+              }
+            ],
+            "measurements": {
+              "directions": [
+                "forward",
+                "forward"
+              ],
+              "interior_left_of_traversal": [
+                true,
+                true
+              ]
+            },
+            "message": "Matched traversals keep both piece interiors on the same side (seam is turned over); reverse one side's direction",
+            "pair": 0,
+            "patterns": [
+              {
+                "index": 0,
+                "name": "A_Front"
+              },
+              {
+                "index": 1,
+                "name": "A_Back"
+              }
+            ],
+            "seam_group": {
+              "index": 1,
+              "name": "Sewing_198199"
+            },
+            "severity": "error",
+            "type": "twisted_seam"
+          },
+          {
+            "id": "F2",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 0
+              },
+              {
+                "child": null,
+                "lines": [
+                  2
+                ],
+                "pattern": 1
+              }
+            ],
+            "measurements": {
+              "difference_mm": 27.07,
+              "length_a_mm": 327.07,
+              "length_b_mm": 300,
+              "ratio": 0.0828
+            },
+            "message": "Sewn lengths differ by 27.1 mm (8.3 %)",
+            "pair": 0,
+            "patterns": [
+              {
+                "index": 0,
+                "name": "A_Front"
+              },
+              {
+                "index": 1,
+                "name": "A_Back"
+              }
+            ],
+            "seam_group": {
+              "index": 2,
+              "name": "Sewing_200218"
+            },
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F3",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  1
+                ],
+                "pattern": 0
+              }
+            ],
+            "measurements": {
+              "overlap_mm": 200,
+              "ranges": [
+                {
+                  "from_mm": 100,
+                  "length_mm": 200,
+                  "line": 1,
+                  "to_mm": 300,
+                  "whole_line": false
+                }
+              ]
+            },
+            "message": "200.0 mm of this edge carry two seams",
+            "patterns": [
+              {
+                "index": 0,
+                "name": "A_Front"
+              }
+            ],
+            "seam_groups": [
+              {
+                "index": 0,
+                "name": "Sewing_196176",
+                "pair": 0
+              },
+              {
+                "index": 4,
+                "name": "Sewing_204256",
+                "pair": 0
+              }
+            ],
+            "severity": "warning",
+            "type": "multiply_sewn_edge"
+          },
+          {
+            "id": "F4",
+            "message": "Piece is not sewn to anything",
+            "patterns": [
+              {
+                "index": 2,
+                "name": "A_Orphan"
+              }
+            ],
+            "severity": "warning",
+            "type": "orphan_pattern"
+          },
+          {
+            "id": "F5",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  3
+                ],
+                "pattern": 0
+              }
+            ],
+            "measurements": {
+              "open_mm": 250,
+              "open_ranges": [
+                {
+                  "from_mm": 250,
+                  "length_mm": 250,
+                  "line": 3,
+                  "to_mm": 500,
+                  "whole_line": false
+                }
+              ],
+              "perimeter_mm": 1627.07
+            },
+            "message": "250.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 0,
+                "name": "A_Front"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F6",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  1
+                ],
+                "pattern": 1
+              }
+            ],
+            "measurements": {
+              "open_mm": 250,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 250,
+                  "line": 1,
+                  "to_mm": 250,
+                  "whole_line": false
+                }
+              ],
+              "perimeter_mm": 1600
+            },
+            "message": "250.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 1,
+                "name": "A_Back"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F7",
+            "lines": [
+              {
+                "child": null,
+                "lines": [
+                  2,
+                  3
+                ],
+                "pattern": 3
+              }
+            ],
+            "measurements": {
+              "open_mm": 400,
+              "open_ranges": [
+                {
+                  "from_mm": 0,
+                  "length_mm": 200,
+                  "line": 2,
+                  "to_mm": 200,
+                  "whole_line": true
+                },
+                {
+                  "from_mm": 0,
+                  "length_mm": 200,
+                  "line": 3,
+                  "to_mm": 200,
+                  "whole_line": true
+                }
+              ],
+              "perimeter_mm": 800
+            },
+            "message": "400.0 mm of the outline is not sewn",
+            "patterns": [
+              {
+                "index": 3,
+                "name": "A_Pocket"
+              }
+            ],
+            "severity": "info",
+            "type": "open_edge"
+          }
+        ],
+        "findings_truncated": false,
+        "pattern_scope": null,
+        "patterns": [
+          {
+            "index": 0,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 1627.07,
+                "line_count": 4,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 300,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 500,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": true,
+                "index": 2,
+                "length_mm": 327.07,
+                "shape": "natural_spline_chord",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 500,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "A_Front",
+            "open_edges": [
+              {
+                "from_mm": 250,
+                "length_mm": 250,
+                "line": 3,
+                "to_mm": 500,
+                "whole_line": false
+              }
+            ],
+            "open_outline_mm": 250,
+            "perimeter_mm": 1627.07,
+            "seam_groups": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 5,
+            "sewn_outline_mm": 1377.07
+          },
+          {
+            "index": 1,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": false,
+                "length_mm": 200,
+                "line_count": 1,
+                "outline_duplicate": false
+              },
+              {
+                "child": 1,
+                "closed": true,
+                "length_mm": 1600,
+                "line_count": 4,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 300,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 500,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 300,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 500,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "A_Back",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 250,
+                "line": 1,
+                "to_mm": 250,
+                "whole_line": false
+              }
+            ],
+            "open_outline_mm": 250,
+            "perimeter_mm": 1600,
+            "seam_groups": [
+              0,
+              1,
+              2,
+              3,
+              5
+            ],
+            "seam_sides_on_inner_lines": 1,
+            "seam_sides_on_outline": 4,
+            "sewn_outline_mm": 1350
+          },
+          {
+            "index": 2,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 433.15,
+                "line_count": 3,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 150,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 138.92,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 144.22,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "A_Orphan",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 150,
+                "line": 0,
+                "to_mm": 150,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 138.92,
+                "line": 1,
+                "to_mm": 138.92,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 144.22,
+                "line": 2,
+                "to_mm": 144.22,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 433.15,
+            "perimeter_mm": 433.15,
+            "seam_groups": [],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 0,
+            "sewn_outline_mm": 0
+          },
+          {
+            "index": 3,
+            "inner_lines": [
+              {
+                "child": 0,
+                "closed": true,
+                "length_mm": 800,
+                "line_count": 4,
+                "outline_duplicate": true
+              }
+            ],
+            "lines": [
+              {
+                "curved": false,
+                "index": 0,
+                "length_mm": 200,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 1,
+                "length_mm": 200,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 2,
+                "length_mm": 200,
+                "shape": "straight",
+                "shape_matches_length": true
+              },
+              {
+                "curved": false,
+                "index": 3,
+                "length_mm": 200,
+                "shape": "straight",
+                "shape_matches_length": true
+              }
+            ],
+            "name": "A_Pocket",
+            "open_edges": [
+              {
+                "from_mm": 0,
+                "length_mm": 200,
+                "line": 2,
+                "to_mm": 200,
+                "whole_line": true
+              },
+              {
+                "from_mm": 0,
+                "length_mm": 200,
+                "line": 3,
+                "to_mm": 200,
+                "whole_line": true
+              }
+            ],
+            "open_outline_mm": 400,
+            "perimeter_mm": 800,
+            "seam_groups": [
+              4,
+              5
+            ],
+            "seam_sides_on_inner_lines": 0,
+            "seam_sides_on_outline": 2,
+            "sewn_outline_mm": 400
+          }
+        ],
+        "seam_groups": [
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 0,
+            "json_position": 0,
+            "name": "Sewing_196176",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.49168161,
+                    "fraction_start": 0.18438061,
+                    "inner_line_id": null,
+                    "length_mm": 500,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 500,
+                        "line": 1,
+                        "to_mm": 500,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "A_Front"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.6875,
+                    "fraction_start": 1,
+                    "inner_line_id": null,
+                    "length_mm": 500,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 500,
+                        "line": 3,
+                        "to_mm": 500,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "A_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 1,
+            "json_position": 1,
+            "name": "Sewing_198199",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "twisted",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.18438061,
+                    "fraction_start": 0,
+                    "inner_line_id": null,
+                    "length_mm": 300,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 300,
+                        "line": 0,
+                        "to_mm": 300,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "A_Front"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.1875,
+                    "fraction_start": 0,
+                    "inner_line_id": null,
+                    "length_mm": 300,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 300,
+                        "line": 0,
+                        "to_mm": 300,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "A_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 2,
+            "json_position": 2,
+            "name": "Sewing_200218",
+            "pairs": [
+              {
+                "length_difference_mm": 27.07,
+                "length_ratio": 0.0828,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.69269902,
+                    "fraction_start": 0.49168161,
+                    "inner_line_id": null,
+                    "length_mm": 327.07,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 327.07,
+                        "line": 2,
+                        "to_mm": 327.07,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "A_Front"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.5,
+                    "fraction_start": 0.6875,
+                    "inner_line_id": null,
+                    "length_mm": 300,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 300,
+                        "line": 2,
+                        "to_mm": 300,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      2
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "A_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 3,
+            "json_position": 3,
+            "name": "Sewing_202237",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.84634948,
+                    "fraction_start": 0.69269902,
+                    "inner_line_id": null,
+                    "length_mm": 250,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 250,
+                        "line": 3,
+                        "to_mm": 250,
+                        "whole_line": false
+                      }
+                    ],
+                    "lines": [
+                      3
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "A_Front"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.34375,
+                    "fraction_start": 0.5,
+                    "inner_line_id": null,
+                    "length_mm": 250,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 250,
+                        "length_mm": 250,
+                        "line": 1,
+                        "to_mm": 500,
+                        "whole_line": false
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 1,
+                      "name": "A_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 4,
+            "json_position": 4,
+            "name": "Sewing_204256",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "consistent",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.36876121,
+                    "fraction_start": 0.24584082,
+                    "inner_line_id": null,
+                    "length_mm": 200,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 100,
+                        "length_mm": 200,
+                        "line": 1,
+                        "to_mm": 300,
+                        "whole_line": false
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 0,
+                      "name": "A_Front"
+                    }
+                  },
+                  {
+                    "child": null,
+                    "direction": "reverse",
+                    "fraction_end": 0.25,
+                    "fraction_start": 0.5,
+                    "inner_line_id": null,
+                    "length_mm": 200,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 200,
+                        "line": 1,
+                        "to_mm": 200,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      1
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 3,
+                      "name": "A_Pocket"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": false
+          },
+          {
+            "fold": {
+              "iAngle": 180,
+              "iStrength": 5
+            },
+            "index": 5,
+            "json_position": 5,
+            "name": "Sewing_206275",
+            "pairs": [
+              {
+                "length_difference_mm": 0,
+                "length_ratio": 0,
+                "orientation": "not_assessable_inner_line",
+                "pair": 0,
+                "sides": [
+                  {
+                    "child": null,
+                    "direction": "forward",
+                    "fraction_end": 0.25,
+                    "fraction_start": 0,
+                    "inner_line_id": null,
+                    "length_mm": 200,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 200,
+                        "line": 0,
+                        "to_mm": 200,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "outline",
+                    "pattern": {
+                      "index": 3,
+                      "name": "A_Pocket"
+                    }
+                  },
+                  {
+                    "child": 0,
+                    "direction": "forward",
+                    "fraction_end": 1,
+                    "fraction_start": 0,
+                    "inner_line_id": "fgYAW6",
+                    "length_mm": 200,
+                    "line_id_consistent": true,
+                    "line_ranges": [
+                      {
+                        "from_mm": 0,
+                        "length_mm": 200,
+                        "line": 0,
+                        "to_mm": 200,
+                        "whole_line": true
+                      }
+                    ],
+                    "lines": [
+                      0
+                    ],
+                    "on": "inner_line",
+                    "pattern": {
+                      "index": 1,
+                      "name": "A_Back"
+                    }
+                  }
+                ]
+              }
+            ],
+            "turned": true
+          }
+        ],
+        "side_effects": [],
+        "summary": {
+          "checked_patterns": 4,
+          "data_consistent": true,
+          "findings_by_severity": {
+            "error": 1,
+            "info": 3,
+            "warning": 3
+          },
+          "findings_by_type": {
+            "length_mismatch": 1,
+            "multiply_sewn_edge": 1,
+            "open_edge": 3,
+            "orphan_pattern": 1,
+            "twisted_seam": 1
+          },
+          "pattern_count": 4,
+          "seam_group_count": 6,
+          "seam_pair_count": 6,
+          "status": "errors_found"
+        },
+        "tolerances": {
+          "length_error_ratio": 0.1,
+          "length_tolerance_mm": 2,
+          "length_tolerance_ratio": 0.01,
+          "max_findings": 200,
+          "min_open_mm": 1,
+          "overlap_tolerance_mm": 1
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "pattern_json_readback",
+        "checks": [
+          "pattern_json_export_parsed",
+          "native_line_info_read",
+          "json_native_geometry_match",
+          "seam_groups_names_count_membership_match_native"
+        ],
+        "level": "verified",
+        "scope": "2D seam topology and flat arc lengths; not drape, fit or simulation quality",
+        "unverified": [
+          "2D seam topology and flat arc lengths only: no drape, fit, simulation, collision or layer-order check",
+          "twist rule: matched traversals must keep the two pieces' interiors on opposite sides (pieces shown outside-up in 2D, as MD shows them); intended reversed pieces cannot be told apart, groups MD marks bIsTurned are not judged",
+          "length mismatch can be intended ease (sleeve cap, gathers); tolerances are configurable",
+          "open edges are often intended (hems, necklines, openings) and are reported as info",
+          "seams on inner lines are checked for length and overlap, not for twist (fabric lies on both sides of an inner line)",
+          "seam allowance, notches, fold angle/strength, elastic, topstitches, buttons, zippers and trims are not checked",
+          "relies on ExportPatternJSON (MD validates nothing, the format is undocumented); JSON and native data are cross-checked"
+        ]
+      },
+      "before": {
+        "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+        "observation_id": "obs-dbff69685e3ed6456455b20a2918e2b9",
+        "project_name": "review-scene",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/review-scene.zprj",
+        "pattern_count": 4,
+        "sewing_count": 6,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+        "observation_id": "obs-dbff69685e3ed6456455b20a2918e2b9",
+        "project_name": "review-scene",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/review-scene.zprj",
+        "pattern_count": 4,
+        "sewing_count": 6,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791337696944,
+  "command_kinds": [
+    "sewing.check"
+  ],
+  "step_count": 1
+}

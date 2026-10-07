@@ -1,0 +1,8 @@
+# Preserve exact file bytes: recorded acceptance evidence uses SHA-256 hashes.
+* -text
+*.png binary
+*.zprj binary
+*.blend binary
+*.blend1 binary
+*.avt binary
+*.zfab binary

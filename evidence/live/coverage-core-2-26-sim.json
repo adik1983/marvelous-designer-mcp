@@ -1,0 +1,109 @@
+{
+  "operation_id": "coverage-core-2-26-sim",
+  "arguments_hash": "246983b185bd2466441bac615bfc7a0033caac0277d544cb8dd56e0fc3812850",
+  "document_id": "doc-07bc63162723e99c951d935a",
+  "expected_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-07bc63162723e99c951d935a",
+  "requested_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "status": "succeeded",
+  "created_at": 1791309358097,
+  "updated_at": 1791309358862,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "246983b185bd2466441bac615bfc7a0033caac0277d544cb8dd56e0fc3812850",
+      "completed_at": 1791309358.814681,
+      "operation_id": "coverage-core-2-26-sim",
+      "result": {
+        "calibration_chunk_steps": 10,
+        "cancellation": "between native chunks only",
+        "chunk_count": 3,
+        "chunk_steps": 50,
+        "chunks": [
+          {
+            "index": 0,
+            "seconds": 0.1173,
+            "steps": 10,
+            "steps_completed_total": 10
+          },
+          {
+            "index": 1,
+            "seconds": 0.295,
+            "steps": 50,
+            "steps_completed_total": 60
+          },
+          {
+            "index": 2,
+            "seconds": 0.2198,
+            "steps": 40,
+            "steps_completed_total": 100
+          }
+        ],
+        "cloth_positions_binding": "GetClothPositions(List[float]) -> None never fills the caller's list in MD 2026.1.149 (pybind copy); OBJ probe is the fallback",
+        "converged": null,
+        "convergence_observable": false,
+        "convergence_probe_requested": "none",
+        "convergence_probe_used": "none",
+        "convergence_rule": null,
+        "displacement_units": null,
+        "elapsed_seconds": 0.6329,
+        "garment_quality_verified": false,
+        "last_max_displacement_mm": null,
+        "min_steps": 0,
+        "probe_every_chunks": 1,
+        "probe_unavailable_reasons": {},
+        "probes_run": 0,
+        "quality": null,
+        "requested_steps": 100,
+        "settle_chunks": 2,
+        "settle_threshold_mm": null,
+        "simulate_returned_true_per_chunk": true,
+        "steps_completed": 100,
+        "stop_reason": "completed"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_return_only",
+        "checks": [
+          "native_simulate_returned_true_per_chunk",
+          "exact_completed_step_count"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "garment fit and drape quality",
+          "solver internal residuals",
+          "convergence (no cloth position probe available)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309358166,
+  "command_kinds": [
+    "simulation.run"
+  ],
+  "step_count": 1
+}

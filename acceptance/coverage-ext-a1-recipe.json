@@ -1,0 +1,557 @@
+[
+ {
+  "id": "new-scene",
+  "tool": "md_document_open",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/empty-project.zprj",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before.zprj"
+  }
+ },
+ {
+  "id": "avatar",
+  "tool": "md_avatar_import",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/private-fixtures/FV2.1_Mannequin.avt",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-avatar.zprj"
+  }
+ },
+ {
+  "id": "proj-info",
+  "tool": "md_project_inspect",
+  "args": {
+   "action": "info"
+  }
+ },
+ {
+  "id": "proj-validate",
+  "tool": "md_project_inspect",
+  "args": {
+   "action": "validate_file",
+   "path": "${WORKSPACE}/artifacts/private-fixtures/empty-project.zprj"
+  }
+ },
+ {
+  "id": "proj-metadata",
+  "tool": "md_project_inspect",
+  "args": {
+   "action": "metadata"
+  }
+ },
+ {
+  "id": "proj-file-metadata",
+  "tool": "md_project_inspect",
+  "args": {
+   "action": "file_metadata",
+   "path": "${WORKSPACE}/artifacts/private-fixtures/V2_Woven_Poplin_1.zfab"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-libraries",
+  "tool": "md_project_inspect",
+  "args": {
+   "action": "libraries"
+  }
+ },
+ {
+  "id": "panel-a",
+  "tool": "md_pattern_create",
+  "args": {
+   "name": "Panel_A",
+   "outline": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 300,
+     "y": 0
+    },
+    {
+     "x": 300,
+     "y": 400
+    },
+    {
+     "x": 0,
+     "y": 400
+    }
+   ]
+  }
+ },
+ {
+  "id": "panel-b",
+  "tool": "md_pattern_create",
+  "args": {
+   "name": "Panel_B",
+   "outline": [
+    {
+     "x": 400,
+     "y": 0
+    },
+    {
+     "x": 700,
+     "y": 0
+    },
+    {
+     "x": 700,
+     "y": 400
+    },
+    {
+     "x": 400,
+     "y": 400
+    }
+   ]
+  }
+ },
+ {
+  "id": "panel-c",
+  "tool": "md_pattern_create",
+  "args": {
+   "name": "Panel_C",
+   "outline": [
+    {
+     "x": 800,
+     "y": 0
+    },
+    {
+     "x": 1100,
+     "y": 0
+    },
+    {
+     "x": 1100,
+     "y": 400
+    },
+    {
+     "x": 800,
+     "y": 400
+    }
+   ]
+  }
+ },
+ {
+  "id": "cut-line",
+  "tool": "md_internal_line_create",
+  "args": {
+   "pattern_index": 2,
+   "mode": "points",
+   "closed": false,
+   "points": [
+    {
+     "x": 950,
+     "y": 0
+    },
+    {
+     "x": 950,
+     "y": 400
+    }
+   ]
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "insp-pattern",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "pattern",
+   "pattern_index": 2
+  }
+ },
+ {
+  "id": "insp-overview",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "overview"
+  }
+ },
+ {
+  "id": "insp-components",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "components"
+  }
+ },
+ {
+  "id": "insp-on-body",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "on_body"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "insp-lookup",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "lookup",
+   "pattern_name": "Panel_A"
+  }
+ },
+ {
+  "id": "insp-intersections",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "intersections",
+   "lines": [
+    {
+     "x1": 0,
+     "y1": 0,
+     "x2": 100,
+     "y2": 100
+    },
+    {
+     "x1": 0,
+     "y1": 100,
+     "x2": 100,
+     "y2": 0
+    }
+   ]
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "insp-settings",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "settings"
+  }
+ },
+ {
+  "id": "partial-seam",
+  "tool": "md_sewing_create_partial",
+  "args": {
+   "pattern_a": 0,
+   "line_a": 1,
+   "start_a": 0.25,
+   "end_a": 0.75,
+   "pattern_b": 1,
+   "line_b": 3,
+   "start_b": 0.25,
+   "end_b": 0.75,
+   "direction_a": true,
+   "direction_b": false
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "insp-seams",
+  "tool": "md_pattern_inspect",
+  "args": {
+   "action": "seam_groups"
+  }
+ },
+ {
+  "id": "props-category",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "category",
+   "index": 0,
+   "category": 1
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "props-classification",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "classification",
+   "index": 0,
+   "classification": "Body"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "props-select",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "select",
+   "indices": [
+    0,
+    1
+   ],
+   "selected": true
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "props-fabric",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "piece_fabric_index",
+   "index": 1,
+   "fabric_index": 0
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "props-hires",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "hi_res_tolerance",
+   "tolerance_type": "particle_distance",
+   "range_mm": [
+    5,
+    20
+   ]
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "props-archive",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "archive",
+   "index": 1,
+   "archived": true
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "props-unarchive",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "archive",
+   "index": 1,
+   "archived": false
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "props-activate",
+  "tool": "md_pattern_props",
+  "args": {
+   "action": "activate_all",
+   "activate": true
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "uv-place",
+  "tool": "md_uv_place",
+  "args": {
+   "action": "pattern",
+   "pattern_index": 0,
+   "tile_x": 1,
+   "tile_y": 0
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "snapshot-2d",
+  "tool": "md_pattern_files",
+  "args": {
+   "action": "snapshot_2d",
+   "path": "${WORKSPACE}/artifacts/${RUN}/snapshot-2d.png"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "export-cpx",
+  "tool": "md_pattern_files",
+  "args": {
+   "action": "export_cpx",
+   "path": "${WORKSPACE}/artifacts/${RUN}/patterns.cpx"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "arr-align",
+  "tool": "md_arrangement_tools",
+  "args": {
+   "action": "align_center"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "arr-redrape",
+  "tool": "md_arrangement_tools",
+  "args": {
+   "action": "redrape"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "av-list",
+  "tool": "md_avatar_inspect",
+  "args": {
+   "action": "avatars"
+  }
+ },
+ {
+  "id": "av-measure",
+  "tool": "md_avatar_inspect",
+  "args": {
+   "action": "measurements",
+   "avatar_index": 0
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "av-links",
+  "tool": "md_avatar_inspect",
+  "args": {
+   "action": "measure_links"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "av-grading",
+  "tool": "md_avatar_inspect",
+  "args": {
+   "action": "grading"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "av-smooth",
+  "tool": "md_avatar_manage",
+  "args": {
+   "action": "smooth",
+   "avatar_index": 0,
+   "level": 1
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "av-export-avt",
+  "tool": "md_avatar_manage",
+  "args": {
+   "action": "export_avt",
+   "path": "${WORKSPACE}/artifacts/${RUN}/avatar.avt"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "av-export-pose",
+  "tool": "md_avatar_manage",
+  "args": {
+   "action": "export_pose",
+   "path": "${WORKSPACE}/artifacts/${RUN}/avatar.pos"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-export-zpac",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "export_zpac",
+   "path": "${WORKSPACE}/artifacts/${RUN}/garment.zpac"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-thumbnail",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "save_thumbnail",
+   "source_path": "${WORKSPACE}/artifacts/private-fixtures/empty-project.zprj",
+   "path": "${WORKSPACE}/artifacts/${RUN}/thumb.png"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-set-meta",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "set_metadata",
+   "metadata": {
+    "Style": "MCP-Probe"
+   }
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-change-meta",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "change_metadata",
+   "key": "Style",
+   "value": "MCP-Probe-2"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-api-meta",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "set_file_api_metadata",
+   "path": "${WORKSPACE}/artifacts/${RUN}/garment.zpac",
+   "api_metadata": {
+    "mcp_probe": "1"
+   }
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "piece-checkpoint",
+  "tool": "md_checkpoint_create",
+  "args": {
+   "path": "${WORKSPACE}/artifacts/${RUN}/piece.zprj"
+  }
+ },
+ {
+  "id": "proj-merge",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "import_zprj",
+   "path": "${WORKSPACE}/artifacts/${RUN}/piece.zprj",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-merge.zprj"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-zpac-roundtrip",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "import_zpac",
+   "path": "${WORKSPACE}/artifacts/${RUN}/garment.zpac",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-zpac.zprj"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "lib-swatch",
+  "tool": "md_library_manage",
+  "args": {
+   "action": "add_swatch",
+   "tab_name": "MCP-Probe",
+   "colors": [
+    {
+     "name": "Olive",
+     "r": 56,
+     "g": 64,
+     "b": 26
+    }
+   ]
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "lib-rename-item",
+  "tool": "md_library_manage",
+  "args": {
+   "action": "rename_item",
+   "tab_name": "MCP-Probe",
+   "item_index": 0,
+   "new_name": "Olive-2"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "lib-delete-tab",
+  "tool": "md_library_manage",
+  "args": {
+   "action": "delete_tab",
+   "tab_name": "MCP-Probe"
+  },
+  "continue_on_error": true
+ },
+ {
+  "id": "proj-new",
+  "tool": "md_project_manage",
+  "args": {
+   "action": "new",
+   "recovery_path": "${WORKSPACE}/artifacts/${RUN}/recovery-before-new.zprj"
+  },
+  "continue_on_error": true
+ }
+]

@@ -1,0 +1,447 @@
+{
+  "operation_id": "a-review-diagram-jacket-fronts-final",
+  "arguments_hash": "38c6a34810807b08c10d8670cb351449305577a1c0d495005190bd0bca0912b5",
+  "document_id": "doc-55fe404bc48a3a8b4c20e973",
+  "expected_observation": "obs-117db1463729b8e6966d89c462dd681d",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791337695163,
+  "updated_at": 1791337695381,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "38c6a34810807b08c10d8670cb351449305577a1c0d495005190bd0bca0912b5",
+      "completed_at": 1791337695.3709161,
+      "operation_id": "a-review-diagram-jacket-fronts-final",
+      "result": {
+        "findings": [
+          {
+            "id": "F1",
+            "message": "Sewn lengths differ by 2.6 mm (1.2 %)",
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F3",
+            "message": "Sewn lengths differ by 2.6 mm (1.2 %)",
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F5",
+            "message": "980.0 mm of the outline is not sewn",
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F6",
+            "message": "980.0 mm of the outline is not sewn",
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F11",
+            "message": "150.0 mm of the outline is not sewn",
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F12",
+            "message": "150.0 mm of the outline is not sewn",
+            "severity": "info",
+            "type": "open_edge"
+          }
+        ],
+        "frame": {
+          "margin_px": 60,
+          "mm_max": [
+            850,
+            880
+          ],
+          "mm_min": [
+            -340,
+            -80
+          ],
+          "note": "pattern 2D frame (mm, Y up, as md_pattern_create); image y grows downward",
+          "px_per_mm": 1.2436974789915967,
+          "top_px": 50
+        },
+        "images": [
+          {
+            "bytes": 191188,
+            "height": 1500,
+            "mime_type": "image/png",
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/jacket-fronts-v4.png",
+            "sha256": "330370ffd4db856e5b9cdc76ef0ee8bfe535f7d3f7108ca92fb547ab67d74e60",
+            "width": 1600
+          }
+        ],
+        "pattern_scope": [
+          0,
+          1,
+          8,
+          9
+        ],
+        "patterns": [
+          {
+            "index": 0,
+            "inner_lines": [
+              {
+                "child": 0,
+                "label_px": [
+                  545,
+                  482.4
+                ],
+                "length_mm": 6,
+                "line": 0
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  700.5,
+                  1205.2
+                ],
+                "length_mm": 140,
+                "line": 0
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  801.7,
+                  1095
+                ],
+                "length_mm": 160.08,
+                "line": 1
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  700.5,
+                  984.2
+                ],
+                "length_mm": 150,
+                "line": 2
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  599.3,
+                  1095
+                ],
+                "length_mm": 160.08,
+                "line": 3
+              }
+            ],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  712.9,
+                  1230.9
+                ],
+                "length_mm": 310
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  867.9,
+                  927.8
+                ],
+                "length_mm": 511.57
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  776.1,
+                  507.1
+                ],
+                "length_mm": 222.24
+              },
+              {
+                "index": 3,
+                "label_px": [
+                  714.7,
+                  358.5
+                ],
+                "length_mm": 106.42
+              },
+              {
+                "index": 4,
+                "label_px": [
+                  632.5,
+                  411.2
+                ],
+                "length_mm": 140.32
+              },
+              {
+                "index": 5,
+                "label_px": [
+                  532.6,
+                  448.5
+                ],
+                "length_mm": 20
+              },
+              {
+                "index": 6,
+                "label_px": [
+                  533.2,
+                  839.7
+                ],
+                "length_mm": 650
+              }
+            ],
+            "name": "Jacket_Front_L"
+          },
+          {
+            "index": 1,
+            "inner_lines": [
+              {
+                "child": 0,
+                "label_px": [
+                  420.7,
+                  482.4
+                ],
+                "length_mm": 6,
+                "line": 0
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  265.2,
+                  1205.2
+                ],
+                "length_mm": 140,
+                "line": 0
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  366.4,
+                  1095
+                ],
+                "length_mm": 160.08,
+                "line": 1
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  265.2,
+                  984.2
+                ],
+                "length_mm": 150,
+                "line": 2
+              },
+              {
+                "child": 1,
+                "label_px": [
+                  164,
+                  1095
+                ],
+                "length_mm": 160.08,
+                "line": 3
+              }
+            ],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  252.8,
+                  1230.9
+                ],
+                "length_mm": 310
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  432.5,
+                  839.7
+                ],
+                "length_mm": 650
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  433.1,
+                  448.5
+                ],
+                "length_mm": 20
+              },
+              {
+                "index": 3,
+                "label_px": [
+                  333.2,
+                  411.2
+                ],
+                "length_mm": 140.32
+              },
+              {
+                "index": 4,
+                "label_px": [
+                  251,
+                  358.5
+                ],
+                "length_mm": 106.42
+              },
+              {
+                "index": 5,
+                "label_px": [
+                  189.6,
+                  507.1
+                ],
+                "length_mm": 222.24
+              },
+              {
+                "index": 6,
+                "label_px": [
+                  97.8,
+                  927.8
+                ],
+                "length_mm": 511.57
+              }
+            ],
+            "name": "Jacket_Front_R"
+          },
+          {
+            "index": 8,
+            "inner_lines": [],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  1198,
+                  236
+                ],
+                "length_mm": 140
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  1275.2,
+                  149.1
+                ],
+                "length_mm": 160.08
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  1198,
+                  63
+                ],
+                "length_mm": 150
+              },
+              {
+                "index": 3,
+                "label_px": [
+                  1120.8,
+                  149.1
+                ],
+                "length_mm": 160.08
+              }
+            ],
+            "name": "Jacket_Pocket_L"
+          },
+          {
+            "index": 9,
+            "inner_lines": [],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  1446.7,
+                  236
+                ],
+                "length_mm": 140
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  1523.9,
+                  149.1
+                ],
+                "length_mm": 160.08
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  1446.7,
+                  63
+                ],
+                "length_mm": 150
+              },
+              {
+                "index": 3,
+                "label_px": [
+                  1369.5,
+                  149.1
+                ],
+                "length_mm": 160.08
+              }
+            ],
+            "name": "Jacket_Pocket_R"
+          }
+        ],
+        "rendering": "own vector display list: SVG text, PNG from a built-in anti-aliased rasterizer (PNG labels in upper case)",
+        "seam_findings": {
+          "findings_by_severity": {
+            "error": 0,
+            "info": 4,
+            "warning": 2
+          },
+          "findings_by_type": {
+            "length_mismatch": 2,
+            "open_edge": 4
+          },
+          "status": "warnings_found"
+        },
+        "side_effects": [],
+        "svg": {
+          "bytes": 42141,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/jacket-fronts-v4.svg",
+          "sha256": "00a398e22136fcbd798bb35ed476c91e4e087f8dba8e5ecdad744879be629885"
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "png_file_verified",
+        "checks": [
+          "pattern_json_export_parsed",
+          "native_line_info_read",
+          "png_ihdr_matches_size",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "visual legibility (inspect the image)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-55fe404bc48a3a8b4c20e973",
+        "observation_id": "obs-117db1463729b8e6966d89c462dd681d",
+        "project_name": "jacket-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/jacket-master.zprj",
+        "pattern_count": 10,
+        "sewing_count": 24,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-55fe404bc48a3a8b4c20e973",
+        "observation_id": "obs-117db1463729b8e6966d89c462dd681d",
+        "project_name": "jacket-master",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-v3k/jacket-master.zprj",
+        "pattern_count": 10,
+        "sewing_count": 24,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791337695211,
+  "command_kinds": [
+    "pattern.diagram"
+  ],
+  "step_count": 1
+}

@@ -1,0 +1,227 @@
+{
+  "operation_id": "b1007-e-holefold",
+  "arguments_hash": "104aef317250ebcfd61a3af1d7ffd4d5fdb58ebfa8c8b2521485396f6218cd79",
+  "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+  "expected_observation": "obs-f2c0c52f8c2c6c23a3de7187c90e0521",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-6564a48c51e2e7d8b922aae6",
+  "requested_observation": "obs-9950d14241ed4143a250bf2c26b1e259",
+  "status": "succeeded",
+  "created_at": 1791336821546,
+  "updated_at": 1791336821975,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "104aef317250ebcfd61a3af1d7ffd4d5fdb58ebfa8c8b2521485396f6218cd79",
+      "completed_at": 1791336821.9631062,
+      "operation_id": "b1007-e-holefold",
+      "result": {
+        "base_lines": {
+          "dropped_copies": [
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Left",
+              "readable": true,
+              "removed": 1
+            },
+            {
+              "kept_referenced": 0,
+              "pattern": "B_Right",
+              "readable": true,
+              "removed": 1
+            }
+          ],
+          "readback": {
+            "after": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "expected": [
+              [
+                "B_Left",
+                1
+              ],
+              [
+                "B_Right",
+                1
+              ]
+            ],
+            "status": "matched"
+          }
+        },
+        "button_counts": {
+          "json": {
+            "heads": 0,
+            "holes": 1
+          },
+          "native": {
+            "heads": 0,
+            "holes": 1
+          }
+        },
+        "edited_json": {
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/e1-hole-fold.edited.json",
+          "sha256": "1ad4ba3b65b109b7934558d1e9e64c71315f92350f3a482b59aea5dfb1e59b66"
+        },
+        "fold": [
+          {
+            "angle_deg": 90,
+            "name": "Sewing_142281",
+            "seam_group": 0,
+            "strength": 10
+          }
+        ],
+        "operations_applied": [
+          {
+            "angle_deg": 0,
+            "distance_to_outline_mm": 100,
+            "item": 0,
+            "name": "B_Right",
+            "op": "buttonhole_add",
+            "pattern": 1,
+            "xy_mm": [
+              360,
+              200
+            ]
+          },
+          {
+            "after": {
+              "angle_deg": 90,
+              "strength": 10
+            },
+            "before": {
+              "angle_deg": 180,
+              "strength": 5
+            },
+            "name": "Sewing_142281",
+            "op": "fold_set",
+            "seam_group": 0
+          }
+        ],
+        "patterns": [
+          {
+            "button_heads": [],
+            "buttonholes": [],
+            "index": 0,
+            "name": "B_Left"
+          },
+          {
+            "button_heads": [],
+            "buttonholes": [
+              [
+                360,
+                200,
+                0
+              ]
+            ],
+            "index": 1,
+            "name": "B_Right"
+          }
+        ],
+        "physics_not_restored": [],
+        "physics_restored": [
+          {
+            "field": "layer",
+            "index": 1,
+            "value": 1
+          }
+        ],
+        "readback_checks": {
+          "B_Left.ButtonHeadList": "matched",
+          "B_Left.ButtonHoleList": "matched",
+          "B_Left.NotchList.count": "matched",
+          "B_Left.OuterSeamAllowanceList.count": "matched",
+          "B_Right.ButtonHeadList": "matched",
+          "B_Right.ButtonHoleList": "matched",
+          "B_Right.NotchList.count": "matched",
+          "B_Right.OuterSeamAllowanceList.count": "matched",
+          "base_lines": "matched",
+          "fold.Sewing_142281": "matched",
+          "native_button_counts": "matched",
+          "seam_group_names": "matched"
+        },
+        "recovery": {
+          "bytes": 89392,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/b-json-dialog/e1-hole-fold.zprj",
+          "sha256": "97c134f8734f1c54b6be162f979e0d70080204d4cb279d8d228b1d6d8c2081a1"
+        },
+        "side_effects": [
+          "the scene was replaced: 3D drape reset (patterns at their arrangement points), arrangement shape style back to Curved; simulate again",
+          "fabric list may gain a default 'FABRIC 1' at index 0 (fabric indices shift; assignments are kept by UUID)",
+          "the document is unsaved (project path cleared); save it with document.save"
+        ],
+        "trim_index_shift": null,
+        "units": "mm in the pattern.create frame (pattern JSON ShapeInfo coordinates); angles in degrees"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "recovery_archive_saved",
+          "native_returned_true",
+          "pattern_names_and_order_preserved",
+          "json_readback_button_lists",
+          "json_readback_fold_data",
+          "notch_and_seam_allowance_counts_preserved",
+          "seam_group_names_preserved",
+          "native_button_pair_counts",
+          "base_line_not_duplicated",
+          "physics_restore_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "visible button rotation from fAngle (live 2026-10-07: 90 degrees kept in JSON, not visibly rotated in 3D)",
+          "fold angle/strength effect on the simulated drape",
+          "write-only pattern flags (strengthen, freeze, hide_3d, lock) are reset by the import"
+        ]
+      },
+      "before": {
+        "document_id": "doc-6564a48c51e2e7d8b922aae6",
+        "observation_id": "obs-9950d14241ed4143a250bf2c26b1e259",
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-60f8b28f9bb4eccc7c50e530",
+        "observation_id": "obs-f2c0c52f8c2c6c23a3de7187c90e0521",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 2,
+        "summarized": "full state: md_state_get",
+        "patterns": [
+          {
+            "index": 0,
+            "name": "B_Left",
+            "native_uuid": "noOmaz",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "B_Right",
+            "native_uuid": "mdidVH",
+            "fabric_index": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dispatched_at": 1791336821595,
+  "command_kinds": [
+    "pattern.json.edit"
+  ],
+  "step_count": 1
+}

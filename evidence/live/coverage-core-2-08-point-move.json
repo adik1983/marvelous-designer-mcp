@@ -1,0 +1,179 @@
+{
+  "operation_id": "coverage-core-2-08-point-move",
+  "arguments_hash": "c77616f4d19a918b2cf0cb25c754a6b065ca22a1f92e8a70f83d5ccbe5695beb",
+  "document_id": "doc-522bf8dbb103ef1d294467b1",
+  "expected_observation": "obs-2ebeb197f7e8230933d0534a15b4cecf",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-522bf8dbb103ef1d294467b1",
+  "requested_observation": "obs-3fc02068fb32d6dfeca585d73ed61730",
+  "status": "succeeded",
+  "created_at": 1791309348961,
+  "updated_at": 1791309349117,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "c77616f4d19a918b2cf0cb25c754a6b065ca22a1f92e8a70f83d5ccbe5695beb",
+      "completed_at": 1791309349.08456,
+      "operation_id": "coverage-core-2-08-point-move",
+      "result": {
+        "checks": {
+          "other_points_unchanged": {
+            "actual": [],
+            "expected": [],
+            "status": "matched"
+          },
+          "x_abs_mm": {
+            "actual": 710,
+            "expected": 710,
+            "status": "matched",
+            "tolerance_mm": 0.5
+          },
+          "y_abs_mm": {
+            "actual": 410,
+            "expected": 410,
+            "status": "matched",
+            "tolerance_mm": 0.5
+          }
+        },
+        "frame": "absolute",
+        "frame_conversion": {
+          "bbox_abs": {
+            "maxX": 700,
+            "maxY": 400,
+            "minX": 400,
+            "minY": 0
+          },
+          "bbox_center_offset_mm": 0,
+          "centroid_abs": [
+            550,
+            200
+          ],
+          "centroid_basis": "area centroid of the sampled outline (approximates MD's mesh centroid)",
+          "curved_outline": false,
+          "native_frame": "pseudo-bounding-box: mm, X right, Y down, origin = mesh centroid - half bbox extents (CLO docs)",
+          "origin_top_y_abs": 400,
+          "origin_x_abs": 400,
+          "outline_basis": "GetPatternLineInfo start/mid points"
+        },
+        "native_arguments": [
+          710,
+          410
+        ],
+        "native_frame": "absolute pattern_2d frame (mm, Y up); live-verified on MD 2026.1.149",
+        "native_uuid": "ba46b26f-ab4e-4205-997b-9fd75982396a",
+        "pattern_index": 1,
+        "point_index": 2,
+        "points_after_mm": {
+          "0": [
+            400,
+            0
+          ],
+          "1": [
+            700,
+            0
+          ],
+          "2": [
+            710,
+            410
+          ],
+          "3": [
+            400,
+            400
+          ]
+        },
+        "points_before_mm": {
+          "0": [
+            400,
+            0
+          ],
+          "1": [
+            700,
+            0
+          ],
+          "2": [
+            700,
+            400
+          ],
+          "3": [
+            400,
+            400
+          ]
+        },
+        "pre_validation": {
+          "basis": "straight PointList corners (curves approximated by chords)",
+          "far_margin_mm": 100,
+          "far_outside_bounds": false,
+          "outline_after_abs": [
+            [
+              400,
+              0
+            ],
+            [
+              700,
+              0
+            ],
+            [
+              710,
+              410
+            ],
+            [
+              400,
+              400
+            ]
+          ]
+        },
+        "requested_mm": [
+          710,
+          410
+        ],
+        "target_abs_mm": [
+          710,
+          410
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "outline_pre_validated",
+          "native_point_position_readback",
+          "other_points_unchanged"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "curve shape between moved corners",
+          "sewing length effects",
+          "pseudo-bounding-box origin uses an approximated mesh centroid (exact for symmetric patterns)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-3fc02068fb32d6dfeca585d73ed61730",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 3,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-2ebeb197f7e8230933d0534a15b4cecf",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 3,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309349029,
+  "command_kinds": [
+    "pattern.point.move"
+  ],
+  "step_count": 1
+}

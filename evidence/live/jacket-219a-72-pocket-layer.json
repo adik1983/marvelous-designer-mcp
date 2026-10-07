@@ -1,0 +1,297 @@
+{
+  "operation_id": "jacket-219a-72-pocket-layer",
+  "arguments_hash": "0478560da192de6c45e4c2d4aa4f1d1a068c81463189707a6bc5b73d4ed43569",
+  "document_id": "doc-4f402c17c74d4903204b6d9b",
+  "expected_observation": "obs-4326d78e872c07bc3e6876985f84bb48",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-4f402c17c74d4903204b6d9b",
+  "requested_observation": "obs-4326d78e872c07bc3e6876985f84bb48",
+  "status": "succeeded",
+  "created_at": 1791306011326,
+  "updated_at": 1791306011483,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "0478560da192de6c45e4c2d4aa4f1d1a068c81463189707a6bc5b73d4ed43569",
+      "completed_at": 1791306011.432609,
+      "operation_id": "jacket-219a-72-pocket-layer",
+      "result": {
+        "bulk_particle_distance": false,
+        "checks": {
+          "10.layer": {
+            "actual": 1,
+            "expected": 1,
+            "status": "matched"
+          },
+          "9.layer": {
+            "actual": 1,
+            "expected": 1,
+            "status": "matched"
+          }
+        },
+        "native_calls": 2,
+        "patterns": [
+          {
+            "index": 9,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 1,
+              "mesh_counts_native": {
+                "Face Count": "204",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "120"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 20,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          },
+          {
+            "index": 10,
+            "physics": {
+              "additional_collision_thickness_mm": 2.5,
+              "archived": false,
+              "grain_direction_deg": 0,
+              "layer": 1,
+              "mesh_counts_native": {
+                "Face Count": "204",
+                "Mesh Type": "Triangle",
+                "Vertex Count": "120"
+              },
+              "mesh_type": "Triangle",
+              "particle_distance_mm": 20,
+              "shrinkage_height_pct": 100,
+              "shrinkage_native": {
+                "Height": "100.000000",
+                "Width": "100.000000"
+              },
+              "shrinkage_width_pct": 100,
+              "solidify": false,
+              "solidify_strengthen": 534070.75,
+              "solidify_strengthen_unset_sentinel": true,
+              "unavailable": {},
+              "units": {
+                "additional_collision_thickness_mm": "native value; millimetres assumed (API length convention), unverified",
+                "grain_direction_deg": "degrees"
+              },
+              "uv_back_expansion": false,
+              "uv_side_expansion": false,
+              "write_only_without_getter": [
+                "strengthen",
+                "freeze",
+                "hide_3d",
+                "lock"
+              ]
+            }
+          }
+        ],
+        "requested": {
+          "layer": 1
+        },
+        "targets": [
+          9,
+          10
+        ],
+        "workflow_note": "Layers above 0 are a build-time aid; collapse trims to layer 0 and re-simulate before final export (community-measured)."
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "per_pattern_native_getter_readback",
+          "native_uuid_order_preserved"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "simulation effect"
+        ]
+      },
+      "before": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-4326d78e872c07bc3e6876985f84bb48",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 11,
+        "sewing_count": 29,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 1
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 1
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 1
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 1
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 1
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 1
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+            "fabric_index": 1
+          },
+          {
+            "index": 10,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "01402574-ca1d-4918-96fb-d1643c675b0d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-4326d78e872c07bc3e6876985f84bb48",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 11,
+        "sewing_count": 29,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 1
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 1
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 1
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 1
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 1
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 1
+          },
+          {
+            "index": 9,
+            "name": "Jacket_Pocket_L",
+            "native_uuid": "8cece465-104e-466e-b6ea-47cb5ccc1233",
+            "fabric_index": 1
+          },
+          {
+            "index": 10,
+            "name": "Jacket_Pocket_R",
+            "native_uuid": "01402574-ca1d-4918-96fb-d1643c675b0d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791306011397,
+  "command_kinds": [
+    "pattern.physics.set"
+  ],
+  "step_count": 1
+}

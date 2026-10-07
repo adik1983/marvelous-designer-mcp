@@ -1,0 +1,1457 @@
+{
+  "operation_id": "read-bcdc1d07-653e-4e49-b9f7-7ce425cd2dc1",
+  "arguments_hash": "b8fcc2eb5bc120b0ae4fe82701ab4d8aec351b2b23bfce2c9a9627423f892d84",
+  "document_id": "doc-6131cf8216102155e66735b5",
+  "expected_observation": "obs-7a82da76985f9d35a0ef5235fd9f77b6",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791246346966,
+  "updated_at": 1791246347635,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "document_id": "doc-6131cf8216102155e66735b5",
+        "fabric_count": 0,
+        "fabrics": [],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": []
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": true,
+            "bounds_native": null,
+            "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+            "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "vertex_count": 0
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": []
+          }
+        },
+        "observation_id": "obs-7a82da76985f9d35a0ef5235fd9f77b6",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 0,
+        "patterns": [],
+        "project_name": "continuation-pre-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/continuation-pre-avatar.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "b8fcc2eb5bc120b0ae4fe82701ab4d8aec351b2b23bfce2c9a9627423f892d84",
+      "before": {
+        "document_id": "doc-6131cf8216102155e66735b5",
+        "fabric_count": 0,
+        "fabrics": [],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": []
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": true,
+            "bounds_native": null,
+            "comparison": "exact native ordered XYZ values; excludes velocities and solver internals",
+            "positions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "vertex_count": 0
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": []
+          }
+        },
+        "observation_id": "obs-7a82da76985f9d35a0ef5235fd9f77b6",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 0,
+        "patterns": [],
+        "project_name": "continuation-pre-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live/continuation-pre-avatar.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791246347.562111,
+      "operation_id": "read-bcdc1d07-653e-4e49-b9f7-7ce425cd2dc1",
+      "result": {
+        "arrangements": [
+          {
+            "index": 0,
+            "native": {
+              "ArrangementIndex": "0",
+              "ArrangementName": "Arm_Back_1_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 1,
+            "native": {
+              "ArrangementIndex": "1",
+              "ArrangementName": "Arm_Back_1_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 2,
+            "native": {
+              "ArrangementIndex": "2",
+              "ArrangementName": "Arm_Back_2_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 3,
+            "native": {
+              "ArrangementIndex": "3",
+              "ArrangementName": "Arm_Back_2_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 4,
+            "native": {
+              "ArrangementIndex": "4",
+              "ArrangementName": "Arm_Back_3_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 5,
+            "native": {
+              "ArrangementIndex": "5",
+              "ArrangementName": "Arm_Back_3_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 6,
+            "native": {
+              "ArrangementIndex": "6",
+              "ArrangementName": "Arm_Front_1_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 7,
+            "native": {
+              "ArrangementIndex": "7",
+              "ArrangementName": "Arm_Front_1_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 8,
+            "native": {
+              "ArrangementIndex": "8",
+              "ArrangementName": "Arm_Front_2_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 9,
+            "native": {
+              "ArrangementIndex": "9",
+              "ArrangementName": "Arm_Front_2_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 10,
+            "native": {
+              "ArrangementIndex": "10",
+              "ArrangementName": "Arm_Front_3_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 11,
+            "native": {
+              "ArrangementIndex": "11",
+              "ArrangementName": "Arm_Front_3_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 12,
+            "native": {
+              "ArrangementIndex": "12",
+              "ArrangementName": "Arm_Inside_1_L",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 13,
+            "native": {
+              "ArrangementIndex": "13",
+              "ArrangementName": "Arm_Inside_1_R",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 14,
+            "native": {
+              "ArrangementIndex": "14",
+              "ArrangementName": "Arm_Inside_2_L",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 15,
+            "native": {
+              "ArrangementIndex": "15",
+              "ArrangementName": "Arm_Inside_2_R",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 16,
+            "native": {
+              "ArrangementIndex": "16",
+              "ArrangementName": "Arm_Inside_3_L",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 17,
+            "native": {
+              "ArrangementIndex": "17",
+              "ArrangementName": "Arm_Inside_3_R",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 18,
+            "native": {
+              "ArrangementIndex": "18",
+              "ArrangementName": "Arm_Outside_1_L",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 19,
+            "native": {
+              "ArrangementIndex": "19",
+              "ArrangementName": "Arm_Outside_1_R",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 20,
+            "native": {
+              "ArrangementIndex": "20",
+              "ArrangementName": "Arm_Outside_2_L",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 21,
+            "native": {
+              "ArrangementIndex": "21",
+              "ArrangementName": "Arm_Outside_2_R",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 22,
+            "native": {
+              "ArrangementIndex": "22",
+              "ArrangementName": "Arm_Outside_3_L",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 23,
+            "native": {
+              "ArrangementIndex": "23",
+              "ArrangementName": "Arm_Outside_3_R",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "25",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 24,
+            "native": {
+              "ArrangementIndex": "24",
+              "ArrangementName": "Wrist_Back_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 25,
+            "native": {
+              "ArrangementIndex": "25",
+              "ArrangementName": "Wrist_Back_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 26,
+            "native": {
+              "ArrangementIndex": "26",
+              "ArrangementName": "Wrist_Front_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 27,
+            "native": {
+              "ArrangementIndex": "27",
+              "ArrangementName": "Wrist_Front_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 28,
+            "native": {
+              "ArrangementIndex": "28",
+              "ArrangementName": "Wrist_Inside_L",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 29,
+            "native": {
+              "ArrangementIndex": "29",
+              "ArrangementName": "Wrist_Inside_R",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 30,
+            "native": {
+              "ArrangementIndex": "30",
+              "ArrangementName": "Wrist_Outside_L",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 31,
+            "native": {
+              "ArrangementIndex": "31",
+              "ArrangementName": "Wrist_Outside_R",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 32,
+            "native": {
+              "ArrangementIndex": "32",
+              "ArrangementName": "Body_Back_1_L",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "90",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 33,
+            "native": {
+              "ArrangementIndex": "33",
+              "ArrangementName": "Body_Back_1_R",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "90",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 34,
+            "native": {
+              "ArrangementIndex": "34",
+              "ArrangementName": "Body_Back_2_L",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 35,
+            "native": {
+              "ArrangementIndex": "35",
+              "ArrangementName": "Body_Back_2_R",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 36,
+            "native": {
+              "ArrangementIndex": "36",
+              "ArrangementName": "Body_Back_3_L",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 37,
+            "native": {
+              "ArrangementIndex": "37",
+              "ArrangementName": "Body_Back_3_R",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 38,
+            "native": {
+              "ArrangementIndex": "38",
+              "ArrangementName": "Body_Back_4_L",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 39,
+            "native": {
+              "ArrangementIndex": "39",
+              "ArrangementName": "Body_Back_4_R",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 40,
+            "native": {
+              "ArrangementIndex": "40",
+              "ArrangementName": "Body_Back_5_L",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "15",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 41,
+            "native": {
+              "ArrangementIndex": "41",
+              "ArrangementName": "Body_Back_5_R",
+              "ArrangementOffsetX": "90",
+              "ArrangementOffsetY": "15",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 42,
+            "native": {
+              "ArrangementIndex": "42",
+              "ArrangementName": "Body_Back_Center_1",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "90",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 43,
+            "native": {
+              "ArrangementIndex": "43",
+              "ArrangementName": "Body_Back_Center_2",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 44,
+            "native": {
+              "ArrangementIndex": "44",
+              "ArrangementName": "Body_Back_Center_3",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 45,
+            "native": {
+              "ArrangementIndex": "45",
+              "ArrangementName": "Body_Back_Waist",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "30",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 46,
+            "native": {
+              "ArrangementIndex": "46",
+              "ArrangementName": "Body_Back_Center_5",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "15",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 47,
+            "native": {
+              "ArrangementIndex": "47",
+              "ArrangementName": "Body_Back_Side_R",
+              "ArrangementOffsetX": "80",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 48,
+            "native": {
+              "ArrangementIndex": "48",
+              "ArrangementName": "Body_Back_Side_L",
+              "ArrangementOffsetX": "80",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 49,
+            "native": {
+              "ArrangementIndex": "49",
+              "ArrangementName": "Body_Front_1_L",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "90",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 50,
+            "native": {
+              "ArrangementIndex": "50",
+              "ArrangementName": "Body_Front_1_R",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "90",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 51,
+            "native": {
+              "ArrangementIndex": "51",
+              "ArrangementName": "Body_Front_2_L",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 52,
+            "native": {
+              "ArrangementIndex": "52",
+              "ArrangementName": "Body_Front_2_R",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 53,
+            "native": {
+              "ArrangementIndex": "53",
+              "ArrangementName": "Body_Front_3_L",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 54,
+            "native": {
+              "ArrangementIndex": "54",
+              "ArrangementName": "Body_Front_3_R",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 55,
+            "native": {
+              "ArrangementIndex": "55",
+              "ArrangementName": "Body_Front_4_L",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 56,
+            "native": {
+              "ArrangementIndex": "56",
+              "ArrangementName": "Body_Front_4_R",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 57,
+            "native": {
+              "ArrangementIndex": "57",
+              "ArrangementName": "Body_Front_5_L",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "15",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 58,
+            "native": {
+              "ArrangementIndex": "58",
+              "ArrangementName": "Body_Front_5_R",
+              "ArrangementOffsetX": "60",
+              "ArrangementOffsetY": "15",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 59,
+            "native": {
+              "ArrangementIndex": "59",
+              "ArrangementName": "Body_Front_Center_1",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "90",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 60,
+            "native": {
+              "ArrangementIndex": "60",
+              "ArrangementName": "Body_Front_Center_2",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "75",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 61,
+            "native": {
+              "ArrangementIndex": "61",
+              "ArrangementName": "Body_Front_Center_3",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 62,
+            "native": {
+              "ArrangementIndex": "62",
+              "ArrangementName": "Body_Front_Waist",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "30",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 63,
+            "native": {
+              "ArrangementIndex": "63",
+              "ArrangementName": "Body_Front_Center_5",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "15",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 64,
+            "native": {
+              "ArrangementIndex": "64",
+              "ArrangementName": "Body_Side_R",
+              "ArrangementOffsetX": "70",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 65,
+            "native": {
+              "ArrangementIndex": "65",
+              "ArrangementName": "Body_Side_L",
+              "ArrangementOffsetX": "70",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 66,
+            "native": {
+              "ArrangementIndex": "66",
+              "ArrangementName": "Body_Waist_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "30",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 67,
+            "native": {
+              "ArrangementIndex": "67",
+              "ArrangementName": "Body_Waist_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "35",
+              "ArrangementOffsetZ": "30",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 68,
+            "native": {
+              "ArrangementIndex": "68",
+              "ArrangementName": "Shoulder_L",
+              "ArrangementOffsetX": "45",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 69,
+            "native": {
+              "ArrangementIndex": "69",
+              "ArrangementName": "Shoulder_R",
+              "ArrangementOffsetX": "45",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 70,
+            "native": {
+              "ArrangementIndex": "70",
+              "ArrangementName": "Head",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 71,
+            "native": {
+              "ArrangementIndex": "71",
+              "ArrangementName": "Head_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 72,
+            "native": {
+              "ArrangementIndex": "72",
+              "ArrangementName": "Head_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 73,
+            "native": {
+              "ArrangementIndex": "73",
+              "ArrangementName": "Head_Top_Back",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "15",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 74,
+            "native": {
+              "ArrangementIndex": "74",
+              "ArrangementName": "Head_Top_Center",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 75,
+            "native": {
+              "ArrangementIndex": "75",
+              "ArrangementName": "Head_Top_Front",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "85",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 76,
+            "native": {
+              "ArrangementIndex": "76",
+              "ArrangementName": "Neck_Back",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 77,
+            "native": {
+              "ArrangementIndex": "77",
+              "ArrangementName": "Neck_Collar",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "70",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 78,
+            "native": {
+              "ArrangementIndex": "78",
+              "ArrangementName": "Neck_Front",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 79,
+            "native": {
+              "ArrangementIndex": "79",
+              "ArrangementName": "Neck_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 80,
+            "native": {
+              "ArrangementIndex": "80",
+              "ArrangementName": "Neck_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 81,
+            "native": {
+              "ArrangementIndex": "81",
+              "ArrangementName": "Leg_Calf_Front_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "30",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 82,
+            "native": {
+              "ArrangementIndex": "82",
+              "ArrangementName": "Leg_Calf_Front_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "30",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 83,
+            "native": {
+              "ArrangementIndex": "83",
+              "ArrangementName": "Leg_Front_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 84,
+            "native": {
+              "ArrangementIndex": "84",
+              "ArrangementName": "Leg_Front_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 85,
+            "native": {
+              "ArrangementIndex": "85",
+              "ArrangementName": "Leg_Calf_Back_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "30",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 86,
+            "native": {
+              "ArrangementIndex": "86",
+              "ArrangementName": "Leg_Calf_Back_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "30",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 87,
+            "native": {
+              "ArrangementIndex": "87",
+              "ArrangementName": "Leg_Back_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 88,
+            "native": {
+              "ArrangementIndex": "88",
+              "ArrangementName": "Leg_Back_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 89,
+            "native": {
+              "ArrangementIndex": "89",
+              "ArrangementName": "Leg_Outside_1_L",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "85",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 90,
+            "native": {
+              "ArrangementIndex": "90",
+              "ArrangementName": "Leg_Outside_1_R",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "85",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 91,
+            "native": {
+              "ArrangementIndex": "91",
+              "ArrangementName": "Leg_Outside_2_L",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 92,
+            "native": {
+              "ArrangementIndex": "92",
+              "ArrangementName": "Leg_Outside_2_R",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "55",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 93,
+            "native": {
+              "ArrangementIndex": "93",
+              "ArrangementName": "Leg_Outside_3_L",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "30",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 94,
+            "native": {
+              "ArrangementIndex": "94",
+              "ArrangementName": "Leg_Outside_3_R",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "30",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 95,
+            "native": {
+              "ArrangementIndex": "95",
+              "ArrangementName": "Leg_Skirt_Front",
+              "ArrangementOffsetX": "0",
+              "ArrangementOffsetY": "80",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 96,
+            "native": {
+              "ArrangementIndex": "96",
+              "ArrangementName": "Leg_Skirt_Front_L",
+              "ArrangementOffsetX": "10",
+              "ArrangementOffsetY": "80",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 97,
+            "native": {
+              "ArrangementIndex": "97",
+              "ArrangementName": "Leg_Skirt_Front_R",
+              "ArrangementOffsetX": "10",
+              "ArrangementOffsetY": "80",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 98,
+            "native": {
+              "ArrangementIndex": "98",
+              "ArrangementName": "Leg_Skirt_Back",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "80",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 99,
+            "native": {
+              "ArrangementIndex": "99",
+              "ArrangementName": "Leg_Skirt_Back_L",
+              "ArrangementOffsetX": "40",
+              "ArrangementOffsetY": "80",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 100,
+            "native": {
+              "ArrangementIndex": "100",
+              "ArrangementName": "Leg_Skirt_Back_R",
+              "ArrangementOffsetX": "40",
+              "ArrangementOffsetY": "80",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 101,
+            "native": {
+              "ArrangementIndex": "101",
+              "ArrangementName": "Ankle_Back_L",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 102,
+            "native": {
+              "ArrangementIndex": "102",
+              "ArrangementName": "Ankle_Back_R",
+              "ArrangementOffsetX": "75",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 103,
+            "native": {
+              "ArrangementIndex": "103",
+              "ArrangementName": "Ankle_Front_L",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 104,
+            "native": {
+              "ArrangementIndex": "104",
+              "ArrangementName": "Ankle_Front_R",
+              "ArrangementOffsetX": "25",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 105,
+            "native": {
+              "ArrangementIndex": "105",
+              "ArrangementName": "Ankle_Outside_L",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 106,
+            "native": {
+              "ArrangementIndex": "106",
+              "ArrangementName": "Ankle_Outside_R",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 107,
+            "native": {
+              "ArrangementIndex": "107",
+              "ArrangementName": "Ankle_Inside_L",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 108,
+            "native": {
+              "ArrangementIndex": "108",
+              "ArrangementName": "Ankle_Inside_R",
+              "ArrangementOffsetX": "100",
+              "ArrangementOffsetY": "50",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          },
+          {
+            "index": 109,
+            "native": {
+              "ArrangementIndex": "109",
+              "ArrangementName": "Head_Front",
+              "ArrangementOffsetX": "50",
+              "ArrangementOffsetY": "20",
+              "ArrangementOffsetZ": "50",
+              "ArrangementOrientation": "180",
+              "ArrangementType": "Curved"
+            }
+          }
+        ],
+        "index_scope": "current avatar arrangement list",
+        "total": 110
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "command_kinds": [
+    "arrangement.list"
+  ],
+  "step_count": 1
+}

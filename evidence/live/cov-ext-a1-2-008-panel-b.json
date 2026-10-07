@@ -1,0 +1,557 @@
+{
+  "operation_id": "6536aa8c-f381-4ccf-9ac1--008",
+  "arguments_hash": "64967839c3a58791a15c3f218c79ae0d3d3eb32b6b07c6819b1c10461b020f48",
+  "document_id": "doc-6a2ae6840031642cac2c9641",
+  "expected_observation": "obs-3168f9b699d7e202d4b872bc099da114",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-6a2ae6840031642cac2c9641",
+  "requested_observation": "obs-02301f4b3213f1f5074945410613de1b",
+  "status": "succeeded",
+  "created_at": 1791311972229,
+  "updated_at": 1791311972385,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-6a2ae6840031642cac2c9641",
+        "fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "becc9c42aa8fd7d41185f16577d85e14abc2fe86d7541fc5bda46eb98d047602",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-3168f9b699d7e202d4b872bc099da114",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 2,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "400.000000",
+              "Width": "300.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "0d6f41a0e80fead93d51f40298aea45c33f85e1e152ef39575e711b846ac8557",
+            "geometry_signature": "b1b76d715d4d456311e2b3b78a4356821119269fc1122e63b8559f692c52f8df",
+            "index": 0,
+            "name": "Panel_A",
+            "native_uuid": "0e34dc98-bbf2-48ab-986a-3a7e7a61bafe",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "400.000000",
+              "Width": "300.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "a78b7af28036bd2c941708aad73658a4b7354599ded0f6d99ef3ea8e6861de87",
+            "geometry_signature": "2095471c1a85c674236ccc8b25d1d6d292297791748ba1f5a254babc670326d1",
+            "index": 1,
+            "name": "Panel_B",
+            "native_uuid": "acd6bd9e-a94b-46c8-b60b-5f475a57edb6",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/cov-ext-a1-2/recovery-before-avatar.zprj",
+        "sewing_count": 0
+      },
+      "arguments_hash": "64967839c3a58791a15c3f218c79ae0d3d3eb32b6b07c6819b1c10461b020f48",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-6a2ae6840031642cac2c9641",
+        "fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "becc9c42aa8fd7d41185f16577d85e14abc2fe86d7541fc5bda46eb98d047602",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "name": "",
+                "properties": {
+                  "DivideMesh": "0",
+                  "KineticFriction": "0.050000",
+                  "SkinOffsetMM": "3.000000",
+                  "SoftBodySimulation": "0",
+                  "StaticFriction": "0.800000"
+                },
+                "soft_body_stiffness": 8000,
+                "subdivision_level": 1,
+                "visible": true
+              }
+            ]
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-02301f4b3213f1f5074945410613de1b",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 1,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "400.000000",
+              "Width": "300.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "0d6f41a0e80fead93d51f40298aea45c33f85e1e152ef39575e711b846ac8557",
+            "geometry_signature": "b1b76d715d4d456311e2b3b78a4356821119269fc1122e63b8559f692c52f8df",
+            "index": 0,
+            "name": "Panel_A",
+            "native_uuid": "0e34dc98-bbf2-48ab-986a-3a7e7a61bafe",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/cov-ext-a1-2/recovery-before-avatar.zprj",
+        "sewing_count": 0
+      },
+      "completed_at": 1791311972.3394291,
+      "operation_id": "6536aa8c-f381-4ccf-9ac1--008",
+      "result": {
+        "area_native": 119999.890625,
+        "bounds_native": {
+          "Height": "400.000000",
+          "Width": "300.000000"
+        },
+        "edge_lengths_mm": [
+          300,
+          400,
+          300,
+          400
+        ],
+        "expected_area_mm2": 120000,
+        "fabric_index": 0,
+        "index": 1,
+        "information": {
+          "id": 5394,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "Panel_B",
+          "thumbnail": "pattern2d_1.png",
+          "uuid": "acd6bd9e-a94b-46c8-b60b-5f475a57edb6"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "4"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 300,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 400,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 300,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 400,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "4"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": 400,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 700,
+                      "Point positionY": 0
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 700,
+                      "Point positionY": 400
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 400,
+                      "Point positionY": 400
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "Panel_B",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "4"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 300,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 400,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 300,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 400,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "Panel_B",
+              "PointList": [
+                {
+                  "Point count": "4"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": 400,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 700,
+                  "Point positionY": 0
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 700,
+                  "Point positionY": 400
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 400,
+                  "Point positionY": 400
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 400,
+            "maxX": 700,
+            "maxY": 400,
+            "minX": 400,
+            "minY": 0,
+            "width": 300
+          },
+          "lineCount": 4,
+          "lines": [
+            {
+              "end": {
+                "x": 700,
+                "y": 0
+              },
+              "length": 300,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 550,
+                "y": 0
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 400,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 700,
+                "y": 400
+              },
+              "length": 400,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 700,
+                "y": 200
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 700,
+                "y": 0
+              }
+            },
+            {
+              "end": {
+                "x": 400,
+                "y": 400
+              },
+              "length": 300,
+              "lineIndex": 2,
+              "location": "top",
+              "mid": {
+                "x": 550,
+                "y": 400
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 700,
+                "y": 400
+              }
+            },
+            {
+              "end": {
+                "x": 400,
+                "y": 0
+              },
+              "length": 400,
+              "lineIndex": 3,
+              "location": "left",
+              "mid": {
+                "x": 400,
+                "y": 200
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 400,
+                "y": 400
+              }
+            }
+          ],
+          "patternIndex": 1,
+          "patternName": "Panel_B",
+          "status": "success"
+        },
+        "name": "Panel_B",
+        "native_uuid": "acd6bd9e-a94b-46c8-b60b-5f475a57edb6",
+        "outline_mm": [
+          {
+            "x": 400,
+            "y": 0
+          },
+          {
+            "x": 700,
+            "y": 0
+          },
+          {
+            "x": 700,
+            "y": 400
+          },
+          {
+            "x": 400,
+            "y": 400
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      }
+    }
+  ],
+  "dispatched_at": 1791311972298,
+  "command_kinds": [
+    "pattern.create"
+  ],
+  "step_count": 1
+}

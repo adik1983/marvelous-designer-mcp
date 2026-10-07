@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+PROJECT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ ! -f "$PROJECT_DIR/dist/server.js" ]; then
+  echo 'Build the server first: pnpm install --ignore-scripts && pnpm run build' >&2
+  exit 1
+fi
+exec "$PROJECT_DIR/bin/node-runtime" "$PROJECT_DIR/dist/server.js" "$@"

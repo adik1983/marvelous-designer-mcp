@@ -1,0 +1,46 @@
+node_modules/
+.pnpm-store/
+dist/
+build/
+runtime/
+__pycache__/
+*.pyc
+
+# Local credentials and operating-system files.
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Original assets copied from the installed MD distribution are local inputs.
+# Own garment outputs, previews, QA scripts/reports and provenance are versioned.
+artifacts/private-fixtures/*.avt
+artifacts/private-fixtures/*.zfab
+artifacts/private-fixtures/*.pos
+artifacts/md-templates/
+
+# Agent worktrees (local only)
+.claude/worktrees/
+
+# Machine-local broker settings (see src/config.ts).
+config/local.json
+
+# Scratch directories the offline tests create inside the workspace (removed after each test).
+/rhelper-*/
+/stest-*/
+/rtest-*/
+/rschema-*/
+/rphase0-*/
+/rrecovery-*/
+/revidence-*/
+/rexternal-*/
+/artifacts/atest-*/
+/artifacts/schema-images-*/
+
+# Optional local fit samples (OBJ of a draped garment and its avatar): test_fit_map and test_avatar_measure
+# skip their real-sample cases without them.
+/artifacts/fit-samples-1007/

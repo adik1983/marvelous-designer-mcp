@@ -1,0 +1,60 @@
+{
+  "started": 1791253143.2968261,
+  "thread": "MainThread",
+  "is_main_thread": true,
+  "symbol": "_ZN16QCoreApplication13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEEi",
+  "result": "completed",
+  "iterations": 928,
+  "api_checks": [
+    {
+      "t": 2.11,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 4.26,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 6.39,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 8.52,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 10.65,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 12.79,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 14.98,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 17.19,
+      "patterns": 0,
+      "major": 2026
+    },
+    {
+      "t": 19.4,
+      "patterns": 0,
+      "major": 2026
+    }
+  ],
+  "pump_ms_p50": 0.31,
+  "pump_ms_max": 15.15,
+  "gap_ms_p95": 21.17,
+  "stopped_by_file": false,
+  "finished": 1791253163.317782
+}

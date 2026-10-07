@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "pattern.json.edit",
+    "description": "Typed edits of the pattern JSON for what MD 2026.1.219 has no working API: single button heads and buttonholes (add/move/remove; x_mm/y_mm in the pattern.create frame, the frame of md_pattern_get points) and seam fold angle/strength. Every operation is validated before any mutation (pattern and seam group exist and are uniquely named, positions inside the pattern outline with >= 1 mm clearance, coinciding items refused, integer fold angle 0-360 / strength 0-20, not on turned seams, unknown entry structures refused); then recovery_path is saved, the edited export is imported and verified by a fresh export (button lists, fold data, notch and seam-allowance counts, seam names, no duplicated contour) and GetButtonPairInfoAsJson counts. Use it on flat patterns before draping, graphics and physics tuning: the import replaces the scene (3D drape and arrangement style reset to Curved, a default fabric may be prepended, the document becomes unsaved, graphic styles would be dropped - refused while any exist). Button heads imported this way come before all patterns in MD's trim-inclusive pattern index space (graphics and collision thickness then address the heads and physics are not restored), so a document with heads needs accept_button_index_shift=true; for button pairs on sewn flat pieces use md_button_pairs. Notches and seam allowances are kept but not editable (no MD export with entries exists to establish their structure).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.json.edit"},
+        "operations": {"type": "array", "minItems": 1, "maxItems": 100, "description": "Applied in order; item indices refer to the list after the previous operations. button_add/buttonhole_add: pattern, x_mm, y_mm, optional angle_deg. button_move/buttonhole_move: pattern, item and at least one of x_mm, y_mm, angle_deg. button_remove/buttonhole_remove: pattern, item. fold_set: seam_group and at least one of fold_angle_deg, fold_strength.", "items": {"type": "object", "additionalProperties": false, "properties": {"op": {"type": "string", "enum": ["button_add", "buttonhole_add", "button_move", "buttonhole_move", "button_remove", "buttonhole_remove", "fold_set"]}, "pattern": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Pattern index."}, "item": {"type": "integer", "minimum": 0, "maximum": 999, "description": "Index in the pattern's button head or buttonhole list (pattern JSON order)."}, "x_mm": {"type": "number", "minimum": -100000, "maximum": 100000, "description": "Center X in mm, pattern.create frame."}, "y_mm": {"type": "number", "minimum": -100000, "maximum": 100000, "description": "Center Y in mm, pattern.create frame (Y up)."}, "angle_deg": {"type": "number", "minimum": -360, "maximum": 360, "description": "Item rotation (fAngle) in degrees."}, "seam_group": {"type": "integer", "minimum": 0, "maximum": 100000, "description": "Native seam group index."}, "fold_angle_deg": {"type": "integer", "minimum": 0, "maximum": 360, "description": "Seam fold angle; 180 is flat."}, "fold_strength": {"type": "integer", "minimum": 0, "maximum": 20, "description": "Seam fold strength (MD default 5)."}}, "required": ["op"]}},
+        "accept_button_index_shift": {"type": "boolean", "default": false, "description": "Required true when the edited document has button heads: they are imported ahead of all patterns in MD's trim-inclusive index space."},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "New .zprj under artifacts/ saved before the import; the edited JSON is written next to it as <name>.edited.json."}
+      },
+      "required": ["kind", "operations", "recovery_path"]
+    },
+    "api_symbols": [
+      "pattern_api.ExportPatternJSON", "pattern_api.ImportPatternJSON", "pattern_api.GetPatternPieceName",
+      "pattern_api.GetSeamlinePairGroupCount", "pattern_api.GetSeamlinePairGroupName",
+      "utility_api.GetButtonPairInfoAsJson", "utility_api.GetGraphicStyleCount",
+      "utility_api.GetGraphicStyleListWithIndex", "pattern_api.SetPatternLayer",
+      "pattern_api.SetParticleDistanceOfPattern", "pattern_api.SetAddlThicknessCollision",
+      "pattern_api.SetWidthShrinkagePercentage", "pattern_api.SetHeightShrinkagePercentage",
+      "pattern_api.SetPatternPieceSolidify", "pattern_api.SetPatternPieceSolidifyStrengthen"
+    ],
+    "verification": "native_readback"
+  }
+]

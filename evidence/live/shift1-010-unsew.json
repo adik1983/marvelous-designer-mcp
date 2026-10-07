@@ -1,0 +1,441 @@
+{
+  "operation_id": "23026994-e828-480b-a1b2--010",
+  "arguments_hash": "d98e8bf496f0281afdcde27d69d39abb5f82c810763c4d60c34e0d8770a0cbb1",
+  "document_id": "doc-8c25ca6a944e4098804ad0e1",
+  "expected_observation": "obs-3b71db8f00ea38d4e63d6ee4564d4657",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-0716287ff3c838242606970d",
+  "requested_observation": "obs-b9c4f176111fb116e917d1e5db88037c",
+  "status": "succeeded",
+  "created_at": 1791316279679,
+  "updated_at": 1791316280240,
+  "cancel_requested": false,
+  "results": [
+    {
+      "after": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-8c25ca6a944e4098804ad0e1",
+        "fabric_count": 2,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "675181850b65caeb6590ba101a2dec66735b9c6fb4a134ce1a8fe42f18aff2a0",
+            "name": "FABRIC 1"
+          },
+          {
+            "index": 1,
+            "information_sha256": "dc53925725213be1498c4001d8b1159e6d7b2e456e1f061f2d5032c4e73e746e",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": []
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              },
+              {
+                "colorway_scope": "current",
+                "index": 1,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-3b71db8f00ea38d4e63d6ee4564d4657",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 3,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "efc1b28b3dda4bf0ece6e06e5dbed409fb5701532ddb4273f92337d8d810aa89",
+            "geometry_signature": "5b97f051f8f593282e68c16b6e71f86bae966bcd8f7932e6eef801b1bfbbff9a",
+            "index": 0,
+            "name": "Under",
+            "native_uuid": "GaD36D",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "365cca39e51cf7b4681d5ebc7c39c67dbe5bac1cc18b84691dc9e7b58cff38ac",
+            "geometry_signature": "356acf82e42afa453e6606cc82f280d8c37b9cb91fe6a587701c306a5b2adbc8",
+            "index": 1,
+            "name": "Over",
+            "native_uuid": "U2IMgN",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 1,
+            "geometry_sha256": "f1e715c0f193f0317bc9429f512b2b51411dd6cad46138755dfc351b1c319397",
+            "geometry_signature": "0f6e8b46a1944ee3996b2c39d55399c9c2dc267a8e94719bb0748d832c48f14d",
+            "index": 2,
+            "name": "Third",
+            "native_uuid": "0W68F7",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "sewing_count": 0
+      },
+      "arguments_hash": "d98e8bf496f0281afdcde27d69d39abb5f82c810763c4d60c34e0d8770a0cbb1",
+      "before": {
+        "current_colorway_fabric_count": 1,
+        "document_id": "doc-0716287ff3c838242606970d",
+        "fabric_count": 1,
+        "fabric_index_scope": "global_object_browser",
+        "fabrics": [
+          {
+            "index": 0,
+            "information_sha256": "84a91e24ec538a1b75cba1bb8ed89907259be9f5ce915bb44b1271ecc938ba87",
+            "name": "FABRIC 1"
+          }
+        ],
+        "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+        "native_scene": {
+          "arrangement": {
+            "available": true,
+            "data": [
+              {
+                "index": 0,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Flat"
+                }
+              },
+              {
+                "index": 1,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Flat"
+                }
+              },
+              {
+                "index": 2,
+                "native": {
+                  "ArrangementName": "Arrangement Point",
+                  "ArrangementOffsetX": "50",
+                  "ArrangementOffsetY": "50",
+                  "ArrangementOffsetZ": "50",
+                  "ArrangementOrientation": "180",
+                  "ArrangementType": "Curved"
+                }
+              }
+            ]
+          },
+          "avatars": {
+            "available": true,
+            "data": []
+          },
+          "cloth_positions": {
+            "available": false,
+            "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+          },
+          "fabric_textures": {
+            "available": true,
+            "content_complete": true,
+            "data": [
+              {
+                "colorway_scope": "current",
+                "index": 0,
+                "maps": {
+                  "base_color": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "displacement": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "metalness": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "normal": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "opacity": {
+                    "assigned": false,
+                    "content_available": true
+                  },
+                  "roughness": {
+                    "assigned": false,
+                    "content_available": true
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "observation_id": "obs-b9c4f176111fb116e917d1e5db88037c",
+        "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded",
+        "pattern_count": 3,
+        "patterns": [
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "5df1d08f6f9dd0dfa3c43db872637e6786873d9e297f0a297fbfb52b7b6d70b3",
+            "geometry_signature": "21783c3636f189f705ff858da72af09c66f15c7b3763b966e07c2bbd297c5cb7",
+            "index": 0,
+            "name": "Under",
+            "native_uuid": "4c416423-0c76-4018-9d89-629c7b3a0869",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              0
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "3ea0b1360c44c93bb7d3533b12732563f9fccfd93b0bc41c8177603cea0a2129",
+            "geometry_signature": "624334d5889b11bcc1011815b101cb851aa31d42bf5724c8f7c4658a5ab76328",
+            "index": 1,
+            "name": "Over",
+            "native_uuid": "9f697ba0-fb7c-4e3e-80f6-e10448fa7a72",
+            "particle_distance_mm": 20,
+            "sewing_groups": [
+              0
+            ]
+          },
+          {
+            "bounds_native": {
+              "Height": "600.000000",
+              "Width": "200.000000"
+            },
+            "fabric_index": 0,
+            "geometry_sha256": "2d9481ce4b6939fe65b8c6dd438f6f27db74dbb399e3934587e20f1565cd3519",
+            "geometry_signature": "c10ed3a9926be4c7ecde55cfba78bb9efa33455a226e4a2132bb72a782cec340",
+            "index": 2,
+            "name": "Third",
+            "native_uuid": "54377081-7f50-4f74-a674-ece4e4b70455",
+            "particle_distance_mm": 20,
+            "sewing_groups": []
+          }
+        ],
+        "project_name": "empty-project",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/empty-project.zprj",
+        "sewing_count": 1
+      },
+      "completed_at": 1791316280.133308,
+      "operation_id": "23026994-e828-480b-a1b2--010",
+      "result": {
+        "buttons": {
+          "heads": 3,
+          "holes": 3
+        },
+        "checks": {
+          "0.additional_collision_thickness_mm": {
+            "actual": 2.5,
+            "expected": 2.5,
+            "status": "matched"
+          },
+          "1.additional_collision_thickness_mm": {
+            "actual": 2.5,
+            "expected": 2.5,
+            "status": "matched"
+          },
+          "2.additional_collision_thickness_mm": {
+            "actual": 2.5,
+            "expected": 2.5,
+            "status": "matched"
+          }
+        },
+        "edited_json": {
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/gidx/shift1-recovery-unsew.seams-removed.json",
+          "sha256": "ad5ad79670a0090dba170bb7aca715cd760c3e78e52954d4948d59eabb3bbc2a"
+        },
+        "physics_restored": [
+          {
+            "field": "additional_collision_thickness_mm",
+            "index": 0,
+            "value": 2.5
+          },
+          {
+            "field": "additional_collision_thickness_mm",
+            "index": 1,
+            "value": 2.5
+          },
+          {
+            "field": "additional_collision_thickness_mm",
+            "index": 2,
+            "value": 2.5
+          }
+        ],
+        "recovery": {
+          "bytes": 917135,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/gidx/shift1-recovery-unsew.zprj",
+          "sha256": "180eac86bd7d5d7c5e7585d71a2e9931c58d02306863c4986c704fe71cbbcad7"
+        },
+        "removed_groups": [
+          {
+            "index": 0,
+            "name": "Sewing_20207158"
+          }
+        ],
+        "seam_group_count_after": 0,
+        "seam_group_count_before": 1,
+        "side_effects": [
+          "3D drape reset: patterns re-placed at their arrangement points (simulate again)",
+          "fabric list may gain a default 'FABRIC 1' at index 0 (fabric indices shift; assignments are kept by UUID)",
+          "the document is unsaved (project path cleared); save it with document.save"
+        ]
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "recovery_archive_saved",
+          "native_returned_true",
+          "pattern_names_and_order_preserved",
+          "seam_group_names_after_import",
+          "button_counts_preserved",
+          "physics_restore_readback"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "write-only pattern flags (strengthen, freeze, hide_3d, lock) are reset by the import",
+          "graphics, zippers and seamline topstitches on removed seams"
+        ]
+      }
+    }
+  ],
+  "dispatched_at": 1791316279743,
+  "command_kinds": [
+    "sewing.remove"
+  ],
+  "step_count": 1
+}

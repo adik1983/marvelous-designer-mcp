@@ -1,0 +1,127 @@
+{
+  "operation_id": "tshirt-219b-33-hem-ts-3",
+  "arguments_hash": "9afaa8d1f71ed79449748d07e03893c51ad02ebc7c8525615ab738469a2feaaa",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-3efb2ec06471dcc2126f9c95afaab59a",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-3efb2ec06471dcc2126f9c95afaab59a",
+  "status": "succeeded",
+  "created_at": 1791303844818,
+  "updated_at": 1791303844973,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "9afaa8d1f71ed79449748d07e03893c51ad02ebc7c8525615ab738469a2feaaa",
+      "completed_at": 1791303844.9281669,
+      "operation_id": "tshirt-219b-33-hem-ts-3",
+      "result": {
+        "assigned_topstitch_count_after": {
+          "3": 1
+        },
+        "assigned_topstitch_count_before": {
+          "3": 0
+        },
+        "count_increased": true,
+        "geometry_note": "Topstitches export as separate Topstitch_* OBJ groups (community-measured).",
+        "mode": "segment",
+        "patterns": [
+          3
+        ],
+        "style_index": 0
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_returned_true",
+          "assigned_topstitch_count_increment"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "stitch placement/length",
+          "stitch style appearance"
+        ]
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-3efb2ec06471dcc2126f9c95afaab59a",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-3efb2ec06471dcc2126f9c95afaab59a",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303844885,
+  "command_kinds": [
+    "topstitch.add"
+  ],
+  "step_count": 1
+}

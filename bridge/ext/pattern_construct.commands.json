@@ -1,0 +1,89 @@
+[
+  {
+    "kind": "pattern.dart",
+    "description": "Insert a dart into a straight, unsewn outline line and sew its legs (MD has no dart API): the line is split at position (0..1 from its start corner) into edge, leg, leg, edge; the apex lies depth_mm inside the pattern, perpendicular to the line. Validates margins (5 mm from the corners), apex clearance (5 mm inside) and that the legs cross no outline edge; reads the outline back from MD and checks equal leg lengths. Outline line indices after the dart move up by 3. Construction step before draping: the pattern-JSON round trip re-places patterns at their arrangement points (simulate again); recovery_path is saved first. Refuses scenes with graphic styles (the import drops them).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.dart"},
+        "pattern": {"type": "integer", "minimum": 0, "maximum": 100000},
+        "line": {"type": "integer", "minimum": 0, "maximum": 1023, "description": "Straight outline line index (md_pattern_diagram shows them)."},
+        "position": {"type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 1, "default": 0.5, "description": "Dart centre as a fraction of the line from its start corner."},
+        "width_mm": {"type": "number", "minimum": 2, "maximum": 300, "description": "Dart opening on the line."},
+        "depth_mm": {"type": "number", "minimum": 5, "maximum": 800, "description": "Distance from the line to the apex."},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "New .zprj under artifacts/ saved first (the edited JSON is written next to it)."}
+      },
+      "required": ["kind", "pattern", "line", "width_mm", "depth_mm", "recovery_path"]
+    },
+    "api_symbols": [
+      "pattern_api.ExportPatternJSON", "pattern_api.ImportPatternJSON", "pattern_api.GetPatternPieceName",
+      "export_api.ExportZPrj", "utility_api.GetGraphicStyleCount", "utility_api.GetGraphicStyleListWithIndex",
+      "pattern_api.SetPatternLayer", "pattern_api.SetParticleDistanceOfPattern",
+      "pattern_api.SetAddlThicknessCollision", "pattern_api.SetWidthShrinkagePercentage",
+      "pattern_api.SetHeightShrinkagePercentage", "pattern_api.SetPatternPieceSolidify",
+      "pattern_api.SetPatternPieceSolidifyStrengthen", "pattern_api.AddSeamlinePairGroup",
+      "pattern_api.GetSeamlinePairGroupCount", "pattern_api.GetLineLength"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "pattern.pleats",
+    "description": "Add pleat fold lines across a pattern (MD's Pleats tool has no API): one internal line per position (vertical: x in mm, horizontal: y in mm, pattern.create frame), clipped to the outline with 1 mm inset, each with a fold angle (0..360, 180 flat) and strength. knife alternates the two angles (default 20/340), box mirrors them (340/20); custom takes one angle per line. Fold lines are read back from MD. Construction step before draping (patterns re-placed; recovery_path saved first; refuses scenes with graphic styles). Simulate to form the pleats.",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "pattern.pleats"},
+        "pattern": {"type": "integer", "minimum": 0, "maximum": 100000},
+        "orientation": {"type": "string", "enum": ["vertical", "horizontal"], "default": "vertical", "description": "Allowed: vertical, horizontal."},
+        "positions_mm": {"type": "array", "minItems": 1, "maxItems": 200, "items": {"type": "number", "minimum": -10000, "maximum": 10000}, "description": "Strictly increasing fold line positions."},
+        "type": {"type": "string", "enum": ["knife", "box", "custom"], "default": "knife", "description": "Allowed: knife, box, custom."},
+        "fold_angle_deg": {"type": "integer", "minimum": 0, "maximum": 360, "description": "knife/box: first angle; the second is 360 minus it."},
+        "fold_angles_deg": {"type": "array", "minItems": 1, "maxItems": 200, "items": {"type": "integer", "minimum": 0, "maximum": 360}, "description": "custom: one angle per position."},
+        "fold_strength": {"type": "integer", "minimum": 0, "maximum": 20, "default": 10},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "New .zprj under artifacts/ saved first (the edited JSON is written next to it)."}
+      },
+      "required": ["kind", "pattern", "positions_mm", "recovery_path"]
+    },
+    "api_symbols": [
+      "pattern_api.ExportPatternJSON", "pattern_api.ImportPatternJSON", "pattern_api.GetPatternPieceName",
+      "export_api.ExportZPrj", "utility_api.GetGraphicStyleCount", "utility_api.GetGraphicStyleListWithIndex",
+      "pattern_api.SetPatternLayer", "pattern_api.SetParticleDistanceOfPattern",
+      "pattern_api.SetAddlThicknessCollision", "pattern_api.SetWidthShrinkagePercentage",
+      "pattern_api.SetHeightShrinkagePercentage", "pattern_api.SetPatternPieceSolidify",
+      "pattern_api.SetPatternPieceSolidifyStrengthen"
+    ],
+    "verification": "native_readback"
+  },
+  {
+    "kind": "internal_line.fold",
+    "description": "Set fold angle (0..360, 180 flat), fold strength (0..20) and folded rendering of existing internal lines (MD has no setter): select lines by their index among the pattern's internal lines in the pattern JSON or by a point within 5 mm (near_mm, pattern.create frame). Read back from MD. Construction step before draping (patterns re-placed; recovery_path saved first; refuses scenes with graphic styles).",
+    "mutating": true,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "internal_line.fold"},
+        "pattern": {"type": "integer", "minimum": 0, "maximum": 100000},
+        "lines": {"type": "array", "minItems": 1, "maxItems": 200, "items": {"type": "object", "additionalProperties": false, "properties": {"index": {"type": "integer", "minimum": 0, "maximum": 10000}, "near_mm": {"type": "object", "additionalProperties": false, "properties": {"x": {"type": "number", "minimum": -10000, "maximum": 10000}, "y": {"type": "number", "minimum": -10000, "maximum": 10000}}, "required": ["x", "y"]}}}},
+        "fold_angle_deg": {"type": "integer", "minimum": 0, "maximum": 360},
+        "fold_strength": {"type": "integer", "minimum": 0, "maximum": 20},
+        "render_folded": {"type": "boolean"},
+        "recovery_path": {"type": "string", "minLength": 1, "maxLength": 4096, "description": "New .zprj under artifacts/ saved first (the edited JSON is written next to it)."}
+      },
+      "required": ["kind", "pattern", "lines", "recovery_path"]
+    },
+    "api_symbols": [
+      "pattern_api.ExportPatternJSON", "pattern_api.ImportPatternJSON", "pattern_api.GetPatternPieceName",
+      "export_api.ExportZPrj", "utility_api.GetGraphicStyleCount", "utility_api.GetGraphicStyleListWithIndex",
+      "pattern_api.SetPatternLayer", "pattern_api.SetParticleDistanceOfPattern",
+      "pattern_api.SetAddlThicknessCollision", "pattern_api.SetWidthShrinkagePercentage",
+      "pattern_api.SetHeightShrinkagePercentage", "pattern_api.SetPatternPieceSolidify",
+      "pattern_api.SetPatternPieceSolidifyStrengthen"
+    ],
+    "verification": "native_readback"
+  }
+]

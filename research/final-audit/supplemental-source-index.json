@@ -1,0 +1,1165 @@
+{
+  "checked_on": "2026-10-06",
+  "sources": {
+    "getting_started": {
+      "pages": [
+        {
+          "url": "https://support.marvelousdesigner.com/api/v2/help_center/en-us/categories/47100549441561/articles.json?per_page=100",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": 47387025484441,
+          "title": "STORE tip 1. Auto Fitting",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47387025484441-STORE-tip-1-Auto-Fitting",
+          "section_id": 47377806254617,
+          "updated_at": "2025-05-28T06:28:14Z",
+          "body_sha256": "4869424649afc7e81738af41e4d9d4e6933f014bc90b9a3b6b2d74323e076761"
+        },
+        {
+          "id": 47358154263577,
+          "title": "Live Streams",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358154263577-Live-Streams",
+          "section_id": 47114857956377,
+          "updated_at": "2026-09-08T05:38:34Z",
+          "body_sha256": "ea25e85a6f70ebce00f37a5497713a295fe06b3828ebdd58df59a3fb8549243e"
+        }
+      ]
+    },
+    "tutorials": {
+      "pages": [
+        {
+          "url": "https://support.marvelousdesigner.com/api/v2/help_center/en-us/categories/47100550715161/articles.json?per_page=100",
+          "count": 56
+        }
+      ],
+      "articles": [
+        {
+          "id": 52699135975705,
+          "title": "Marvelous Designer to MetaHuman: USD Garment Integration Workflow",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/52699135975705-Marvelous-Designer-to-MetaHuman-USD-Garment-Integration-Workflow",
+          "section_id": 52812206143769,
+          "updated_at": "2026-10-05T11:30:59Z",
+          "body_sha256": "55c8709340df773163a6d6bbc4388f63f32424f1f0f78ef8ed86a365190606d1"
+        },
+        {
+          "id": 47358198497305,
+          "title": "Suit: Pants, Shirt, Jacket and Layering",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358198497305-Suit-Pants-Shirt-Jacket-and-Layering",
+          "section_id": 47114860553497,
+          "updated_at": "2026-06-26T06:31:13Z",
+          "body_sha256": "abd00196da9a2450b82d2b58a8f190f1b00cffa1bb129b92a7cf65446876f90c"
+        },
+        {
+          "id": 47358184143257,
+          "title": "Set OBJ Objects",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358184143257-Set-OBJ-Objects",
+          "section_id": 47114858426905,
+          "updated_at": "2026-09-30T17:24:29Z",
+          "body_sha256": "1b19fb7aa53bb1d5b8574769629049831ec2df626c0b063508ed0734894e7518"
+        },
+        {
+          "id": 47358154175769,
+          "title": "Marvelous Designer Tutorial: Leather Jacket Pattern",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358154175769-Marvelous-Designer-Tutorial-Leather-Jacket-Pattern",
+          "section_id": 47114858170009,
+          "updated_at": "2026-08-23T13:54:49Z",
+          "body_sha256": "1538833491e4d57ea5daf790210d0b01b8a6dd64f155b6165d9333f67dd710ef"
+        },
+        {
+          "id": 47358163107737,
+          "title": "0. Beginner Stream",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358163107737-0-Beginner-Stream",
+          "section_id": 47114858062233,
+          "updated_at": "2026-09-03T04:55:16Z",
+          "body_sha256": "ced62c06ddcc84ab15f5335475d2ae5cf573d24cb197d9d40473bc5acc9d3d16"
+        },
+        {
+          "id": 47358145573401,
+          "title": "[Tips&Tricks] Discover Better Workflow with Marvelous Designer and Unreal Engine",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358145573401--Tips-Tricks-Discover-Better-Workflow-with-Marvelous-Designer-and-Unreal-Engine",
+          "section_id": 47114857847193,
+          "updated_at": "2026-09-06T14:41:03Z",
+          "body_sha256": "372d83e537cb10252564568e742859c9445a0bd7165ebc73a6e2613813ad3e72"
+        },
+        {
+          "id": 47358194792473,
+          "title": "Padded Jacket and Hoody",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358194792473-Padded-Jacket-and-Hoody",
+          "section_id": 47114860553497,
+          "updated_at": "2026-09-25T10:24:41Z",
+          "body_sha256": "06f7d6ca7ffcd20c73ee645c64eada40e856d8dca3c30688fd52a7ba8c3e5eb9"
+        },
+        {
+          "id": 47358187804313,
+          "title": "Headboard",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358187804313-Headboard",
+          "section_id": 47114858426905,
+          "updated_at": "2026-09-15T11:07:01Z",
+          "body_sha256": "ce2e484c3199c2e672b014f29292b5d7a046e327cfc1e7ab947f72ac4626ba44"
+        },
+        {
+          "id": 47358205408537,
+          "title": "1. Windows and Modes (UI)",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358205408537-1-Windows-and-Modes-UI",
+          "section_id": 47114858062233,
+          "updated_at": "2026-10-04T14:58:46Z",
+          "body_sha256": "7816f915a190243867ba9c83bbfa56f59bd95e51381b36d34e90fa6eb49f8567"
+        },
+        {
+          "id": 47358184332697,
+          "title": "Color Blocked Shirt",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358184332697-Color-Blocked-Shirt",
+          "section_id": 47114858170009,
+          "updated_at": "2026-09-11T04:25:09Z",
+          "body_sha256": "2e2118e287a5fc2234f618790b5fcde98fd35cb6c84120485ced2b55766f1ffa"
+        },
+        {
+          "id": 47358137404441,
+          "title": "1. Quick Start",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358137404441-1-Quick-Start",
+          "section_id": 47114857847193,
+          "updated_at": "2026-09-12T08:08:02Z",
+          "body_sha256": "5e3cb7c450b0593cf349a5a8019895403c668d90c872cbe7c0efd2298e23587a"
+        },
+        {
+          "id": 47358131751449,
+          "title": "Main Menu (2025.0)",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358131751449-Main-Menu-2025-0",
+          "section_id": 47114841359385,
+          "updated_at": "2026-07-28T11:21:13Z",
+          "body_sha256": "2a6d77fac13941af14f36fdf163005577d63eee586e7d22d648f6dbabfe919ca"
+        },
+        {
+          "id": 47358217603097,
+          "title": "Halter Neck Dress",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358217603097-Halter-Neck-Dress",
+          "section_id": 47114860553497,
+          "updated_at": "2025-06-04T06:29:32Z",
+          "body_sha256": "a35579a4c1319aa4502d64512ca0fdf9b69ae5d85aafe72433fd7357501da6d0"
+        },
+        {
+          "id": 47358217505305,
+          "title": "Cover and Protectors",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358217505305-Cover-and-Protectors",
+          "section_id": 47114858426905,
+          "updated_at": "2025-06-04T06:29:32Z",
+          "body_sha256": "3da31655b1c2a248f8d0c3a61a29d0342a1238f3cc3d6f124a1274f810c2b3ae"
+        },
+        {
+          "id": 47358214721305,
+          "title": "Shirring Dress",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358214721305-Shirring-Dress",
+          "section_id": 47114858170009,
+          "updated_at": "2026-07-21T19:49:11Z",
+          "body_sha256": "6f845dea5e3669b3c41496c6f6cd1a233870fa61aab69232fdb7278125e979ec"
+        },
+        {
+          "id": 47358202002073,
+          "title": "2. View Control",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358202002073-2-View-Control",
+          "section_id": 47114858062233,
+          "updated_at": "2026-05-18T19:50:41Z",
+          "body_sha256": "0f671ed5e49e0e3449e8dadaea5c650261e3c898aae562c16ac77060e5309c1b"
+        },
+        {
+          "id": 47358170277657,
+          "title": "2. Modular Configuration & Auto Fitting",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358170277657-2-Modular-Configuration-Auto-Fitting",
+          "section_id": 47114857847193,
+          "updated_at": "2026-07-22T07:17:22Z",
+          "body_sha256": "64b334c910a76ed8afe8854ac931e3d672e92c759783dfba5998fa53e6fdb2f1"
+        },
+        {
+          "id": 47358167839769,
+          "title": "1. 2D Pattern Editing: Create Pattern Tools",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358167839769-1-2D-Pattern-Editing-Create-Pattern-Tools",
+          "section_id": 47114841359385,
+          "updated_at": "2026-06-10T15:01:54Z",
+          "body_sha256": "a98b6ac762d1829d4ec0ca8db4b6f9d405563a4a8d6f65706ca57789c4fc734a"
+        },
+        {
+          "id": 47358244724761,
+          "title": "Shirring and Crease Principle",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358244724761-Shirring-and-Crease-Principle",
+          "section_id": 47114858426905,
+          "updated_at": "2026-05-21T15:37:03Z",
+          "body_sha256": "a2c176d33b3a292b216ec999501ac0d0b916e1365c1011ba8e70cf6e578a9925"
+        },
+        {
+          "id": 47358227852825,
+          "title": "Shirring Dress",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358227852825-Shirring-Dress",
+          "section_id": 47114860553497,
+          "updated_at": "2025-05-29T01:59:42Z",
+          "body_sha256": "1f2ca6657c989cf2d0984ce39af82a36ad6c05094363a64602c559a92dd0f503"
+        },
+        {
+          "id": 47358205126169,
+          "title": "3. Files",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358205126169-3-Files",
+          "section_id": 47114858062233,
+          "updated_at": "2026-07-17T15:06:02Z",
+          "body_sha256": "c5f81f331485c5e7b1a75baf79a182292b22c6ae0fa7020fb7e9e983b2d16805"
+        },
+        {
+          "id": 47358231399449,
+          "title": "Pleats",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358231399449-Pleats",
+          "section_id": 47114858170009,
+          "updated_at": "2026-10-03T07:38:34Z",
+          "body_sha256": "0a033b1e952b3ac8261f95c870ced78aa1ed88b1df2995ed2a18b75aacf56553"
+        },
+        {
+          "id": 47358204082969,
+          "title": "3. UV Editor",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358204082969-3-UV-Editor",
+          "section_id": 47114857847193,
+          "updated_at": "2026-09-03T05:24:39Z",
+          "body_sha256": "9f29f3bf8ae4e013d4ce6ff8c20fb30ddc1bf3768b54147dcb37fd0e5c8186e5"
+        },
+        {
+          "id": 47358201768857,
+          "title": "2. 2D Pattern Editing: Edit Pattern Tools",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358201768857-2-2D-Pattern-Editing-Edit-Pattern-Tools",
+          "section_id": 47114841359385,
+          "updated_at": "2025-06-04T06:29:50Z",
+          "body_sha256": "9096f29740dee883cbcec7edb5f832428faacc173fa621c4ab729e448d2028ca"
+        },
+        {
+          "id": 47358264360857,
+          "title": "Latest Tutorial",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358264360857-Latest-Tutorial",
+          "section_id": 47114860553497,
+          "updated_at": "2026-07-25T10:20:18Z",
+          "body_sha256": "a37efa69880a24c12e2e419a9a764715bbf9cebf98e8d8f168eb55667ee182e5"
+        },
+        {
+          "id": 47358251246361,
+          "title": "Sheets and Toppers",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358251246361-Sheets-and-Toppers",
+          "section_id": 47114858426905,
+          "updated_at": "2025-06-04T06:29:59Z",
+          "body_sha256": "8fec1369a5399a9b721fb35910e52fdd362b1cf534746365cb97c34b24bc983e"
+        },
+        {
+          "id": 47358258513177,
+          "title": "Pillow",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358258513177-Pillow",
+          "section_id": 47114858170009,
+          "updated_at": "2025-06-04T06:30:03Z",
+          "body_sha256": "fb2fe2bb85648c207406e867ee96c6fe08dbf54d4c79d9c8d9cbab1234db6834"
+        },
+        {
+          "id": 47358234730905,
+          "title": "4. Pattern Making",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358234730905-4-Pattern-Making",
+          "section_id": 47114858062233,
+          "updated_at": "2025-06-04T06:30:03Z",
+          "body_sha256": "ebf5cf18d5ced422a500d3444aad944e5cb52cf23cc54f280fedefead3ba2419"
+        },
+        {
+          "id": 47358220465433,
+          "title": "4. Mesh Optimization and Retopology Toolset",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358220465433-4-Mesh-Optimization-and-Retopology-Toolset",
+          "section_id": 47114857847193,
+          "updated_at": "2026-01-28T04:36:11Z",
+          "body_sha256": "29e2e719325a61f7a6390c07ae896617bbb66780eab7b956a426204455953107"
+        },
+        {
+          "id": 47358224439065,
+          "title": "3. 2D Pattern Editing: Edit Curve Tools",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358224439065-3-2D-Pattern-Editing-Edit-Curve-Tools",
+          "section_id": 47114841359385,
+          "updated_at": "2026-05-27T15:08:49Z",
+          "body_sha256": "1b584f90b0e8b3d5d61488f7741a1e8750f5c6d4c56eb21458e89a1f71f49e7d"
+        },
+        {
+          "id": 47358277431577,
+          "title": "Comforters",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358277431577-Comforters",
+          "section_id": 47114858426905,
+          "updated_at": "2025-06-04T06:30:14Z",
+          "body_sha256": "12a284e4ff9777b775db1dbcff646cc83d104bad9020dacaed8db8b159df38b1"
+        },
+        {
+          "id": 47358281785369,
+          "title": "5. Arrangement",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358281785369-5-Arrangement",
+          "section_id": 47114858062233,
+          "updated_at": "2026-07-20T20:23:13Z",
+          "body_sha256": "7eaf4531daa553adaaf98fc4df3c9fffc704f4baaa646ed3cf8c545c1974d531"
+        },
+        {
+          "id": 47358261728025,
+          "title": "Pockets",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358261728025-Pockets",
+          "section_id": 47114858170009,
+          "updated_at": "2025-06-04T06:30:18Z",
+          "body_sha256": "e1179dd358e62d177c76405dfe566d28a203482351d1f356ebd47e0534a6b4e9"
+        },
+        {
+          "id": 47358261036441,
+          "title": "5. Animation Tools",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358261036441-5-Animation-Tools",
+          "section_id": 47114857847193,
+          "updated_at": "2026-07-06T19:30:15Z",
+          "body_sha256": "c99a4893bfd5618c539af9284429f123793ff99762ef3521003fd0e6200a393a"
+        },
+        {
+          "id": 47358248416153,
+          "title": "4. 2D Pattern Editing: Pattern Pop-up Menu",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358248416153-4-2D-Pattern-Editing-Pattern-Pop-up-Menu",
+          "section_id": 47114841359385,
+          "updated_at": "2025-06-04T06:30:21Z",
+          "body_sha256": "9f905b48dd22a235dee6079debee223a66303cf5ba6929298eff1adac287eeb1"
+        },
+        {
+          "id": 47358267343769,
+          "title": "6. Sewing and Simulation",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358267343769-6-Sewing-and-Simulation",
+          "section_id": 47114858062233,
+          "updated_at": "2025-06-04T06:30:30Z",
+          "body_sha256": "3ddb51bb50206d38e2c70fd594b65a90d18b9203b4ca83d5d66a0fcdd69f92e2"
+        },
+        {
+          "id": 47358267311769,
+          "title": "Knit Shirt",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358267311769-Knit-Shirt",
+          "section_id": 47114858170009,
+          "updated_at": "2025-06-04T06:30:31Z",
+          "body_sha256": "b0ded32ea41d4accfaa2a8da1f0d8e187298920d97cd7110478b3a4a0eb8fc40"
+        },
+        {
+          "id": 47358266801945,
+          "title": "6. Connect Store Pipeline",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358266801945-6-Connect-Store-Pipeline",
+          "section_id": 47114857847193,
+          "updated_at": "2025-11-04T07:23:30Z",
+          "body_sha256": "d7d7f9becda655f4d9c8dc5f0b1b7c824b7a0b7a1acd25d046bf2795c9b82fb1"
+        },
+        {
+          "id": 47358261692569,
+          "title": "5. 2D Pattern Editing: Slash and Spread",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358261692569-5-2D-Pattern-Editing-Slash-and-Spread",
+          "section_id": 47114841359385,
+          "updated_at": "2025-06-04T06:30:33Z",
+          "body_sha256": "538f1e942c2332f0d271e758138cfcd910f0606d2ba9af06f1fcf8ba6c1bd0d8"
+        },
+        {
+          "id": 47358307301145,
+          "title": "7. Fabric and Finalizing",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358307301145-7-Fabric-and-Finalizing",
+          "section_id": 47114858062233,
+          "updated_at": "2025-06-04T06:30:42Z",
+          "body_sha256": "587c6a28dc751645db5f7fdd9719527c315bf0f4410b85670462e2bb21a53b9b"
+        },
+        {
+          "id": 47358301333273,
+          "title": "Jeans",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358301333273-Jeans",
+          "section_id": 47114858170009,
+          "updated_at": "2026-08-14T15:29:01Z",
+          "body_sha256": "c0c02ce572140fb1416d872fd6badabc6ba2f565afe19dbe87aa8cc364478c08"
+        },
+        {
+          "id": 47358279931289,
+          "title": "7. LiveSync and Animation Export",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358279931289-7-LiveSync-and-Animation-Export",
+          "section_id": 47114857847193,
+          "updated_at": "2025-11-04T07:23:29Z",
+          "body_sha256": "a676b77dbd1f6c1780177831b41cdb95fbc4a188749c1fb697d5ab0c1c774df8"
+        },
+        {
+          "id": 47358298214681,
+          "title": "6. 2D Pattern Editing: Trace",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358298214681-6-2D-Pattern-Editing-Trace",
+          "section_id": 47114841359385,
+          "updated_at": "2025-06-04T06:30:44Z",
+          "body_sha256": "4089670d128122b82ee65203f202036cb092a5b7f7e5f1ac5c8b19b3f666b4ea"
+        },
+        {
+          "id": 47358295861017,
+          "title": "8. Modular Configurator",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358295861017-8-Modular-Configurator",
+          "section_id": 47114858062233,
+          "updated_at": "2026-10-02T06:19:17Z",
+          "body_sha256": "126746c5dd1cf60f896934f934a4ef0be54f6d9ccce596a4413b6978ab855637"
+        },
+        {
+          "id": 47358309724953,
+          "title": "Utility Jacket",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358309724953-Utility-Jacket",
+          "section_id": 47114858170009,
+          "updated_at": "2025-06-04T06:30:54Z",
+          "body_sha256": "b7617b123ef0f0f29403afd3427d36b4ed8bb9bbd6d2456339a5228ebe17742b"
+        },
+        {
+          "id": 47358303451289,
+          "title": "8. Physical Properties",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358303451289-8-Physical-Properties",
+          "section_id": 47114857847193,
+          "updated_at": "2026-09-16T23:56:26Z",
+          "body_sha256": "c1896b9644b6afaad61eb26d5c7e358be25da17ae8831cad6d433d9007ea95a1"
+        },
+        {
+          "id": 47358287659929,
+          "title": "7. 2D Pattern Editing: Make Pleats",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358287659929-7-2D-Pattern-Editing-Make-Pleats",
+          "section_id": 47114841359385,
+          "updated_at": "2025-06-04T06:30:56Z",
+          "body_sha256": "f1595b4bfa6cb55149bf7c5933c1e02ac929e71ec943ad4d9be103ee283ff65b"
+        },
+        {
+          "id": 47358311960473,
+          "title": "Pencil, Straight and A-Line Skirt",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358311960473-Pencil-Straight-and-A-Line-Skirt",
+          "section_id": 47114858170009,
+          "updated_at": "2025-06-04T06:31:05Z",
+          "body_sha256": "187a48a64c985ad35ad1360be41436364ccf8d417f35c0b216a04c1a4ef6b7c9"
+        },
+        {
+          "id": 47358311524249,
+          "title": "9. USD to Unreal Engine Chaos Cloth Workflow",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358311524249-9-USD-to-Unreal-Engine-Chaos-Cloth-Workflow",
+          "section_id": 47114857847193,
+          "updated_at": "2025-11-04T07:23:27Z",
+          "body_sha256": "ca3401f1573fa94d594b6b1ca7c1dab0d544cb0de71b3e542292baf5c5c9115f"
+        },
+        {
+          "id": 47358316523673,
+          "title": "8. Arrangement",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358316523673-8-Arrangement",
+          "section_id": 47114841359385,
+          "updated_at": "2025-06-04T06:31:07Z",
+          "body_sha256": "5370d74c7e9a448eeefbda8e21cf0addc3199ab7b6c2e9d6c56573ce3bee60e1"
+        },
+        {
+          "id": 47358333502233,
+          "title": "Flared and Circle Skirt",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358333502233-Flared-and-Circle-Skirt",
+          "section_id": 47114858170009,
+          "updated_at": "2026-06-10T17:48:03Z",
+          "body_sha256": "54d88f8b7897157bd82f7df44e5c61b8722d2d88f8344c09e677782b2fb86358"
+        },
+        {
+          "id": 47358330304921,
+          "title": "Gathered and Gathered Midi Skirt",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358330304921-Gathered-and-Gathered-Midi-Skirt",
+          "section_id": 47114858170009,
+          "updated_at": "2025-06-04T06:31:22Z",
+          "body_sha256": "df49b4aa63cb59f54182ee96f2883645a0a76603959f98129ef71730028b3e54"
+        },
+        {
+          "id": 47358361986329,
+          "title": "Base Pants",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358361986329-Base-Pants",
+          "section_id": 47114858170009,
+          "updated_at": "2026-06-29T08:21:32Z",
+          "body_sha256": "bb34d2a5cc1df9235d7fe285fa108ed340e9b0b403fc7415e171f0c4063d55de"
+        },
+        {
+          "id": 47358366634265,
+          "title": "Wide Pants",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358366634265-Wide-Pants",
+          "section_id": 47114858170009,
+          "updated_at": "2026-08-02T08:47:54Z",
+          "body_sha256": "062e2c2627dc3e5dd91c2207f7c8336272caf5d7888155a1cc28573fdf255028"
+        },
+        {
+          "id": 47358398577689,
+          "title": "Tight Pants",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358398577689-Tight-Pants",
+          "section_id": 47114858170009,
+          "updated_at": "2026-08-20T12:57:33Z",
+          "body_sha256": "ba40eda6e5c473086540ff12cd9081998c02d88eefc719daaf17db310774fb6a"
+        },
+        {
+          "id": 47358400371481,
+          "title": "Athletic Pants",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358400371481-Athletic-Pants",
+          "section_id": 47114858170009,
+          "updated_at": "2025-06-04T06:31:51Z",
+          "body_sha256": "33372eb14648f40e1bbb901a227d0f73a80ab8ef6cdb7bf4a7190735ef2f26cc"
+        }
+      ]
+    },
+    "faq": {
+      "pages": [
+        {
+          "url": "https://support.marvelousdesigner.com/api/v2/help_center/en-us/categories/47100538839065/articles.json?per_page=100",
+          "count": 74
+        }
+      ],
+      "articles": [
+        {
+          "id": 59992468009369,
+          "title": "Marvelous Designer License ID Web Login Restriction (Effective Sept 30, 2026)",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/59992468009369-Marvelous-Designer-License-ID-Web-Login-Restriction-Effective-Sept-30-2026",
+          "section_id": 47114871175577,
+          "updated_at": "2026-10-04T01:20:50Z",
+          "body_sha256": "40ef46dfce26d9de9d5abf7125a86ea031d961b1b3bb2f2346393a4c66a06d74"
+        },
+        {
+          "id": 59985521768345,
+          "title": "Marvelous Designer Student License Reorganization: 4-Year Usage and 3-Month Free Benefit Guide (updated July 2026)",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/59985521768345-Marvelous-Designer-Student-License-Reorganization-4-Year-Usage-and-3-Month-Free-Benefit-Guide-updated-July-2026",
+          "section_id": 47114871175577,
+          "updated_at": "2026-08-22T16:24:53Z",
+          "body_sha256": "a7f971d0ae30e3eb688617626c34fca655dd44fa150eae1de52e223c03f4074e"
+        },
+        {
+          "id": 59048786301977,
+          "title": "How can I fix the 2GB file size limit error when saving?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/59048786301977-How-can-I-fix-the-2GB-file-size-limit-error-when-saving",
+          "section_id": 47114857997081,
+          "updated_at": "2026-06-16T07:40:49Z",
+          "body_sha256": "72356841154bbb4ccf7ea3872b8680339a1bbdad9c0b1367f59a0fdc40e1a892"
+        },
+        {
+          "id": 55681113339673,
+          "title": "I purchased a license, but it's not showing up.",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/55681113339673-I-purchased-a-license-but-it-s-not-showing-up",
+          "section_id": 47114871175577,
+          "updated_at": "2026-03-05T08:55:17Z",
+          "body_sha256": "0d44916ae6e0fff9a468490ce27ef6356b34d06cb07c1f2decd6e8cf491668c2"
+        },
+        {
+          "id": 55680878693657,
+          "title": "How to Renew My License?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/55680878693657-How-to-Renew-My-License",
+          "section_id": 47114841395737,
+          "updated_at": "2026-08-04T05:14:55Z",
+          "body_sha256": "7d51d3d71fa509b05ef214b9d3bb338009eb2f60ea80ca1cc708bb4e3e25f894"
+        },
+        {
+          "id": 53432255199257,
+          "title": "Disconnect License ID from CLO-SET Integration",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/53432255199257-Disconnect-License-ID-from-CLO-SET-Integration",
+          "section_id": 47114841395737,
+          "updated_at": "2026-03-05T06:50:00Z",
+          "body_sha256": "3439a4f4bb3303014b789e9bfa827c539e87df1ba08053b79de4152ff31a6d5f"
+        },
+        {
+          "id": 53428467936537,
+          "title": "License ID Deletion",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/53428467936537-License-ID-Deletion",
+          "section_id": 47114841395737,
+          "updated_at": "2026-03-05T05:21:40Z",
+          "body_sha256": "4cd58834bc8eb4ac8f1cde41d3c9d9911e399fcf7a108063dbfbb0eefdcbd1e9"
+        },
+        {
+          "id": 51136941117849,
+          "title": "Marvelous Designer Standalone License Transition",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/51136941117849-Marvelous-Designer-Standalone-License-Transition",
+          "section_id": 47114871175577,
+          "updated_at": "2025-10-31T01:30:28Z",
+          "body_sha256": "8f8e0250addb9d8d5c5ab78e3cbb764aaca77d20b5c8ad5a074b8caa2c4f4a3c"
+        },
+        {
+          "id": 50937459914777,
+          "title": "Refund Policy for Cancellations",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/50937459914777-Refund-Policy-for-Cancellations",
+          "section_id": 47114841395737,
+          "updated_at": "2026-09-08T18:21:00Z",
+          "body_sha256": "76ac59ae55f071202dcbbd43136e2b43bdc319467a0380e6b14a7de4b471bf5c"
+        },
+        {
+          "id": 48771564668185,
+          "title": "I got an email titled \"Update Required: Your account is on hold.\" What does it mean?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/48771564668185-I-got-an-email-titled-Update-Required-Your-account-is-on-hold-What-does-it-mean",
+          "section_id": 47114841395737,
+          "updated_at": "2025-10-31T01:47:20Z",
+          "body_sha256": "7c9cc225a565bf87a44edf9aeee79c8f0aaadbba152dd97af63c2ad419b52fec"
+        },
+        {
+          "id": 47358186497817,
+          "title": "Which file formats are compatible with Marvelous Designer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358186497817-Which-file-formats-are-compatible-with-Marvelous-Designer",
+          "section_id": 47114871506457,
+          "updated_at": "2025-06-04T06:28:55Z",
+          "body_sha256": "d6ed1d8e648fc6e70d7c06bb2dfd33543099f5dd90b030a4fe5f0ccb95efc108"
+        },
+        {
+          "id": 47358189919641,
+          "title": "How to Update to the Latest Version",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358189919641-How-to-Update-to-the-Latest-Version",
+          "section_id": 47114860497305,
+          "updated_at": "2026-05-21T01:42:44Z",
+          "body_sha256": "85d7e66b8c30463028e1ac85f666db6120d93e66fbc8d172a589107b9461a7b4"
+        },
+        {
+          "id": 47358152792089,
+          "title": "Does Marvelous Designer provide sample assets?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358152792089-Does-Marvelous-Designer-provide-sample-assets",
+          "section_id": 47114831376409,
+          "updated_at": "2026-09-19T05:06:57Z",
+          "body_sha256": "0e6cf52897b44db9a3823a7421b53623da2424b7a0f58ca8519d65d258bc8c47"
+        },
+        {
+          "id": 47358138029849,
+          "title": "[For UEFN Creators] Redeem Your Coupon Codes",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358138029849--For-UEFN-Creators-Redeem-Your-Coupon-Codes",
+          "section_id": 47114857997081,
+          "updated_at": "2025-11-04T07:23:53Z",
+          "body_sha256": "ad9aad595aa437d358b3ff36326612e760364e475d0b1e97d6c5b334374c83e5"
+        },
+        {
+          "id": 47358160843033,
+          "title": "🚨 Temporary Issue with Live Update (2025.2.109 to 2025.2.127)",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358160843033--Temporary-Issue-with-Live-Update-2025-2-109-to-2025-2-127",
+          "section_id": 47114858447513,
+          "updated_at": "2025-12-11T07:51:03Z",
+          "body_sha256": "108b188937aa7116d2f56a86eeb323af6cfcde659f2950dab745c6bd0043a3de"
+        },
+        {
+          "id": 47358149614745,
+          "title": "Enterprise Account & License Management Guide",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358149614745-Enterprise-Account-License-Management-Guide",
+          "section_id": 47114871175577,
+          "updated_at": "2026-08-04T05:06:44Z",
+          "body_sha256": "21edbb82eed19837babfd4ed8e4c424fe108877e0cafbed92946c2a693555d2a"
+        },
+        {
+          "id": 47358110908697,
+          "title": "How can I delete the account?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358110908697-How-can-I-delete-the-account",
+          "section_id": 47114841395737,
+          "updated_at": "2026-08-11T09:18:37Z",
+          "body_sha256": "6f3a474662031ce45300179d3594886ce4a27623ad9a620ed21ae3612d72927b"
+        },
+        {
+          "id": 47358198049945,
+          "title": "When I try to login, I get the following massage \"Due to a network issue, you are unable to login at this time\"",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358198049945-When-I-try-to-login-I-get-the-following-massage-Due-to-a-network-issue-you-are-unable-to-login-at-this-time",
+          "section_id": 47114860497305,
+          "updated_at": "2025-05-29T01:59:16Z",
+          "body_sha256": "3a32cc29ec23c96a88db757bffd69433d30940d401be644cb3c44c54f16f59ce"
+        },
+        {
+          "id": 47358153407257,
+          "title": "Usage - Trims and Details",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358153407257-Usage-Trims-and-Details",
+          "section_id": 47114831376409,
+          "updated_at": "2025-07-01T02:29:57Z",
+          "body_sha256": "0b72ac07b408cc79faa49290ea9a16f5d5096c5c996a85de22cf2b39c0a53867"
+        },
+        {
+          "id": 47358181019289,
+          "title": "[Trial Troubleshooting] Why am I getting the message saying \"You've already used a free trial or you already have a subscription license.\"?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358181019289--Trial-Troubleshooting-Why-am-I-getting-the-message-saying-You-ve-already-used-a-free-trial-or-you-already-have-a-subscription-license",
+          "section_id": 47114871175577,
+          "updated_at": "2026-01-28T04:28:44Z",
+          "body_sha256": "c06a73556fb9c2516aaff3d98f2a2615d3f47351468fa58a89c42becd17a61ae"
+        },
+        {
+          "id": 47358150899481,
+          "title": "Troubleshooting Login Loop Issues on Marvelous Designer Website",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358150899481-Troubleshooting-Login-Loop-Issues-on-Marvelous-Designer-Website",
+          "section_id": 47114858447513,
+          "updated_at": "2025-11-04T07:23:50Z",
+          "body_sha256": "69540c477a055cbc4a2f81100f4a385f5cb95569207034168eaeb74a513dae9f"
+        },
+        {
+          "id": 47358149827609,
+          "title": "User Pool Manual",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358149827609-User-Pool-Manual",
+          "section_id": 47114871175577,
+          "updated_at": "2026-03-06T06:57:44Z",
+          "body_sha256": "47337409b8ea0349858b286a413123fdc55550fa3d24c809ed7c16aafddb4f36"
+        },
+        {
+          "id": 47358143569049,
+          "title": "How can I reset my password on Marvelous Designer Web and the Software?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358143569049-How-can-I-reset-my-password-on-Marvelous-Designer-Web-and-the-Software",
+          "section_id": 47114841395737,
+          "updated_at": "2025-11-04T07:23:49Z",
+          "body_sha256": "c8ecf51a8f9bd1ea0fbf452001171344fc7f307b38faf140ff0ebc04bd2d945f"
+        },
+        {
+          "id": 47358220235801,
+          "title": "Which operating systems does Marvelous Designer support?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358220235801-Which-operating-systems-does-Marvelous-Designer-support",
+          "section_id": 47114860497305,
+          "updated_at": "2025-06-04T06:29:26Z",
+          "body_sha256": "f5c7e94014f7cd03352a292f90a68ef0dc6bc9538997b8c19b872a592e612bd4"
+        },
+        {
+          "id": 47358240585113,
+          "title": "Besides Windows version, Is your software also available for Mac and Linux too?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358240585113-Besides-Windows-version-Is-your-software-also-available-for-Mac-and-Linux-too",
+          "section_id": 47114871506457,
+          "updated_at": "2026-03-13T08:29:38Z",
+          "body_sha256": "3c30fc5acff5ac88454b5eca4c970c60269d7238d4d9390b4bddf47bebace7e9"
+        },
+        {
+          "id": 47358162374297,
+          "title": "How to Prevent Marvelous Designer File Corruption",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358162374297-How-to-Prevent-Marvelous-Designer-File-Corruption",
+          "section_id": 47114858447513,
+          "updated_at": "2026-07-07T12:58:58Z",
+          "body_sha256": "1b2997aa0d962d7bdf2e48042ecb9e989cb8911a2f13b13d4adf5eca58f587e6"
+        },
+        {
+          "id": 47358174563353,
+          "title": "I have a verification issue. What should I do?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358174563353-I-have-a-verification-issue-What-should-I-do",
+          "section_id": 47114857997081,
+          "updated_at": "2026-05-25T10:51:52Z",
+          "body_sha256": "a81aae3c7a858dff67981a3a7438c4e169520168edaeb9d81b6f04ce6b781caf"
+        },
+        {
+          "id": 47358159780505,
+          "title": "Can I Pause my Subscription?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358159780505-Can-I-Pause-my-Subscription",
+          "section_id": 47114841395737,
+          "updated_at": "2026-02-17T01:23:05Z",
+          "body_sha256": "5c284dd6e1ba2975d8561fd5bdd6478e614f6553d521cd8743d0d7e0ca644faa"
+        },
+        {
+          "id": 47358236635673,
+          "title": "Are the Adobe Illustrator curves able to be imported and edited in Marvelous Designer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358236635673-Are-the-Adobe-Illustrator-curves-able-to-be-imported-and-edited-in-Marvelous-Designer",
+          "section_id": 47114871506457,
+          "updated_at": "2025-06-04T06:29:41Z",
+          "body_sha256": "424641926bafb21d6e990b48a88d99312bd6eaef109278315bb7a3a3fa044661"
+        },
+        {
+          "id": 47358257473945,
+          "title": "I just purchased license update to the latest version but Marvelous Designer won't let me login.",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358257473945-I-just-purchased-license-update-to-the-latest-version-but-Marvelous-Designer-won-t-let-me-login",
+          "section_id": 47114860497305,
+          "updated_at": "2026-08-09T22:09:09Z",
+          "body_sha256": "73c39fdc13fa8fec01eb91a7202b55e4606eac35d582707712bd448b52bf783d"
+        },
+        {
+          "id": 47358206966937,
+          "title": "Are there any assets that I can use beyond the library? ",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358206966937-Are-there-any-assets-that-I-can-use-beyond-the-library",
+          "section_id": 47114831376409,
+          "updated_at": "2026-07-11T12:22:01Z",
+          "body_sha256": "f49aaafaf34f13a4b2a2016bbe5ac8b2151be59465c7d2fed4a6253b076db42a"
+        },
+        {
+          "id": 47358166163737,
+          "title": "What is the product version support policy for Marvelous Designer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358166163737-What-is-the-product-version-support-policy-for-Marvelous-Designer",
+          "section_id": 47114857997081,
+          "updated_at": "2026-08-15T07:50:17Z",
+          "body_sha256": "10212c1b651ec0880fc712f872ea45fa05c63efeb70563b7ef182f0346c26d9b"
+        },
+        {
+          "id": 47358175269657,
+          "title": "Disk access rights required when Marvelous Designer running",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358175269657-Disk-access-rights-required-when-Marvelous-Designer-running",
+          "section_id": 47114858447513,
+          "updated_at": "2025-11-04T07:23:32Z",
+          "body_sha256": "325eb287fecb336548e9028c1e9e5122c98e854f6e8f4617781ec0e6900bc79e"
+        },
+        {
+          "id": 47358181484441,
+          "title": "Account Integration FAQ User Guide (CLO-SET account)",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358181484441-Account-Integration-FAQ-User-Guide-CLO-SET-account",
+          "section_id": 47114871175577,
+          "updated_at": "2026-03-06T09:06:34Z",
+          "body_sha256": "50018190027e5cfdbfc79854137ea637bfa27cae57265264307b5801ad937c2c"
+        },
+        {
+          "id": 47358151115545,
+          "title": "Change Email from CLO-SET",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358151115545-Change-Email-from-CLO-SET",
+          "section_id": 47114841395737,
+          "updated_at": "2026-02-16T09:29:57Z",
+          "body_sha256": "f3dcf37a53eedb853444883e94b19e6207ed176564b32a11fda8a6e42fb6ae50"
+        },
+        {
+          "id": 47358289757337,
+          "title": " My character skinned in 3dsmax looks a bit different after exporting as an open-collada format.",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358289757337--My-character-skinned-in-3dsmax-looks-a-bit-different-after-exporting-as-an-open-collada-format",
+          "section_id": 47114871506457,
+          "updated_at": "2025-06-04T06:29:56Z",
+          "body_sha256": "99ce7fc4332b2543d7b4057fccb4a8365d6f9cf9d42fc641b9f28b2313f37622"
+        },
+        {
+          "id": 47358247052569,
+          "title": "Where can I download installer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358247052569-Where-can-I-download-installer",
+          "section_id": 47114860497305,
+          "updated_at": "2026-09-02T05:18:26Z",
+          "body_sha256": "acac0e01e40048930afb3b0c0dd4bb3388b42f9350f42a881cff63ed5b6d5b0c"
+        },
+        {
+          "id": 47358210334745,
+          "title": "Can I import my own avatar?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358210334745-Can-I-import-my-own-avatar",
+          "section_id": 47114831376409,
+          "updated_at": "2026-06-13T16:39:54Z",
+          "body_sha256": "905d83a05306618aba08936503a0b854dd73e72228d1fb0e1e6f894dcbc3aa6f"
+        },
+        {
+          "id": 47358183558169,
+          "title": "What's NEW",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358183558169-What-s-NEW",
+          "section_id": 47114857997081,
+          "updated_at": "2026-05-31T02:28:20Z",
+          "body_sha256": "ecc1c0df855cd93eecd53dd7c65db8700765b7d7e8d8ce1ed22aa64876673bf8"
+        },
+        {
+          "id": 47358152858777,
+          "title": "Under what circumstances can the Academic license be purchased?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358152858777-Under-what-circumstances-can-the-Academic-license-be-purchased",
+          "section_id": 47114871175577,
+          "updated_at": "2025-11-04T07:23:27Z",
+          "body_sha256": "7725664019c31f34cb42d0109d7392d3fd86507e2ecdfd668d0bd31b1b40ad8e"
+        },
+        {
+          "id": 47358180545689,
+          "title": "Can I receive my invoice?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358180545689-Can-I-receive-my-invoice",
+          "section_id": 47114841395737,
+          "updated_at": "2025-05-26T12:37:26Z",
+          "body_sha256": "c2aa0390fa6797bdfcf3915f359f132edcbcc84e40fdb5fa5f88e0c5a492c891"
+        },
+        {
+          "id": 47358272195609,
+          "title": "Compatible File Format",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358272195609-Compatible-File-Format",
+          "section_id": 47114871506457,
+          "updated_at": "2025-05-26T12:38:13Z",
+          "body_sha256": "d157a9cb3d948e4d23a36fbe156c25c86b21953de1a0ee71478a1dc317c4af98"
+        },
+        {
+          "id": 47358260904345,
+          "title": "Is Marvelous Designer available on Mac OS?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358260904345-Is-Marvelous-Designer-available-on-Mac-OS",
+          "section_id": 47114860497305,
+          "updated_at": "2026-07-06T14:28:25Z",
+          "body_sha256": "51435843d671f5d5a4b82698e6b91d49c5237d6f6273670a890391f141af0dc3"
+        },
+        {
+          "id": 47358257345305,
+          "title": "Does Marvelous Designer support the quad mesh?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358257345305-Does-Marvelous-Designer-support-the-quad-mesh",
+          "section_id": 47114831376409,
+          "updated_at": "2025-06-04T06:30:21Z",
+          "body_sha256": "0a439f113967e112ace9057a4fdeb29edd6fea20d6b6ee59b145cab389327cb5"
+        },
+        {
+          "id": 47358207358233,
+          "title": "What is Marvelous Designer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358207358233-What-is-Marvelous-Designer",
+          "section_id": 47114857997081,
+          "updated_at": "2026-09-20T11:47:12Z",
+          "body_sha256": "bda0934494a3631226a3d5bda0be3762d42e23b7e3f8022d3690395caf2c793b"
+        },
+        {
+          "id": 47358206856217,
+          "title": "[Archive] Student License Policy (Prior to July 2026)",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358206856217--Archive-Student-License-Policy-Prior-to-July-2026",
+          "section_id": 47114871175577,
+          "updated_at": "2026-07-13T06:27:25Z",
+          "body_sha256": "dec1d9127346bf884e8ee6601cf57e5d8d3b6ac892f96eb3a197c889cad1fcef"
+        },
+        {
+          "id": 47358197591961,
+          "title": "Remove Device from Marvelous Designer website",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358197591961-Remove-Device-from-Marvelous-Designer-website",
+          "section_id": 47114858447513,
+          "updated_at": "2026-06-16T07:59:21Z",
+          "body_sha256": "90b70a98eebfdde1c5d2323a30a89a7fc697e7cc31337611edaf617452219d8d"
+        },
+        {
+          "id": 47358260731929,
+          "title": "Can I make Bags, Interior Props, or Shoes, etc? ",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358260731929-Can-I-make-Bags-Interior-Props-or-Shoes-etc",
+          "section_id": 47114831376409,
+          "updated_at": "2026-08-24T15:22:16Z",
+          "body_sha256": "9a4504b2d113e31d6cad3b503c7f337a56cb3be5394d96fd34929d877f31dac0"
+        },
+        {
+          "id": 47358247243289,
+          "title": "How can I get a trial version of Marvelous Designer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358247243289-How-can-I-get-a-trial-version-of-Marvelous-Designer",
+          "section_id": 47114871175577,
+          "updated_at": "2025-05-26T12:34:31Z",
+          "body_sha256": "08139532ad61def796629d5af78259734d502641503eee994379ee84050b1f34"
+        },
+        {
+          "id": 47358200296729,
+          "title": "I got H0040 “Communication error between local and remote Sentinel HASP License Managers” error.",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358200296729-I-got-H0040-Communication-error-between-local-and-remote-Sentinel-HASP-License-Managers-error",
+          "section_id": 47114858447513,
+          "updated_at": "2026-05-24T23:11:57Z",
+          "body_sha256": "f5f8babdef190becc0665b52ea843141bc31ffe58b3befa43b49c49f9124b501"
+        },
+        {
+          "id": 47358152417305,
+          "title": "How do I change my payment method for my recurring plans/subscriptions?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358152417305-How-do-I-change-my-payment-method-for-my-recurring-plans-subscriptions",
+          "section_id": 47114841395737,
+          "updated_at": "2026-02-26T10:07:24Z",
+          "body_sha256": "f03a84cfd5e7f85318c535a4ccc5e95833ef94d2826deaf9505d74e5102aeda8"
+        },
+        {
+          "id": 47358309052313,
+          "title": " Can I use Marvelous Designer for physical garment production?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358309052313--Can-I-use-Marvelous-Designer-for-physical-garment-production",
+          "section_id": 47114831376409,
+          "updated_at": "2026-09-12T02:40:50Z",
+          "body_sha256": "46b65931795173cf54789fe3e2070310160ef338a6ad2d5f81750bb63d0bc239"
+        },
+        {
+          "id": 47358204022809,
+          "title": "Where can Marvelous Designer be useful?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358204022809-Where-can-Marvelous-Designer-be-useful",
+          "section_id": 47114857997081,
+          "updated_at": "2026-09-14T23:37:24Z",
+          "body_sha256": "97b74b8b49431d4427235b607a476a0b6843f3f35d0697040de17724f1666750"
+        },
+        {
+          "id": 47358193345817,
+          "title": "I got H0007 “Sentinel HASP key not found” message. What should I do?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358193345817-I-got-H0007-Sentinel-HASP-key-not-found-message-What-should-I-do",
+          "section_id": 47114858447513,
+          "updated_at": "2025-06-04T06:30:48Z",
+          "body_sha256": "fe5d1b19d4db43b19323edd01a9dedded37e66043fb758b0b9476dba38244ae2"
+        },
+        {
+          "id": 47358190456089,
+          "title": "Can I cancel my subscription?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358190456089-Can-I-cancel-my-subscription",
+          "section_id": 47114841395737,
+          "updated_at": "2026-09-09T08:28:08Z",
+          "body_sha256": "5a4605bb4813bdbf109324b27c06fec05dc650a8c29d4d5c4fa559f6df5d554d"
+        },
+        {
+          "id": 47358306734361,
+          "title": "There is another similar software called CLO, what is the difference?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358306734361-There-is-another-similar-software-called-CLO-what-is-the-difference",
+          "section_id": 47114857997081,
+          "updated_at": "2026-09-29T13:35:19Z",
+          "body_sha256": "3c77e61be2b5cc0e138aafa8b908f3be2059e372f153b61bf4f137d0574c46db"
+        },
+        {
+          "id": 47358297616153,
+          "title": "What is the difference between Personal and Enterprise License?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358297616153-What-is-the-difference-between-Personal-and-Enterprise-License",
+          "section_id": 47114871175577,
+          "updated_at": "2026-07-03T09:58:31Z",
+          "body_sha256": "b1637699dda709ddbcd33a1bbc29f5886cf5ecdf2bd150c4f2400b641b94ef4e"
+        },
+        {
+          "id": 47358169978009,
+          "title": " I got H0033 “Unable to access Sentinel HASP Run-time Environment” error.",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358169978009--I-got-H0033-Unable-to-access-Sentinel-HASP-Run-time-Environment-error",
+          "section_id": 47114858447513,
+          "updated_at": "2026-09-20T01:44:56Z",
+          "body_sha256": "1778e542f582cd8c8e99e9a8e19ff18bd0524c14b1a8d281e3b4b9b3519d9819"
+        },
+        {
+          "id": 47358165536409,
+          "title": "Why do I have to pay tax?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358165536409-Why-do-I-have-to-pay-tax",
+          "section_id": 47114841395737,
+          "updated_at": "2026-07-21T05:53:04Z",
+          "body_sha256": "9b68f49e734bf734e1ab62b65127c081c6fccb7225d0e90e4cbc0966d8298c89"
+        },
+        {
+          "id": 47358269350041,
+          "title": "What kind of licenses does Marvelous Designer offer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358269350041-What-kind-of-licenses-does-Marvelous-Designer-offer",
+          "section_id": 47114871175577,
+          "updated_at": "2026-09-15T08:49:02Z",
+          "body_sha256": "32f8e1de14004cf5bd12188d9d39cc8d8fcd78eeaae475896e717c3d8dd3f8ff"
+        },
+        {
+          "id": 47358170118297,
+          "title": "When I try to login, I get the following massage  \"Due to a network issue, you are unable to login at this time\"",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358170118297-When-I-try-to-login-I-get-the-following-massage-Due-to-a-network-issue-you-are-unable-to-login-at-this-time",
+          "section_id": 47114858447513,
+          "updated_at": "2026-08-03T05:56:38Z",
+          "body_sha256": "301aa9eb1e6a48c5fad29de4be29abc127d57e013be56ca71cd51eb819b72098"
+        },
+        {
+          "id": 47358175530777,
+          "title": "Can I get a student discount?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358175530777-Can-I-get-a-student-discount",
+          "section_id": 47114841395737,
+          "updated_at": "2026-07-14T05:56:45Z",
+          "body_sha256": "340bf5ba15fef1eabed87bc209570e75565236c5b385c6179c93a6542f7371bb"
+        },
+        {
+          "id": 47358295084057,
+          "title": "Where can I find tutorial for Marvelous Designer?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358295084057-Where-can-I-find-tutorial-for-Marvelous-Designer",
+          "section_id": 47114857997081,
+          "updated_at": "2026-07-11T09:25:39Z",
+          "body_sha256": "95a6d54098b42c670c8bfb12418e90bf041dfc7a9f3b580fba24a935a7398ef0"
+        },
+        {
+          "id": 47358204439193,
+          "title": "Coupon Guideline",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358204439193-Coupon-Guideline",
+          "section_id": 47114841395737,
+          "updated_at": "2026-08-04T05:20:44Z",
+          "body_sha256": "045e77fd732d61cf77b9354ded61e331aeb569609da0c8858432f5c2d538a8c8"
+        },
+        {
+          "id": 47358216776217,
+          "title": "I installed Marvelous Designer and try to login but get this message \"No licensed product found\"",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358216776217-I-installed-Marvelous-Designer-and-try-to-login-but-get-this-message-No-licensed-product-found",
+          "section_id": 47114858447513,
+          "updated_at": "2026-06-16T13:42:27Z",
+          "body_sha256": "32aeade5a6f20a9c9a380c2c670c672fffcd923f03e507e0fe52293be774fde5"
+        },
+        {
+          "id": 47358336514969,
+          "title": "I'm a freelancer/sole proprietor, Should I purchase an Enterprise license?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358336514969-I-m-a-freelancer-sole-proprietor-Should-I-purchase-an-Enterprise-license",
+          "section_id": 47114871175577,
+          "updated_at": "2025-06-04T06:31:21Z",
+          "body_sha256": "b2c481ff29b409557d7a47bf3ba3f0d52d4cd794ca4cc73b7cef5a64904f5455"
+        },
+        {
+          "id": 47358318355737,
+          "title": "What are the recommended/minimum System requirements?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358318355737-What-are-the-recommended-minimum-System-requirements",
+          "section_id": 47114857997081,
+          "updated_at": "2025-06-04T06:31:24Z",
+          "body_sha256": "dbf802ff06588dcfad52f93c5ec411a8b856ed6ac63670549d321ff4454b2d51"
+        },
+        {
+          "id": 47358257905049,
+          "title": "Academic License Purchase Guideline",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358257905049-Academic-License-Purchase-Guideline",
+          "section_id": 47114841395737,
+          "updated_at": "2025-05-28T06:36:04Z",
+          "body_sha256": "11e89dc720acf24555daa07d1e5d1acee030877b68f1e0747eb595edf0434186"
+        },
+        {
+          "id": 47358237301785,
+          "title": "[Important Notice] Payment restrictions on Russia and Belarus",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358237301785--Important-Notice-Payment-restrictions-on-Russia-and-Belarus",
+          "section_id": 47114841395737,
+          "updated_at": "2025-06-04T06:31:35Z",
+          "body_sha256": "4a918922e175d36db58248747dd40d52fb3065340557b8367d5d27a837ded054"
+        },
+        {
+          "id": 47358269661081,
+          "title": "Purchasing 3D items at Store",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358269661081-Purchasing-3D-items-at-Store",
+          "section_id": 47114841395737,
+          "updated_at": "2026-06-14T08:45:31Z",
+          "body_sha256": "f2ce946e66cb6aa21b3cd77a249015799b68e181088ee64623f5d0bfeba89f81"
+        },
+        {
+          "id": 47358320313753,
+          "title": "What are Company ID and License ID?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358320313753-What-are-Company-ID-and-License-ID",
+          "section_id": 47114841395737,
+          "updated_at": "2026-03-06T06:49:26Z",
+          "body_sha256": "8764ed489081e67524265c9fee97cfdaa68737b09247f6032674b3f7b087e1f6"
+        },
+        {
+          "id": 47358348875929,
+          "title": "I'm an Enterprise user and cannot purchase a license.",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358348875929-I-m-an-Enterprise-user-and-cannot-purchase-a-license",
+          "section_id": 47114841395737,
+          "updated_at": "2026-03-06T09:35:59Z",
+          "body_sha256": "2ac5593fff84b337a61d5b9d9cdf352ee4b638ef0a43e5ed46dfbffe67232562"
+        },
+        {
+          "id": 47358398429593,
+          "title": "What are the payment methods you're offering?",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358398429593-What-are-the-payment-methods-you-re-offering",
+          "section_id": 47114841395737,
+          "updated_at": "2026-07-06T11:34:20Z",
+          "body_sha256": "c71f1cfcdede73b2e2248a931a2bf551c53bd4e82710b48a6611526bbcdecc73"
+        },
+        {
+          "id": 47358380019737,
+          "title": "Personal Account & License Management Guide",
+          "url": "https://support.marvelousdesigner.com/hc/en-us/articles/47358380019737-Personal-Account-License-Management-Guide",
+          "section_id": 47114841395737,
+          "updated_at": "2026-09-23T15:12:13Z",
+          "body_sha256": "1f8049d7dad06bab948eeff934c765502dc5a1e5b6ce8b8ff3486915fb87181b"
+        }
+      ]
+    },
+    "everywear": {
+      "pages": [
+        {
+          "url": "https://support-connect.clo-set.com/api/v2/help_center/en-us/categories/44704952650521/articles.json?per_page=100",
+          "count": 8
+        }
+      ],
+      "articles": [
+        {
+          "id": 51922118774425,
+          "title": "Export",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/51922118774425-Export",
+          "section_id": 44750762795417,
+          "updated_at": "2025-12-16T02:25:07Z",
+          "body_sha256": "9ec707488bef5c4daf171a2f02e4c6d4d62bb2e89a212f0026f5193f3a21b20d"
+        },
+        {
+          "id": 45304312078873,
+          "title": "What is EveryWear?",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/45304312078873-What-is-EveryWear",
+          "section_id": 44750762292249,
+          "updated_at": "2026-02-03T08:29:13Z",
+          "body_sha256": "0fdc85a21bc73269518306613bfc89d53939d8f39aa32a482dedc9f82b838c3e"
+        },
+        {
+          "id": 45304285349273,
+          "title": "Preparing and Starting EveryWear",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/45304285349273-Preparing-and-Starting-EveryWear",
+          "section_id": 44750777970969,
+          "updated_at": "2026-04-02T07:24:10Z",
+          "body_sha256": "92c34128ac52928c7ae1049d40f25e10f2b9cc20320d08f20782ed20cd363f61"
+        },
+        {
+          "id": 45304279620121,
+          "title": "Cautionary Notes for Export",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/45304279620121-Cautionary-Notes-for-Export",
+          "section_id": 44750762795417,
+          "updated_at": "2025-12-16T02:25:13Z",
+          "body_sha256": "97a4b683175cdfbf2c6f1eab7848a8bd972e1858a3b6ef333ef481fd927cd30f"
+        },
+        {
+          "id": 45304284877977,
+          "title": "Community Channel For EveryWear",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/45304284877977-Community-Channel-For-EveryWear",
+          "section_id": 44750745931801,
+          "updated_at": "2025-12-30T09:46:50Z",
+          "body_sha256": "c642de9cf2c83bfe0e5f72ab35d22760fd91603cee1fe9b7f6f9585245bd7e96"
+        },
+        {
+          "id": 45304301912857,
+          "title": "Garment Tab",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/45304301912857-Garment-Tab",
+          "section_id": 44750777970969,
+          "updated_at": "2026-04-17T07:53:34Z",
+          "body_sha256": "b810e05a570e39eabb8886b7edd02135074d3a3a8bdca46c0032170ac3b6eb2b"
+        },
+        {
+          "id": 45304302920217,
+          "title": "Material Tab",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/45304302920217-Material-Tab",
+          "section_id": 44750777970969,
+          "updated_at": "2025-12-16T02:24:56Z",
+          "body_sha256": "a2eb16964749c2a073d70d404a455748e23decb05d4275557311dcd335e531f5"
+        },
+        {
+          "id": 45304316886809,
+          "title": "Tutorials",
+          "url": "https://support-connect.clo-set.com/hc/en-us/articles/45304316886809-Tutorials",
+          "section_id": 44750777970969,
+          "updated_at": "2026-02-06T09:28:10Z",
+          "body_sha256": "5b638ce2a1ef6aa4d141386fc5293c5ed42ce3c233cd7269ffb8d6c8723fcf27"
+        }
+      ]
+    }
+  }
+}

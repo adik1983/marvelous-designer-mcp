@@ -1,0 +1,27 @@
+{
+  "name": "marvelous-designer-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server and serialized broker for Marvelous Designer 2026.1",
+  "engines": { "node": ">=22" },
+  "packageManager": "pnpm@11.19.0",
+  "bin": { "marvelous-mcp": "bin/marvelous-mcp" },
+  "scripts": {
+    "build": "bin/node-runtime node_modules/typescript/bin/tsc",
+    "build:native": "bash native/build.sh",
+    "start": "bin/marvelous-mcp",
+    "broker": "bin/node-runtime dist/broker.js",
+    "test": "bin/node-runtime --test tests/*.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.3.1",
+    "ajv": "8.17.1",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.3.1",
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "fit.capture",
+    "description": "Export the draped garment and the avatar as OBJ meshes (mm) for fit analysis: <path_prefix>-garment.obj (thin, fully unwelded, one group per pattern named after it, unified UV layout whose uniform scale is calibrated per pattern by the returned area_mm2) and <path_prefix>-avatar.obj. File export only; the scene is unchanged. Usually called by md_fit_map and md_pattern_block; use directly to inspect the meshes elsewhere.",
+    "mutating": false,
+    "input_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "fit.capture"},
+        "path_prefix": {"type": "string", "minLength": 1, "maxLength": 4000, "description": "Absolute path prefix under artifacts/; '-garment.obj' and '-avatar.obj' are appended."},
+        "include_garment": {"type": "boolean", "default": true, "description": "Export the garment (default true)."},
+        "include_avatar": {"type": "boolean", "default": true, "description": "Export the avatar (default true; skipped when the scene has none and the garment is exported)."},
+        "overwrite": {"type": "boolean", "default": false}
+      },
+      "required": ["kind", "path_prefix"]
+    },
+    "api_symbols": [
+      "export_api.ExportOBJ", "export_api.GetAvatarCount", "export_api.GetAvatarNameList",
+      "pattern_api.GetPatternPieceName", "pattern_api.GetPatternPieceArea", "ApiTypes.ImportExportOption"
+    ],
+    "verification": "file_verified"
+  }
+]

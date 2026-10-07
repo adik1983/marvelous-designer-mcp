@@ -1,0 +1,313 @@
+{
+  "operation_id": "a-review-diagram-final",
+  "arguments_hash": "bfaa56dfd1cfeb51bd277826e183e30ff4aa45af4591cc878b5ceb098d105928",
+  "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+  "expected_observation": "obs-dbff69685e3ed6456455b20a2918e2b9",
+  "timeout_ms": 45000,
+  "status": "succeeded",
+  "created_at": 1791337697004,
+  "updated_at": 1791337697172,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "bfaa56dfd1cfeb51bd277826e183e30ff4aa45af4591cc878b5ceb098d105928",
+      "completed_at": 1791337697.1598358,
+      "operation_id": "a-review-diagram-final",
+      "result": {
+        "findings": [
+          {
+            "id": "F1",
+            "message": "Matched traversals keep both piece interiors on the same side (seam is turned over); reverse one side's direction",
+            "severity": "error",
+            "type": "twisted_seam"
+          },
+          {
+            "id": "F2",
+            "message": "Sewn lengths differ by 27.1 mm (8.3 %)",
+            "severity": "warning",
+            "type": "length_mismatch"
+          },
+          {
+            "id": "F3",
+            "message": "200.0 mm of this edge carry two seams",
+            "severity": "warning",
+            "type": "multiply_sewn_edge"
+          },
+          {
+            "id": "F4",
+            "message": "Piece is not sewn to anything",
+            "severity": "warning",
+            "type": "orphan_pattern"
+          },
+          {
+            "id": "F5",
+            "message": "250.0 mm of the outline is not sewn",
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F6",
+            "message": "250.0 mm of the outline is not sewn",
+            "severity": "info",
+            "type": "open_edge"
+          },
+          {
+            "id": "F7",
+            "message": "400.0 mm of the outline is not sewn",
+            "severity": "info",
+            "type": "open_edge"
+          }
+        ],
+        "frame": {
+          "margin_px": 60,
+          "mm_max": [
+            1250,
+            560
+          ],
+          "mm_min": [
+            0,
+            0
+          ],
+          "note": "pattern 2D frame (mm, Y up, as md_pattern_create); image y grows downward",
+          "px_per_mm": 1.184,
+          "top_px": 50
+        },
+        "images": [
+          {
+            "bytes": 112515,
+            "height": 992,
+            "mime_type": "image/png",
+            "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/scene-diagram-v4.png",
+            "sha256": "48b578923e20db8cf1542cc09d16a72b030c3df9176d3a7cc0ff1c897c15e8ef",
+            "width": 1600
+          }
+        ],
+        "pattern_scope": null,
+        "patterns": [
+          {
+            "index": 0,
+            "inner_lines": [],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  237.6,
+                  700
+                ],
+                "length_mm": 300
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  402.2,
+                  417
+                ],
+                "length_mm": 500
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  238.1,
+                  63
+                ],
+                "length_mm": 327.07
+              },
+              {
+                "index": 3,
+                "label_px": [
+                  73,
+                  417
+                ],
+                "length_mm": 500
+              }
+            ],
+            "name": "A_Front"
+          },
+          {
+            "index": 1,
+            "inner_lines": [
+              {
+                "child": 0,
+                "label_px": [
+                  711.2,
+                  406
+                ],
+                "length_mm": 200,
+                "line": 0
+              }
+            ],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  711.2,
+                  700
+                ],
+                "length_mm": 300
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  875.8,
+                  417
+                ],
+                "length_mm": 500
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  711.2,
+                  134
+                ],
+                "length_mm": 300
+              },
+              {
+                "index": 3,
+                "label_px": [
+                  546.6,
+                  417
+                ],
+                "length_mm": 500
+              }
+            ],
+            "name": "A_Back"
+          },
+          {
+            "index": 2,
+            "inner_lines": [],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  1451.2,
+                  726
+                ],
+                "length_mm": 150
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  1470.8,
+                  620.1
+                ],
+                "length_mm": 138.92
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  1439.5,
+                  620.8
+                ],
+                "length_mm": 144.22
+              }
+            ],
+            "name": "A_Orphan"
+          },
+          {
+            "index": 3,
+            "inner_lines": [],
+            "lines": [
+              {
+                "index": 0,
+                "label_px": [
+                  1125.6,
+                  700
+                ],
+                "length_mm": 200
+              },
+              {
+                "index": 1,
+                "label_px": [
+                  1231,
+                  594.6
+                ],
+                "length_mm": 200
+              },
+              {
+                "index": 2,
+                "label_px": [
+                  1125.6,
+                  489.2
+                ],
+                "length_mm": 200
+              },
+              {
+                "index": 3,
+                "label_px": [
+                  1020.2,
+                  594.6
+                ],
+                "length_mm": 200
+              }
+            ],
+            "name": "A_Pocket"
+          }
+        ],
+        "rendering": "own vector display list: SVG text, PNG from a built-in anti-aliased rasterizer (PNG labels in upper case)",
+        "seam_findings": {
+          "findings_by_severity": {
+            "error": 1,
+            "info": 3,
+            "warning": 3
+          },
+          "findings_by_type": {
+            "length_mismatch": 1,
+            "multiply_sewn_edge": 1,
+            "open_edge": 3,
+            "orphan_pattern": 1,
+            "twisted_seam": 1
+          },
+          "status": "errors_found"
+        },
+        "side_effects": [],
+        "svg": {
+          "bytes": 19967,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/scene-diagram-v4.svg",
+          "sha256": "24a7eb7722cc247e19e5ab625e8b26f8537a921509360a96d1f7e28ef73e454f"
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "png_file_verified",
+        "checks": [
+          "pattern_json_export_parsed",
+          "native_line_info_read",
+          "png_ihdr_matches_size",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "visual legibility (inspect the image)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+        "observation_id": "obs-dbff69685e3ed6456455b20a2918e2b9",
+        "project_name": "review-scene",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/review-scene.zprj",
+        "pattern_count": 4,
+        "sewing_count": 6,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-2cdbb7bafeb5f25eb933ec17",
+        "observation_id": "obs-dbff69685e3ed6456455b20a2918e2b9",
+        "project_name": "review-scene",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/a-review/review-scene.zprj",
+        "pattern_count": 4,
+        "sewing_count": 6,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791337697043,
+  "command_kinds": [
+    "pattern.diagram"
+  ],
+  "step_count": 1
+}

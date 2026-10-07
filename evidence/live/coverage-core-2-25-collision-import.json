@@ -1,0 +1,88 @@
+{
+  "operation_id": "coverage-core-2-25-collision-import",
+  "arguments_hash": "4275a8c8ef79a5a96b84e78884754d16b1da6ff9cd3d9a9c7210e104b5bd37ef",
+  "document_id": "doc-07bc63162723e99c951d935a",
+  "expected_observation": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-5e8c39ef2930a72ad84f3e89",
+  "requested_observation": "obs-41ed30a29b140a132d2192388255ac2b",
+  "status": "succeeded",
+  "created_at": 1791309356984,
+  "updated_at": 1791309357749,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "4275a8c8ef79a5a96b84e78884754d16b1da6ff9cd3d9a9c7210e104b5bd37ef",
+      "completed_at": 1791309357.6489239,
+      "operation_id": "coverage-core-2-25-collision-import",
+      "result": {
+        "append": true,
+        "auto_translate": false,
+        "avatar_count_after": 2,
+        "avatar_count_before": 1,
+        "avatar_names_after": [
+          "",
+          "collision-box"
+        ],
+        "avatar_names_before": [
+          ""
+        ],
+        "native_call": "ImportOBJ",
+        "native_import_object_type": 0,
+        "object_type": "collision",
+        "recovery": {
+          "bytes": 3679824,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+          "sha256": "7767549aab399803e2c0b0703712778655b136c53d06d718ef1a4c4813a9762f"
+        },
+        "scale": 1,
+        "source_path": "/Users/adrian/Desktop/Marvelous API/acceptance/fixtures/collision-box.obj",
+        "source_sha256": "dec7ef2d88dd874bc16ba153d56636652a10380d343f131c636055644692ca70"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "recovery_archive_saved",
+          "native_returned_true",
+          "avatar_count_increment",
+          "existing_avatar_names_preserved"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "imported geometry placement and scale",
+          "ImportObjectType value semantics (0 avatar/collision, 1 trim assumed)",
+          "collision mesh behaves as a collider (no separate collision getter)"
+        ]
+      },
+      "before": {
+        "document_id": "doc-5e8c39ef2930a72ad84f3e89",
+        "observation_id": "obs-41ed30a29b140a132d2192388255ac2b",
+        "project_name": "NULL",
+        "project_path": "NULL",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-07bc63162723e99c951d935a",
+        "observation_id": "obs-eb79fc0fffd7a6a990f9e8c368f9a4ca",
+        "project_name": "recovery-before-collision",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-collision.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 3,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309357049,
+  "command_kinds": [
+    "import.mesh"
+  ],
+  "step_count": 1
+}

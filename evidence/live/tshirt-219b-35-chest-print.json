@@ -1,0 +1,241 @@
+{
+  "operation_id": "tshirt-219b-35-chest-print",
+  "arguments_hash": "39a0e06e940cb1404623265d5b35358bbcf7f6685a20eeaee8e511cec36a44c1",
+  "document_id": "doc-42726b5b0f46677c34f18d94",
+  "expected_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-42726b5b0f46677c34f18d94",
+  "requested_observation": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+  "status": "succeeded",
+  "created_at": 1791303845879,
+  "updated_at": 1791303847454,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "39a0e06e940cb1404623265d5b35358bbcf7f6685a20eeaee8e511cec36a44c1",
+      "completed_at": 1791303847.432298,
+      "operation_id": "tshirt-219b-35-chest-print",
+      "result": {
+        "checks": {
+          "placed_on_pattern": {
+            "actual": [
+              0
+            ],
+            "expected": 0,
+            "status": "matched"
+          }
+        },
+        "frame": "pattern_bbox",
+        "frame_conversion": {
+          "bbox_abs": {
+            "maxX": 250,
+            "maxY": 660,
+            "minX": -250,
+            "minY": 0
+          },
+          "bbox_center_offset_mm": 14.181043663471769,
+          "centroid_abs": [
+            0,
+            315.81895633652823
+          ],
+          "centroid_basis": "area centroid of the sampled outline (approximates MD's mesh centroid)",
+          "curved_outline": true,
+          "native_frame": "pseudo-bounding-box: mm, X right, Y down, origin = mesh centroid - half bbox extents (CLO docs)",
+          "origin_top_y_abs": 645.8189563365282,
+          "origin_x_abs": -250,
+          "outline_basis": "GetPatternLineInfo start/mid points"
+        },
+        "graphic_style_count": 1,
+        "graphic_style_index": 0,
+        "landing": {
+          "distance_to_outline_mm": 204.18104366347177,
+          "inside_outline": true,
+          "on_pattern": true,
+          "point_abs": [
+            0,
+            455.81895633652823
+          ],
+          "tolerance_mm": 30.38104366347177
+        },
+        "native_arguments": {
+          "angle_deg": 0,
+          "face": 0,
+          "graphic_style_index": 0,
+          "height_mm": 120,
+          "pattern_index": 0,
+          "width_mm": 120,
+          "x_mm": 250,
+          "y_mm": 190,
+          "z_offset_native": 0
+        },
+        "native_calls": [
+          "AddGraphicStyleFromImageFile",
+          "AddGraphicStyleToPatternV2"
+        ],
+        "native_placement_result": {
+          "message": "Graphic applied successfully. The graphic is fully contained with in the pattern.",
+          "status": "success"
+        },
+        "observations": {
+          "center_2d": {
+            "actual": [
+              0,
+              140
+            ],
+            "expected_native": [
+              250,
+              190
+            ],
+            "note": "GetGraphicStylePlacementPoints reports 2D 'pattern-local' coordinates; identity with the pseudo-bounding-box frame is unverified",
+            "status": "differs"
+          },
+          "dimensions_mm": {
+            "actual": [
+              120,
+              120
+            ],
+            "expected": [
+              120,
+              120
+            ],
+            "status": "matched"
+          },
+          "name": {
+            "actual": "Chest_Print",
+            "expected": "Chest_Print",
+            "status": "matched"
+          }
+        },
+        "placement": {
+          "center_2d": [
+            0,
+            140
+          ],
+          "corners_2d": [
+            [
+              -60,
+              80
+            ],
+            [
+              60,
+              80
+            ],
+            [
+              60,
+              200
+            ],
+            [
+              -60,
+              200
+            ]
+          ],
+          "dimensions_mm": [
+            120,
+            120
+          ],
+          "instance_locked": false,
+          "pattern_index": 0,
+          "unavailable": {}
+        },
+        "source_path": "/Users/adrian/Desktop/Marvelous API/artifacts/private-fixtures/uv-checker.png",
+        "source_sha256": "7ce896aefb6f1de3029dd025569b812577ec582a19736677b238f9d7f21aa2fc"
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "native_readback",
+        "checks": [
+          "native_add_returned_true",
+          "graphic_style_count_increment",
+          "native_placement_status_success",
+          "graphic_pattern_membership_readback"
+        ],
+        "level": "observed",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "rendered print appearance",
+          "AddGraphicStyleToPatternV2 pattern index space (CLO: pattern_api variant counts buttons/bindings)",
+          "z_offset native unit",
+          "observation center_2d: differs"
+        ]
+      },
+      "before": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-42726b5b0f46677c34f18d94",
+        "observation_id": "obs-dbd88697b6c0400062a2f82ff466f0f9",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/tshirt-219b/recovery-before-avatar.zprj",
+        "pattern_count": 4,
+        "sewing_count": 10,
+        "fabric_count": 2,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "TShirt_Front",
+            "native_uuid": "84ebfcc0-59af-4ee0-b609-15e125139cce",
+            "fabric_index": 1
+          },
+          {
+            "index": 1,
+            "name": "TShirt_Back",
+            "native_uuid": "a31f5940-dd46-4dee-9dcd-472bb402f9a1",
+            "fabric_index": 1
+          },
+          {
+            "index": 2,
+            "name": "Sleeve_L",
+            "native_uuid": "73b1978c-0c3f-4114-ad80-9b0020704e63",
+            "fabric_index": 1
+          },
+          {
+            "index": 3,
+            "name": "Sleeve_R",
+            "native_uuid": "4eee0e12-6102-4b18-9745-23cc5f347c9d",
+            "fabric_index": 1
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791303845946,
+  "command_kinds": [
+    "graphic.add"
+  ],
+  "step_count": 1
+}

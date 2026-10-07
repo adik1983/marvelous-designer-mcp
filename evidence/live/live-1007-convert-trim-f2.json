@@ -1,0 +1,290 @@
+{
+ "operation_id": "live-1007-convert-trim-f2",
+ "document_id": "doc-adcf59abb5fdeddfc413aaf4",
+ "expected_observation": "obs-0e2aebe192f306aeccd33064ee29790c",
+ "timeout_ms": 45000,
+ "arguments_hash": "f1d142f5b0926542c22265d7914cfe39534e54af90bedf24a7927a94aa8391ec",
+ "requested_document_id": "doc-c1041ae9e853ad66443f46d3",
+ "requested_observation": "obs-5d09ef8b59dd983f69edf97261eddae0",
+ "status": "succeeded",
+ "created_at": 1791324762483,
+ "updated_at": 1791324762988,
+ "cancel_requested": false,
+ "results": [
+  {
+   "after": {
+    "current_colorway_fabric_count": 1,
+    "document_id": "doc-adcf59abb5fdeddfc413aaf4",
+    "fabric_count": 1,
+    "fabric_index_scope": "global_object_browser",
+    "fabrics": [
+     {
+      "index": 0,
+      "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+      "name": "FABRIC 1"
+     }
+    ],
+    "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+    "mutation_epoch": 4,
+    "native_scene": {
+     "arrangement": {
+      "available": true,
+      "data": [
+       {
+        "index": 0,
+        "native": {
+         "ArrangementName": "Arrangement Point",
+         "ArrangementOffsetX": "50",
+         "ArrangementOffsetY": "50",
+         "ArrangementOffsetZ": "50",
+         "ArrangementOrientation": "180",
+         "ArrangementType": "Curved"
+        }
+       }
+      ]
+     },
+     "avatars": {
+      "available": true,
+      "data": [
+       {
+        "index": 0,
+        "name": "",
+        "properties": {
+         "DivideMesh": "0",
+         "KineticFriction": "0.050000",
+         "SkinOffsetMM": "3.000000",
+         "SoftBodySimulation": "0",
+         "StaticFriction": "0.800000"
+        },
+        "soft_body_stiffness": 8000,
+        "subdivision_level": 1,
+        "visible": true
+       }
+      ]
+     },
+     "cloth_positions": {
+      "available": false,
+      "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+     },
+     "fabric_textures": {
+      "available": true,
+      "content_complete": true,
+      "data": [
+       {
+        "colorway_scope": "current",
+        "index": 0,
+        "maps": {
+         "base_color": {
+          "assigned": false,
+          "content_available": true
+         },
+         "displacement": {
+          "assigned": false,
+          "content_available": true
+         },
+         "metalness": {
+          "assigned": false,
+          "content_available": true
+         },
+         "normal": {
+          "assigned": false,
+          "content_available": true
+         },
+         "opacity": {
+          "assigned": false,
+          "content_available": true
+         },
+         "roughness": {
+          "assigned": false,
+          "content_available": true
+         }
+        }
+       }
+      ]
+     }
+    },
+    "observation_id": "obs-0e2aebe192f306aeccd33064ee29790c",
+    "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded; mutation_epoch changes with every native mutation run through this bridge, so 3D/UV/material/trim edits also invalidate older observation_ids",
+    "pattern_count": 1,
+    "patterns": [
+     {
+      "bounds_native": {
+       "Height": "300.000000",
+       "Width": "300.000000"
+      },
+      "fabric_index": 0,
+      "geometry_sha256": "ba2c51f9526cb20ecb144610b8c4c363b1ad0483070424eb9ad0b6969cdb193e",
+      "geometry_signature": "5d96157f99e656fe0ba2400e36fb6bb05156d79ae9e1617b666b08a97b4a34c7",
+      "index": 0,
+      "name": "ButtonProbe",
+      "native_uuid": "f9a783fa-e6f2-416b-b01b-e6d429e1021d",
+      "particle_distance_mm": 20,
+      "sewing_groups": []
+     }
+    ],
+    "project_name": "recovery-before-convert",
+    "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/recovery-before-convert.zprj",
+    "sewing_count": 0
+   },
+   "arguments_hash": "f1d142f5b0926542c22265d7914cfe39534e54af90bedf24a7927a94aa8391ec",
+   "before": {
+    "current_colorway_fabric_count": 1,
+    "document_id": "doc-c1041ae9e853ad66443f46d3",
+    "fabric_count": 1,
+    "fabric_index_scope": "global_object_browser",
+    "fabrics": [
+     {
+      "index": 0,
+      "information_sha256": "3c7d70ce51f8b2eaca79b0cd36d27832a877c0f3af9a7198aef85004d8ffce1f",
+      "name": "FABRIC 1"
+     }
+    ],
+    "identity_scope": "document: host process/name/path; patterns: native UUID and geometry; indices may change; native UUIDs are not stable (MD 2026.1.149 and 2026.1.219 rewrites surviving patterns' uuid into short ids after DeletePatternPiece) - use name plus geometry for continuity",
+    "mutation_epoch": 3,
+    "native_scene": {
+     "arrangement": {
+      "available": true,
+      "data": [
+       {
+        "index": 0,
+        "native": {
+         "ArrangementName": "Arrangement Point",
+         "ArrangementOffsetX": "50",
+         "ArrangementOffsetY": "50",
+         "ArrangementOffsetZ": "50",
+         "ArrangementOrientation": "180",
+         "ArrangementType": "Curved"
+        }
+       }
+      ]
+     },
+     "avatars": {
+      "available": true,
+      "data": [
+       {
+        "index": 0,
+        "name": "",
+        "properties": {
+         "DivideMesh": "0",
+         "KineticFriction": "0.050000",
+         "SkinOffsetMM": "3.000000",
+         "SoftBodySimulation": "0",
+         "StaticFriction": "0.800000"
+        },
+        "soft_body_stiffness": 8000,
+        "subdivision_level": 1,
+        "visible": true
+       }
+      ]
+     },
+     "cloth_positions": {
+      "available": false,
+      "reason": "GetClothPositions(List[float]) did not populate its output: pybind copies Python lists, returns None and ApiTypes exposes no opaque vector type in MD 2026.1.149 and 2026.1.219"
+     },
+     "fabric_textures": {
+      "available": true,
+      "content_complete": true,
+      "data": [
+       {
+        "colorway_scope": "current",
+        "index": 0,
+        "maps": {
+         "base_color": {
+          "assigned": false,
+          "content_available": true
+         },
+         "displacement": {
+          "assigned": false,
+          "content_available": true
+         },
+         "metalness": {
+          "assigned": false,
+          "content_available": true
+         },
+         "normal": {
+          "assigned": false,
+          "content_available": true
+         },
+         "opacity": {
+          "assigned": false,
+          "content_available": true
+         },
+         "roughness": {
+          "assigned": false,
+          "content_available": true
+         }
+        }
+       }
+      ]
+     }
+    },
+    "observation_id": "obs-5d09ef8b59dd983f69edf97261eddae0",
+    "observation_scope": "2D pattern geometry, selected properties, fabric/sewing information and available native_scene sections; unavailable sections and complete solver state are excluded; mutation_epoch changes with every native mutation run through this bridge, so 3D/UV/material/trim edits also invalidate older observation_ids",
+    "pattern_count": 1,
+    "patterns": [
+     {
+      "bounds_native": {
+       "Height": "300.000000",
+       "Width": "300.000000"
+      },
+      "fabric_index": 0,
+      "geometry_sha256": "ba2c51f9526cb20ecb144610b8c4c363b1ad0483070424eb9ad0b6969cdb193e",
+      "geometry_signature": "5d96157f99e656fe0ba2400e36fb6bb05156d79ae9e1617b666b08a97b4a34c7",
+      "index": 0,
+      "name": "ButtonProbe",
+      "native_uuid": "f9a783fa-e6f2-416b-b01b-e6d429e1021d",
+      "particle_distance_mm": 20,
+      "sewing_groups": []
+     }
+    ],
+    "project_name": "recovery-before-trim",
+    "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/recovery-before-trim.zprj",
+    "sewing_count": 0
+   },
+   "completed_at": 1791324762.974643,
+   "operation_id": "live-1007-convert-trim-f2",
+   "result": {
+    "convert_flag": false,
+    "counts_after": {
+     "fastened": 0,
+     "heads": 0,
+     "holes": 0
+    },
+    "counts_before": {
+     "fastened": 0,
+     "heads": 0,
+     "holes": 0
+    },
+    "heads_delta": 0,
+    "native_call": "ConvertTrimsToButtons",
+    "native_count": 0,
+    "recovery": {
+     "bytes": 3651230,
+     "path": "/Users/adrian/Desktop/Marvelous API/artifacts/live-2026-10-07/recovery-before-convert.zprj",
+     "sha256": "c1b1cf02426da2d13dfca933092b43a5dca5cc6197ed77bf88892dcc3b3ca297"
+    },
+    "trim_style_index": 0
+   },
+   "schema_version": "1",
+   "status": "succeeded",
+   "verification": {
+    "basis": "native_readback",
+    "checks": [
+     "native_count_returned",
+     "heads_delta_equals_native_count"
+    ],
+    "level": "verified",
+    "scope": "operation_postconditions; not studio garment quality",
+    "unverified": [
+     "return value is a count (inferred)",
+     "ConvertTrimsToButtons arguments: trim style index and flag meaning are inferred"
+    ]
+   }
+  }
+ ],
+ "dispatched_at": 1791324762531,
+ "command_kinds": [
+  "button.pairs"
+ ],
+ "step_count": 1
+}

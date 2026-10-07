@@ -1,0 +1,532 @@
+{
+  "operation_id": "jacket-219a-11-hem-band",
+  "arguments_hash": "e0926d7b9b0eec7e40da8f27d52e48cb81873d829a18df29add145132228a564",
+  "document_id": "doc-4f402c17c74d4903204b6d9b",
+  "expected_observation": "obs-5dc9b1370b43138ebbd6d5c259ef204d",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-4f402c17c74d4903204b6d9b",
+  "requested_observation": "obs-d4f284c1575c6e762372fce05f3e3766",
+  "status": "succeeded",
+  "created_at": 1791305948031,
+  "updated_at": 1791305948185,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "e0926d7b9b0eec7e40da8f27d52e48cb81873d829a18df29add145132228a564",
+      "completed_at": 1791305948.15398,
+      "operation_id": "jacket-219a-11-hem-band",
+      "result": {
+        "area_native": 53000.0234375,
+        "bounds_native": {
+          "Height": "50.000000",
+          "Width": "1060.000000"
+        },
+        "edge_lengths_mm": [
+          1060,
+          50,
+          265,
+          530,
+          265,
+          50
+        ],
+        "expected_area_mm2": 53000,
+        "fabric_index": 0,
+        "index": 8,
+        "information": {
+          "id": 858037,
+          "isSeamlessBlock": false,
+          "isTrimItem": false,
+          "itemNo": "None",
+          "name": "Jacket_Hem_Band",
+          "thumbnail": "pattern2d_8.png",
+          "uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66"
+        },
+        "input_information": {
+          "Pattern InputInformation": [
+            {
+              "Children Information": [
+                {
+                  "Children shape count": "2"
+                },
+                {
+                  "LineList": [
+                    {
+                      "Line count": "6"
+                    },
+                    {
+                      "Line index": "0",
+                      "Line length": 1060,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "1",
+                      "Line length": 50,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "2",
+                      "Line length": 265,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "3",
+                      "Line length": 530,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "4",
+                      "Line length": 265,
+                      "Line type": "Straight type"
+                    },
+                    {
+                      "Line index": "5",
+                      "Line length": 50,
+                      "Line type": "Straight type"
+                    }
+                  ],
+                  "PointList": [
+                    {
+                      "Point count": "6"
+                    },
+                    {
+                      "Point index": "0",
+                      "Point positionX": -300,
+                      "Point positionY": -200
+                    },
+                    {
+                      "Point index": "1",
+                      "Point positionX": 760,
+                      "Point positionY": -200
+                    },
+                    {
+                      "Point index": "2",
+                      "Point positionX": 760,
+                      "Point positionY": -150
+                    },
+                    {
+                      "Point index": "3",
+                      "Point positionX": 495,
+                      "Point positionY": -150
+                    },
+                    {
+                      "Point index": "4",
+                      "Point positionX": -35,
+                      "Point positionY": -150
+                    },
+                    {
+                      "Point index": "5",
+                      "Point positionX": -300,
+                      "Point positionY": -150
+                    }
+                  ],
+                  "Shape index": "0",
+                  "Shape name": "Jacket_Hem_Band",
+                  "Shape type": "Base Line"
+                }
+              ],
+              "LineList": [
+                {
+                  "Line count": "6"
+                },
+                {
+                  "Line index": "0",
+                  "Line length": 1060,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "1",
+                  "Line length": 50,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "2",
+                  "Line length": 265,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "3",
+                  "Line length": 530,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "4",
+                  "Line length": 265,
+                  "Line type": "Straight type"
+                },
+                {
+                  "Line index": "5",
+                  "Line length": 50,
+                  "Line type": "Straight type"
+                }
+              ],
+              "Pattern index": "0",
+              "Pattern name": "Jacket_Hem_Band",
+              "PointList": [
+                {
+                  "Point count": "6"
+                },
+                {
+                  "Point index": "0",
+                  "Point positionX": -300,
+                  "Point positionY": -200
+                },
+                {
+                  "Point index": "1",
+                  "Point positionX": 760,
+                  "Point positionY": -200
+                },
+                {
+                  "Point index": "2",
+                  "Point positionX": 760,
+                  "Point positionY": -150
+                },
+                {
+                  "Point index": "3",
+                  "Point positionX": 495,
+                  "Point positionY": -150
+                },
+                {
+                  "Point index": "4",
+                  "Point positionX": -35,
+                  "Point positionY": -150
+                },
+                {
+                  "Point index": "5",
+                  "Point positionX": -300,
+                  "Point positionY": -150
+                }
+              ]
+            }
+          ]
+        },
+        "line_information": {
+          "boundingBox": {
+            "height": 50,
+            "maxX": 760,
+            "maxY": -150,
+            "minX": -300,
+            "minY": -200,
+            "width": 1060
+          },
+          "lineCount": 6,
+          "lines": [
+            {
+              "end": {
+                "x": 760,
+                "y": -200
+              },
+              "length": 1060,
+              "lineIndex": 0,
+              "location": "bottom",
+              "mid": {
+                "x": 230,
+                "y": -200
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 0
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": -300,
+                "y": -200
+              }
+            },
+            {
+              "end": {
+                "x": 760,
+                "y": -150
+              },
+              "length": 50,
+              "lineIndex": 1,
+              "location": "right",
+              "mid": {
+                "x": 760,
+                "y": -175
+              },
+              "midNorm": {
+                "x": 1,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": 760,
+                "y": -200
+              }
+            },
+            {
+              "end": {
+                "x": 495,
+                "y": -150
+              },
+              "length": 265,
+              "lineIndex": 2,
+              "location": "top-right",
+              "mid": {
+                "x": 627.5,
+                "y": -150
+              },
+              "midNorm": {
+                "x": 0.875,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 760,
+                "y": -150
+              }
+            },
+            {
+              "end": {
+                "x": -35,
+                "y": -150
+              },
+              "length": 530,
+              "lineIndex": 3,
+              "location": "top",
+              "mid": {
+                "x": 230,
+                "y": -150
+              },
+              "midNorm": {
+                "x": 0.5,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": 495,
+                "y": -150
+              }
+            },
+            {
+              "end": {
+                "x": -300,
+                "y": -150
+              },
+              "length": 265,
+              "lineIndex": 4,
+              "location": "top-left",
+              "mid": {
+                "x": -167.5,
+                "y": -150
+              },
+              "midNorm": {
+                "x": 0.125,
+                "y": 1
+              },
+              "orientation": "horizontal",
+              "start": {
+                "x": -35,
+                "y": -150
+              }
+            },
+            {
+              "end": {
+                "x": -300,
+                "y": -200
+              },
+              "length": 50,
+              "lineIndex": 5,
+              "location": "left",
+              "mid": {
+                "x": -300,
+                "y": -175
+              },
+              "midNorm": {
+                "x": 0,
+                "y": 0.5
+              },
+              "orientation": "vertical",
+              "start": {
+                "x": -300,
+                "y": -150
+              }
+            }
+          ],
+          "patternIndex": 8,
+          "patternName": "Jacket_Hem_Band",
+          "status": "success"
+        },
+        "name": "Jacket_Hem_Band",
+        "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+        "outline_mm": [
+          {
+            "kind": "corner",
+            "x": -300,
+            "y": -200
+          },
+          {
+            "kind": "corner",
+            "x": 760,
+            "y": -200
+          },
+          {
+            "kind": "corner",
+            "x": 760,
+            "y": -150
+          },
+          {
+            "kind": "corner",
+            "x": 495,
+            "y": -150
+          },
+          {
+            "kind": "corner",
+            "x": -35,
+            "y": -150
+          },
+          {
+            "kind": "corner",
+            "x": -300,
+            "y": -150
+          }
+        ],
+        "particle_distance_mm": 20,
+        "sewing_groups": []
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "checks": [
+          "native_pattern_count_increment",
+          "native_name_readback",
+          "native_boundary_edge_lengths_mm",
+          "native_point_positions_mm"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality"
+      },
+      "before": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-d4f284c1575c6e762372fce05f3e3766",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 8,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 0
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 0
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 0
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 0
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-4f402c17c74d4903204b6d9b",
+        "observation_id": "obs-5dc9b1370b43138ebbd6d5c259ef204d",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/jacket-219a/recovery-before-avatar.zprj",
+        "pattern_count": 9,
+        "sewing_count": 0,
+        "fabric_count": 1,
+        "patterns": [
+          {
+            "index": 0,
+            "name": "Jacket_Front_L",
+            "native_uuid": "d2e8b2fb-d1ee-4428-8ca4-5464c783bfbf",
+            "fabric_index": 0
+          },
+          {
+            "index": 1,
+            "name": "Jacket_Front_R",
+            "native_uuid": "b045fa62-4176-457b-b86a-95eca5097df0",
+            "fabric_index": 0
+          },
+          {
+            "index": 2,
+            "name": "Jacket_Back",
+            "native_uuid": "1ee466b6-4b0d-4233-99df-c183f435fe65",
+            "fabric_index": 0
+          },
+          {
+            "index": 3,
+            "name": "Jacket_Sleeve_L",
+            "native_uuid": "5c07889a-466b-4385-b22c-d08d1daa3500",
+            "fabric_index": 0
+          },
+          {
+            "index": 4,
+            "name": "Jacket_Sleeve_R",
+            "native_uuid": "fe802786-a457-4cdb-a55d-ee22dbac0cc2",
+            "fabric_index": 0
+          },
+          {
+            "index": 5,
+            "name": "Jacket_Collar",
+            "native_uuid": "91b399ec-2474-41fa-9460-185ee12a1fcc",
+            "fabric_index": 0
+          },
+          {
+            "index": 6,
+            "name": "Jacket_Cuff_L",
+            "native_uuid": "88a85f68-a2a9-452a-a830-55614857c403",
+            "fabric_index": 0
+          },
+          {
+            "index": 7,
+            "name": "Jacket_Cuff_R",
+            "native_uuid": "3a339779-3833-481f-b3a0-7ea1a9d54ebc",
+            "fabric_index": 0
+          },
+          {
+            "index": 8,
+            "name": "Jacket_Hem_Band",
+            "native_uuid": "2cdc8a32-59a1-487f-8093-0c9a4f193a66",
+            "fabric_index": 0
+          }
+        ],
+        "summarized": "full state: md_state_get"
+      }
+    }
+  ],
+  "dispatched_at": 1791305948095,
+  "command_kinds": [
+    "pattern.create"
+  ],
+  "step_count": 1
+}

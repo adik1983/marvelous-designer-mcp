@@ -1,0 +1,84 @@
+{
+  "operation_id": "coverage-core-2-12-json-export",
+  "arguments_hash": "3ade5f8f5aa58e989206a2ea9162acc34138369a294111ff2c86a05d80c3a7b5",
+  "document_id": "doc-522bf8dbb103ef1d294467b1",
+  "expected_observation": "obs-c4903b185f6a902618ffa5875e5316d2",
+  "timeout_ms": 45000,
+  "requested_document_id": "doc-522bf8dbb103ef1d294467b1",
+  "requested_observation": "obs-c4903b185f6a902618ffa5875e5316d2",
+  "status": "succeeded",
+  "created_at": 1791309350982,
+  "updated_at": 1791309351140,
+  "cancel_requested": false,
+  "results": [
+    {
+      "arguments_hash": "3ade5f8f5aa58e989206a2ea9162acc34138369a294111ff2c86a05d80c3a7b5",
+      "completed_at": 1791309351.069598,
+      "operation_id": "coverage-core-2-12-json-export",
+      "result": {
+        "artifact": {
+          "bytes": 6616,
+          "path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/patterns.json",
+          "sha256": "646e578e83f5e65c3a162ccff8120d9767c73e73743a74552c2635368f919667"
+        },
+        "summary": {
+          "button_count": 0,
+          "buttonhole_count": 0,
+          "format_version": 1,
+          "internal_line_count": 2,
+          "notch_count": 0,
+          "pattern_count": 2,
+          "pattern_names": [
+            "Panel_A",
+            "Panel_B"
+          ],
+          "seam_allowance_count": 0,
+          "seam_group_count": 1,
+          "unit": "mm"
+        }
+      },
+      "schema_version": "1",
+      "status": "succeeded",
+      "verification": {
+        "basis": "file_verified",
+        "checks": [
+          "native_returned_true",
+          "json_parse",
+          "pattern_count_matches_scene",
+          "artifact_size_and_sha256"
+        ],
+        "level": "verified",
+        "scope": "operation_postconditions; not studio garment quality",
+        "unverified": [
+          "field-level fidelity of notches, seam allowances and fold data"
+        ]
+      },
+      "before": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-c4903b185f6a902618ffa5875e5316d2",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get"
+      },
+      "after": {
+        "document_id": "doc-522bf8dbb103ef1d294467b1",
+        "observation_id": "obs-c4903b185f6a902618ffa5875e5316d2",
+        "project_name": "recovery-before-avatar",
+        "project_path": "/Users/adrian/Desktop/Marvelous API/artifacts/coverage-core-2/recovery-before-avatar.zprj",
+        "pattern_count": 2,
+        "sewing_count": 1,
+        "fabric_count": 1,
+        "summarized": "full state: md_state_get",
+        "patterns_unchanged": true
+      }
+    }
+  ],
+  "dispatched_at": 1791309351051,
+  "command_kinds": [
+    "pattern.json.export"
+  ],
+  "step_count": 1
+}
