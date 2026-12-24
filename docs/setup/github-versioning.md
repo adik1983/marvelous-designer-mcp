@@ -1,24 +1,18 @@
-# GitHub-Sicherung
+# Projektdateien und lokale Daten
 
-Stand: 2026-10-07, Europe/Berlin. Das Projekt wird im privaten Repository
-[adik1983/marvelous-designer-mcp](https://github.com/adik1983/marvelous-designer-mcp)
-auf Branch `main` versioniert.
+Das öffentliche Repository [adik1983/marvelous-designer-mcp](https://github.com/adik1983/marvelous-designer-mcp)
+enthält den Quellcode, das Lockfile, Tests mit ihren Eingabedateien, Rezepte, Register, Verträge und Dokumentation.
+Die Dateien unter `evidence/live/` belegen frühere Ausführungen. Ihre Prüfsummen hängen von den exakten Dateiinhalten ab.
+Die darin aufgezeichneten Pfade sind historische Werte. Für die Einrichtung gelten die Pfade deines eigenen Checkouts.
 
-Versioniert wird nur, was der aktuelle Stand braucht: Quellen, Lockfile, Tests mit ihren Fixtures, Rezepte,
-Register/Verträge, `evidence/live/` (Quelle des Executionmanifests), Dokumentation und die kleinen Rezept-Eingaben
-(leeres Projekt, UV-Checker, Probe-Meshes). Beispiel- und Testmodelle werden nicht gespeichert; die Rezepte bauen
-sie bei Bedarf neu. `.gitattributes` verhindert Zeilenendekonvertierung der hashgebundenen Dateien.
+Das leere Projekt, das UV-Prüfbild und die Probe-Meshes liegen im Repository. Die Rezepte erzeugen die Modelle lokal.
+Für [Jacke und T-Shirt](../workflows/tshirt.md) brauchst du zusätzlich den Avatar und den Stoff aus deiner Installation.
 
-Lokal bleiben:
+## Lokale Dateien
 
-- `runtime/` (Brokerlaufzeit; der Broker archiviert und begrenzt sie selbst),
-- Abhängigkeiten, kompilierte Builds, Compiler-/Pythoncaches, `config/local.json`,
-- aus der MD-Installation kopierte Originale (`.avt`, `.zfab`, `.pos`, `artifacts/md-templates/`),
-- optionale Fit-Samples unter `artifacts/fit-samples-1007` (die zugehörigen Tests werden ohne sie übersprungen),
-- Beispiel-, Probe-, Zwischen- und Recovery-Läufe; sie werden nach der Auswertung gelöscht.
+- `runtime/` enthält Jobs, Protokolle und private Sicherungen der Clientkonfiguration.
+- `config/local.json` enthält die Einstellungen für deinen Rechner.
+- Abhängigkeiten, kompilierte Builds und Compiler- oder Python-Caches entstehen beim Einrichten.
+- Originale aus der MD-Installation, optionale Fit-Samples, Exporte und Wiederherstellungskopien bleiben lokal.
 
-Am 2026-10-07 wurde das Repository mit diesem Stand neu angelegt: Historie, Beispiel- und Testmodelle sowie der
-Bestand aus der Entwicklung auf MD 2026.1.149 sind nicht mehr enthalten.
-
-Ein neuer Checkout benötigt weiterhin Build, MD-Installation und lokale Clientkonfiguration gemäß
-[Installation](local-installation.md).
+[Zum Schnellstart](../../README.de.md#schnellstart) · [Client einrichten](local-installation.md)

@@ -1,11 +1,14 @@
 # Lokale Diagnose und Clientinstallation
 
-Stand: 2026-10-06, Europe/Berlin. `scripts/manage_installation.py` diagnostiziert den lokalen Workspace und verwaltet genau den Eintrag `marvelous_designer` in einer ausdrücklich angegebenen Clientkonfiguration. Python **3.11 oder neuer** ist erforderlich; JSON, TOML, Hashes, Dateisperren und atomare Schreibvorgänge verwenden ausschließlich die Standardbibliothek. Auf diesem Mac bezeichnet `python3` die Xcode-Laufzeit 3.9. Die vorhandene gebündelte Laufzeit erfüllt die Voraussetzung:
+Nach dem [Build](../../README.de.md#schnellstart) prüft `scripts/manage_installation.py` das Projekt und verwaltet auf Wunsch den Eintrag `marvelous_designer` in einer ausdrücklich angegebenen Clientkonfiguration. Der Manager benötigt **Python ab 3.11** und verwendet ausschließlich die Standardbibliothek. Falls `python3` auf eine ältere Xcode-Laufzeit zeigt, trage bei `MD_PYTHON` den absoluten Pfad zu einem passenden Interpreter ein.
 
 ```sh
-MD_PYTHON="/Users/adrian/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
+MD_PYTHON="$(command -v python3)"
+"$MD_PYTHON" --version
 "$MD_PYTHON" scripts/manage_installation.py doctor
 ```
+
+Der Server verwendet für seine externen Python-Werkzeuge die gebündelte Codex-Laufzeit im eigenen Benutzerverzeichnis, falls vorhanden. Sonst sucht er `python3` im `PATH` des Clients. Die Shellvariable `MD_PYTHON` in den folgenden Beispielen gilt nur für die dort gestarteten Befehle.
 
 ## Diagnose
 
@@ -48,7 +51,7 @@ Der MCP-Serverbuild muss vorhanden sein. Das Configure-CLI startet weder Claude 
 
 ## Codex: Workspace-Launcher
 
-Für Codex bleibt der bereits lokal erfolgreiche absolute Workspace-Launcher erhalten. Die TOML-Form mit `mcp_servers`, `command`, `startup_timeout_sec` und `tool_timeout_sec` entspricht der [offiziellen OpenAI-Konfigurationsreferenz](https://learn.chatgpt.com/docs/config-file/config-reference) und der [OpenAI-MCP-Dokumentation](https://learn.chatgpt.com/docs/extend/mcp?surface=cli).
+Codex startet den Launcher im Projektverzeichnis über einen absoluten Pfad. Die [Beispieldatei](../../config/codex.example.toml) mit `mcp_servers`, `command`, `startup_timeout_sec` und `tool_timeout_sec` entspricht der [offiziellen OpenAI-Konfigurationsreferenz](https://learn.chatgpt.com/docs/config-file/config-reference) und der [OpenAI-MCP-Dokumentation](https://learn.chatgpt.com/docs/extend/mcp?surface=cli).
 
 ```sh
 "$MD_PYTHON" scripts/manage_installation.py configure \
@@ -104,4 +107,4 @@ Die Installationssuite arbeitet vollständig in temporären Verzeichnissen. Sie 
 "$MD_PYTHON" -m unittest discover -s tests -p 'test_installation.py' -v
 ```
 
-Die Einführung des Managers hat keine bestehende globale Clientkonfiguration gelesen oder geschrieben. Die lokale Diagnosesuite und die Clientstartabnahme bleiben getrennte Nachweise; M-09 ist damit weitergeführt und weiterhin kein vollständig abgenommener Betriebs-/Recoveryprozess.
+Nach einem Neustart des Clients kannst du die Verbindung mit der [ersten Abfrage](../../README.de.md#schnellstart) prüfen.

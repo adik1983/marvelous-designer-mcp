@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="456" viewBox="0 0 1440 456" role="img" aria-labelledby="title description">
+  <title id="title">Chore jacket · v3</title>
+  <desc id="description">Ten pattern pieces from acceptance/jacket-recipe.json, drawn with the project's natural cubic splines. The two fronts show the six button pairs and patch pocket placements.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#35436a" stroke-width="1"/>
+    </pattern>
+    <pattern id="twill" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-1 1L1 -1M0 7L7 0M6 8L8 6" stroke="#a2c3ff" stroke-opacity=".23"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="456" rx="18" fill="#121d3b"/>
+  <rect width="1440" height="456" rx="18" fill="url(#grid)"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="21" letter-spacing="2">
+    <path d="M50 33h14v14H50z" fill="#d2ff78"/>
+    <text x="84" y="48" font-weight="bold" fill="#f3f6ff">CHORE JACKET  /  V3</text>
+    <text x="1390" y="48" text-anchor="end" fill="#b9ccf9">10 PIECES  ·  6 BUTTON PAIRS</text>
+  </g>
+  <path d="M50 72H1390" stroke="#64779d"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="Front_R">
+    <path d="M54.1 411.9L181.9 411.9L181.9 144.1L173.6 144.1L171.3 143.8L168.9 143.5L166.6 143.1L164.3 142.7L162.1 142L159.7 141.1L157.4 140.1L155.2 138.8L153 137.4L151 135.8L148.5 133.7L146.1 131.4L144 128.9L142.2 126.3L140.7 123.5L139.4 120.4L138.4 117.1L137.7 113.8L137.1 110.4L136.5 107L95.3 122L95 125L94.6 128.1L94.3 131.1L94 134.1L93.7 137.2L93.4 141.7L93.2 146.3L93 150.9L92.9 155.4L92.9 160L92.8 164.5L92.7 169L92.5 173.6L92 178.1L91.2 182.8L90.5 185.8L89.6 188.7L88.4 191.4L86.9 193.9L85 196.1L82.7 197.8L80 199.2L77 200.2L73.9 201L70.6 201.8Z" fill="#cefb87" stroke="#e2ffa3" stroke-width="2.4"/>
+    <path d="M118 209v65m-5 -58l5 -7 5 7m0 51l-5 7 -5 -7" stroke="#1b3652" stroke-width="1.6" fill="none"/>
+    <path d="M93.3 395.4L151 395.4L153 329.5L91.2 329.5Z" stroke="#1b3652" stroke-width="1.8" fill="none" stroke-dasharray="5 5"/>
+    <path d="M168.6 152.3h10" stroke="#1b3652" stroke-width="2.4" fill="none"/>
+    <path d="M168.6 198.5h10" stroke="#1b3652" stroke-width="2.4" fill="none"/>
+    <path d="M168.6 244.6h10" stroke="#1b3652" stroke-width="2.4" fill="none"/>
+    <path d="M168.6 290.8h10" stroke="#1b3652" stroke-width="2.4" fill="none"/>
+    <path d="M168.6 336.9h10" stroke="#1b3652" stroke-width="2.4" fill="none"/>
+    <path d="M168.6 383h10" stroke="#1b3652" stroke-width="2.4" fill="none"/>
+    <circle cx="54.1" cy="411.9" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="181.9" cy="411.9" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="181.9" cy="144.1" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="173.6" cy="144.1" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="136.5" cy="107" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="95.3" cy="122" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="70.6" cy="201.8" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    </g>
+    <g id="Front_L">
+    <path d="M211.1 411.9L338.9 411.9L322.4 201.8L319.1 201L316 200.2L313 199.2L310.3 197.8L308 196.1L306.1 193.9L304.6 191.4L303.4 188.7L302.5 185.8L301.8 182.8L301 178.1L300.5 173.6L300.3 169L300.2 164.5L300.1 160L300.1 155.4L300 150.9L299.8 146.3L299.6 141.7L299.3 137.2L299 134.1L298.7 131.1L298.4 128.1L298 125L297.7 122L256.5 107L255.9 110.4L255.3 113.8L254.6 117.1L253.6 120.4L252.3 123.5L250.8 126.3L249 128.9L246.9 131.4L244.5 133.7L242 135.8L240 137.4L237.8 138.8L235.6 140.1L233.3 141.1L230.9 142L228.7 142.7L226.4 143.1L224.1 143.5L221.7 143.8L219.4 144.1L211.1 144.1Z" fill="#cefb87" stroke="#e2ffa3" stroke-width="2.4"/>
+    <path d="M275 209v65m-5 -58l5 -7 5 7m0 51l-5 7 -5 -7" stroke="#1b3652" stroke-width="1.6" fill="none"/>
+    <path d="M242 395.4L299.7 395.4L301.8 329.5L240 329.5Z" stroke="#1b3652" stroke-width="1.8" fill="none" stroke-dasharray="5 5"/>
+    <circle cx="219.4" cy="152.3" r="3.8" fill="#1b3652" stroke="#1b3652" stroke-width="1.5"/>
+    <circle cx="219.4" cy="198.5" r="3.8" fill="#1b3652" stroke="#1b3652" stroke-width="1.5"/>
+    <circle cx="219.4" cy="244.6" r="3.8" fill="#1b3652" stroke="#1b3652" stroke-width="1.5"/>
+    <circle cx="219.4" cy="290.8" r="3.8" fill="#1b3652" stroke="#1b3652" stroke-width="1.5"/>
+    <circle cx="219.4" cy="336.9" r="3.8" fill="#1b3652" stroke="#1b3652" stroke-width="1.5"/>
+    <circle cx="219.4" cy="383" r="3.8" fill="#1b3652" stroke="#1b3652" stroke-width="1.5"/>
+    <circle cx="211.1" cy="411.9" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="338.9" cy="411.9" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="322.4" cy="201.8" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="297.7" cy="122" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="256.5" cy="107" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="219.4" cy="144.1" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    <circle cx="211.1" cy="144.1" r="3.2" fill="#121d3b" stroke="#e2ffa3" stroke-width="1.5"/>
+    </g>
+    <g id="Back">
+    <path d="M383.5 411.9L622.5 411.9L606 201.8L603.8 200.8L601.6 199.8L599.5 198.7L597.5 197.5L595.7 196.1L593.7 193.9L592.1 191.4L590.7 188.6L589.6 185.7L588.7 182.8L587.6 178.2L586.7 173.6L586.1 169.1L585.7 164.5L585.4 160L585.1 155.4L584.9 150.9L584.6 146.3L584.2 141.7L583.8 137.2L583.3 134.1L582.9 131.1L582.4 128.1L581.8 125L581.3 122L540.1 107L539.3 107.9L538.5 108.8L537.7 109.6L536.9 110.4L536 111.1L533.5 112.5L530.7 113.4L527.7 113.9L524.6 114.2L521.5 114.4L517.7 114.6L514 114.9L510.3 115.1L506.6 115.2L503 115.2L499.4 115.2L495.7 115.1L492 114.9L488.3 114.6L484.5 114.4L481.4 114.2L478.3 113.9L475.3 113.4L472.5 112.5L470 111.1L469.1 110.4L468.3 109.6L467.5 108.8L466.7 107.9L465.9 107L424.7 122L424.2 125L423.6 128.1L423.1 131.1L422.7 134.1L422.2 137.2L421.8 141.7L421.4 146.3L421.1 150.9L420.9 155.4L420.6 160L420.3 164.5L419.9 169.1L419.3 173.6L418.4 178.2L417.3 182.8L416.4 185.7L415.3 188.6L413.9 191.4L412.3 193.9L410.3 196.1L408.5 197.5L406.5 198.7L404.4 199.8L402.2 200.8L400 201.8Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M383.5 411.9L622.5 411.9L606 201.8L603.8 200.8L601.6 199.8L599.5 198.7L597.5 197.5L595.7 196.1L593.7 193.9L592.1 191.4L590.7 188.6L589.6 185.7L588.7 182.8L587.6 178.2L586.7 173.6L586.1 169.1L585.7 164.5L585.4 160L585.1 155.4L584.9 150.9L584.6 146.3L584.2 141.7L583.8 137.2L583.3 134.1L582.9 131.1L582.4 128.1L581.8 125L581.3 122L540.1 107L539.3 107.9L538.5 108.8L537.7 109.6L536.9 110.4L536 111.1L533.5 112.5L530.7 113.4L527.7 113.9L524.6 114.2L521.5 114.4L517.7 114.6L514 114.9L510.3 115.1L506.6 115.2L503 115.2L499.4 115.2L495.7 115.1L492 114.9L488.3 114.6L484.5 114.4L481.4 114.2L478.3 113.9L475.3 113.4L472.5 112.5L470 111.1L469.1 110.4L468.3 109.6L467.5 108.8L466.7 107.9L465.9 107L424.7 122L424.2 125L423.6 128.1L423.1 131.1L422.7 134.1L422.2 137.2L421.8 141.7L421.4 146.3L421.1 150.9L420.9 155.4L420.6 160L420.3 164.5L419.9 169.1L419.3 173.6L418.4 178.2L417.3 182.8L416.4 185.7L415.3 188.6L413.9 191.4L412.3 193.9L410.3 196.1L408.5 197.5L406.5 198.7L404.4 199.8L402.2 200.8L400 201.8Z" fill="url(#twill)"/>
+    <path d="M503 209v65m-5 -58l5 -7 5 7m0 51l-5 7 -5 -7" stroke="#b3d5ff" stroke-width="1.6" fill="none"/>
+    <circle cx="383.5" cy="411.9" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="622.5" cy="411.9" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="606" cy="201.8" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="581.3" cy="122" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="540.1" cy="107" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="465.9" cy="107" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="424.7" cy="122" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="400" cy="201.8" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <g id="Sleeve_R">
+    <path d="M708.5 311.6L811.5 311.6L842.4 146.8L840 144.2L837.6 141.6L835.2 139L832.7 136.5L830 134.2L826.3 131.1L822.3 128.4L818.1 125.8L813.9 123.6L809.4 121.5L804.6 119.5L799.8 117.8L794.8 116.4L789.8 115.2L784.7 114.2L779.8 113.5L774.9 113L769.9 112.6L765 112.3L760 112L755 112.3L750.1 112.6L745.1 113L740.2 113.5L735.3 114.2L730.2 115.2L725.2 116.4L720.2 117.8L715.4 119.5L710.6 121.5L706.1 123.6L701.9 125.8L697.7 128.4L693.7 131.1L690 134.2L687.3 136.5L684.8 139L682.4 141.6L680 144.2L677.6 146.8Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M708.5 311.6L811.5 311.6L842.4 146.8L840 144.2L837.6 141.6L835.2 139L832.7 136.5L830 134.2L826.3 131.1L822.3 128.4L818.1 125.8L813.9 123.6L809.4 121.5L804.6 119.5L799.8 117.8L794.8 116.4L789.8 115.2L784.7 114.2L779.8 113.5L774.9 113L769.9 112.6L765 112.3L760 112L755 112.3L750.1 112.6L745.1 113L740.2 113.5L735.3 114.2L730.2 115.2L725.2 116.4L720.2 117.8L715.4 119.5L710.6 121.5L706.1 123.6L701.9 125.8L697.7 128.4L693.7 131.1L690 134.2L687.3 136.5L684.8 139L682.4 141.6L680 144.2L677.6 146.8Z" fill="url(#twill)"/>
+    <path d="M760 171v65m-5 -58l5 -7 5 7m0 51l-5 7 -5 -7" stroke="#b3d5ff" stroke-width="1.6" fill="none"/>
+    <circle cx="708.5" cy="311.6" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="811.5" cy="311.6" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="842.4" cy="146.8" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="760" cy="112" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="677.6" cy="146.8" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <g id="Sleeve_L">
+    <path d="M913.5 311.6L1016.5 311.6L1047.4 146.8L1045 144.2L1042.6 141.6L1040.2 139L1037.7 136.5L1035 134.2L1031.3 131.1L1027.3 128.4L1023.1 125.8L1018.9 123.6L1014.4 121.5L1009.6 119.5L1004.8 117.8L999.8 116.4L994.8 115.2L989.7 114.2L984.8 113.5L979.9 113L974.9 112.6L970 112.3L965 112L960 112.3L955.1 112.6L950.1 113L945.2 113.5L940.3 114.2L935.2 115.2L930.2 116.4L925.2 117.8L920.4 119.5L915.6 121.5L911.1 123.6L906.9 125.8L902.7 128.4L898.7 131.1L895 134.2L892.3 136.5L889.8 139L887.4 141.6L885 144.2L882.6 146.8Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M913.5 311.6L1016.5 311.6L1047.4 146.8L1045 144.2L1042.6 141.6L1040.2 139L1037.7 136.5L1035 134.2L1031.3 131.1L1027.3 128.4L1023.1 125.8L1018.9 123.6L1014.4 121.5L1009.6 119.5L1004.8 117.8L999.8 116.4L994.8 115.2L989.7 114.2L984.8 113.5L979.9 113L974.9 112.6L970 112.3L965 112L960 112.3L955.1 112.6L950.1 113L945.2 113.5L940.3 114.2L935.2 115.2L930.2 116.4L925.2 117.8L920.4 119.5L915.6 121.5L911.1 123.6L906.9 125.8L902.7 128.4L898.7 131.1L895 134.2L892.3 136.5L889.8 139L887.4 141.6L885 144.2L882.6 146.8Z" fill="url(#twill)"/>
+    <path d="M965 171v65m-5 -58l5 -7 5 7m0 51l-5 7 -5 -7" stroke="#b3d5ff" stroke-width="1.6" fill="none"/>
+    <circle cx="913.5" cy="311.6" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1016.5" cy="311.6" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1047.4" cy="146.8" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="965" cy="112" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="882.6" cy="146.8" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <g id="Cuff_R">
+    <path d="M708.5 379.7L811.5 379.7L811.5 355L708.5 355Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M708.5 379.7L811.5 379.7L811.5 355L708.5 355Z" fill="url(#twill)"/>
+    <circle cx="708.5" cy="379.7" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="811.5" cy="379.7" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="811.5" cy="355" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="708.5" cy="355" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <g id="Cuff_L">
+    <path d="M913.5 379.7L1016.5 379.7L1016.5 355L913.5 355Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M913.5 379.7L1016.5 379.7L1016.5 355L913.5 355Z" fill="url(#twill)"/>
+    <circle cx="913.5" cy="379.7" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1016.5" cy="379.7" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1016.5" cy="355" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="913.5" cy="355" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <g id="Collar">
+    <path d="M1152.8 152.5L1210.6 152.5L1289.4 152.5L1347.2 152.5L1343.1 136L1156.9 136Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M1152.8 152.5L1210.6 152.5L1289.4 152.5L1347.2 152.5L1343.1 136L1156.9 136Z" fill="url(#twill)"/>
+    <circle cx="1152.8" cy="152.5" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1210.6" cy="152.5" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1289.4" cy="152.5" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1347.2" cy="152.5" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1343.1" cy="136" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1156.9" cy="136" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <g id="Pocket_R">
+    <path d="M1169.2 311.9L1226.8 311.9L1228.9 246L1167.1 246Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M1169.2 311.9L1226.8 311.9L1228.9 246L1167.1 246Z" fill="url(#twill)"/>
+    <circle cx="1169.2" cy="311.9" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1226.8" cy="311.9" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1228.9" cy="246" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1167.1" cy="246" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <g id="Pocket_L">
+    <path d="M1273.2 311.9L1330.8 311.9L1332.9 246L1271.1 246Z" fill="#304f94" stroke="#c6ddff" stroke-width="2.4"/>
+    <path d="M1273.2 311.9L1330.8 311.9L1332.9 246L1271.1 246Z" fill="url(#twill)"/>
+    <circle cx="1273.2" cy="311.9" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1330.8" cy="311.9" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1332.9" cy="246" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    <circle cx="1271.1" cy="246" r="3.2" fill="#121d3b" stroke="#c6ddff" stroke-width="1.5"/>
+    </g>
+    <text x="1250" y="188" text-anchor="middle" fill="#c6d6fb" font-family="Menlo, monospace" font-size="17" letter-spacing="2">COLLAR</text>
+    <text x="1250" y="350" text-anchor="middle" fill="#c6d6fb" font-family="Menlo, monospace" font-size="17" letter-spacing="2">POCKETS</text>
+    <path d="M1152 402h82.4m-82.4 -6v12m41.2 -12v12m41.2 -12v12" stroke="#cefb87" stroke-width="2" fill="none"/>
+    <text x="1310" y="408" text-anchor="middle" fill="#c6d6fb" font-family="Menlo, monospace" font-size="17" letter-spacing="2">200 mm</text>
+  </g>
+</svg>

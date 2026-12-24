@@ -1,8 +1,17 @@
 # Dauerhafte MD-Bridge
 
-Die Bridge läuft einmal pro MD-Sitzung. Seit 2026-10-07 (später) **startet der Broker sie selbst**, sobald ein
-MD-Befehl kommt und keine Bridge läuft: kein Klick, kein geöffnetes Menü, MD bleibt im Hintergrund. Danach arbeiten
-Codex und Claude über denselben Broker.
+## Einmalige Einrichtung
+
+1. Starte Marvelous Designer Personal. Füge im Plug-in-Manager [`bridge/launch.py`](../../bridge/launch.py) aus diesem Checkout hinzu und nenne den Eintrag exakt **Marvelous MCP Bridge**. Der Helper sucht nach diesem Namen.
+2. Für den automatischen Start lege im Projekt `config/local.json` mit dem folgenden Inhalt an. Falls die Datei schon existiert, ergänze die Einstellungen und erhalte die anderen Einträge.
+
+   ```json
+   { "helper_mode": "app", "persistent_autostart": true, "helper_dispatch": false }
+   ```
+
+3. Erteile dem Helper die [Freigabe für Bedienungshilfen](#einmalige-freigabe-macos). Der Broker startet die Bridge beim ersten MD-Befehl. Claude und Codex verwenden dieselbe Bridge.
+
+Du kannst die Bridge auch einmal pro Sitzung manuell über **Plugins → Plug-in → Marvelous MCP Bridge** starten. Ein erneuter Klick stoppt sie.
 
 ## Funktionsweise (seit 2026-10-07: Run-Loop-Timer)
 
@@ -87,12 +96,7 @@ damit ein späterer Plug-in-Klick ihn nicht nachträglich ausführt.
 
 **Kein sichtbares Menü-Automatisieren:** Der frühere Ersatzweg per Bedienungshilfen (Menü bzw. Python Editor pro
 Befehl, mit geöffneten Menüs) bleibt aus. Er hinterließ zusammen mit der alten Pump-Schleife eine gefangene
-Menüleiste (ESC wirkungslos). Der neue Start öffnet kein Menü. `config/local.json` (lokal, nicht versioniert; gilt für
-Claude und Codex gleich, Umgebungsvariablen überschreiben; Änderungen startet der Broker im Leerlauf selbst neu):
-
-```json
-{ "helper_mode": "app", "persistent_autostart": true, "helper_dispatch": false }
-```
+Menüleiste (ESC wirkungslos). Der neue Start öffnet kein Menü. Die Einstellungen in `config/local.json` gelten für beide Clients. Umgebungsvariablen haben Vorrang.
 
 `helper_dispatch` (`MD_HELPER_DISPATCH=1`) ist der alte Ersatzweg pro Befehl (Standard aus), `persistent_autostart`
 (`MD_PERSISTENT_AUTOSTART`, Standard an) der Start ohne Klick. `md_bridge_status` zeigt unter `broker` die wirksamen
@@ -102,7 +106,7 @@ Werte. Der Broker startet sich nach einem Adapter-Update im Leerlauf selbst neu.
 
 - Denselben Plug-in-Eintrag erneut ausführen (Umschalter), `md_bridge_stop` (beides: kein Autostart mehr in dieser
   MD-Sitzung, `md_bridge_start` startet wieder), **oder**
-- `touch "/Users/adrian/Desktop/Marvelous API/runtime/persistent-bridge.stop"`, **oder**
+- `touch runtime/persistent-bridge.stop` im Projektverzeichnis, **oder**
 - MD beenden (beim Interpreter-Ende entfernt ein `atexit`-Hook den Timer).
 
 ## Grenzen und Hinweise

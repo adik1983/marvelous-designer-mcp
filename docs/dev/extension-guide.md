@@ -19,8 +19,7 @@ open symbol is in `capabilities/coverage-worklist.json` (extension file → comm
   fields as `bridge/commands.json`: `kind`, `description`, `mutating`, `input_schema`, `api_symbols`,
   `verification`). `python3 scripts/build_manifest.py` merges all fragments into
   `bridge/commands.json`; then regenerate the registers:
-  `PY=/Users/adrian/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3`,
-  `$PY scripts/generate_registry.py && $PY scripts/generate_contracts.py`.
+  `python3 scripts/generate_registry.py && python3 scripts/generate_contracts.py`.
 - Every command becomes an MCP tool `md_<kind with . → _>` automatically (src/server.ts). Tool
   descriptions are read by LLM clients: concise, state units (mm, degrees), frames and side effects.
 
@@ -84,5 +83,5 @@ tool description ("semantics unverified: …") and record it in the handler resu
 - `tests/schema.mjs` bounds the advertised tool list: 200 KB for the core tools plus 4 KB per extension
   command on average (its tool and its kind in the generic apply/batch/job tools). Keep descriptions
   short and avoid schema defaults/ranges that only add advertised text.
-- Full suites: `$PY -m unittest discover -s tests -p 'test_*.py'` and
+- Full suites: `python3 -m unittest discover -s tests -p 'test_*.py'` and
   `bin/node-runtime node_modules/typescript/bin/tsc && bin/node-runtime --test tests/*.mjs`.

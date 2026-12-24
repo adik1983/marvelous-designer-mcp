@@ -55,12 +55,18 @@ verwenden. MD zur Recovery nicht zwangsbeenden.
 | `artifacts/private-fixtures/`, `acceptance/fixtures/` | Rezept-Eingaben: leeres Projekt, UV-Checker, Probe-Meshes; Avatar/Stoff/Pose als lokale Kopien aus der MD-Installation |
 | `runtime/` | Lokale Brokerlaufzeit (nicht versioniert, selbst begrenzt) |
 
-Umfang der Versionierung und lokale Ausnahmen: [GitHub-Sicherung](setup/github-versioning.md).
+Umfang der Versionierung und lokale Ausnahmen: [Projektdateien und lokale Daten](setup/github-versioning.md).
+
+## Betrieb und Updates
+
+- Die Befehle `build/md-helper info` und `build/md-helper inspect` prüfen die laufende MD-Instanz. Für den App-Modus gelten die [Berechtigungen des Helpers](setup/persistent-bridge.md).
+- Projekte, Exporte und Bilder liegen unter `artifacts/`, Jobs unter `runtime/`. Der Broker archiviert abgeschlossene Journale nach sieben Tagen, behält die neuesten 200 aktiv und entfernt Host-Duplikate. Abgeschlossene Rezeptläufe verfallen nach 14 Tagen.
+- Vor Updates offene Jobs klären, Projekte speichern und Recoverykopien behalten. Nach einem MD-Buildwechsel Version, API und betroffene Abläufe erneut in der App prüfen.
+- [Register und Verträge](../capabilities/README.md) enthalten Beispiele für Offline-Abfragen. Für exportierte Modelle siehe [Geometrieprüfung](../qa/README.md).
 
 ## Reproduktion
 
 ```sh
-cd "/Users/adrian/Desktop/Marvelous API"
 pnpm install --frozen-lockfile --ignore-scripts
 pnpm build
 sh native/build.sh
@@ -72,6 +78,6 @@ pnpm test
 python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Python ab 3.11 verwenden (gebündelt unter `~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/`).
+Im Projektverzeichnis mit Python ab 3.11 arbeiten.
 Ein Evidenceupdate wird nach stabilen Livequellen ausdrücklich mit `--write` übernommen und mit `--check` geprüft;
 danach Registry und Contracts sequenziell regenerieren.

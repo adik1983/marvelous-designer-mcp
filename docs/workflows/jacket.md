@@ -1,7 +1,8 @@
 # Jacke (Härtetest, 2026-10-06)
 
-Ungefütterte Hemdjacke auf dem FV2.1-Mannequin, komplett per MCP gebaut auf MD 2026.1.219 (macOS arm64),
-reproduzierbar mit
+[![Schnitt der Jacke mit zehn Teilen und sechs Knopfpaaren](jacket-pattern.svg)](../../acceptance/jacket-recipe.json)
+
+Das aktuelle [Rezept](../../acceptance/jacket-recipe.json) baut die ungefütterte Hemdjacke aus **Version 3** auf dem FV2.1-Mannequin. Die Tabelle weiter unten zeigt zunächst den ersten Versuch. Speichere dein Projekt und [bereite die lokalen Eingabedateien vor](tshirt.md), bevor du das Rezept startest.
 
 ```sh
 bin/node-runtime acceptance/recipe-run.mjs acceptance/jacket-recipe.json jacket-run
@@ -11,8 +12,7 @@ bin/node-runtime acceptance/recipe-run.mjs acceptance/jacket-recipe.json jacket-
 `acceptance/run-flow.mjs`.)
 
 Das Rezept erzeugt `scripts/make_jacket_recipe.py` auf Basis des T-Shirt-Schnitts (Armausschnitt, Armkugel und
-Rückenausschnitt unverändert, daher sind die nativen Kurvenlängen schon belegt). Voraussetzungen wie beim
-[T-Shirt](tshirt.md).
+Rückenausschnitt unverändert, daher sind die nativen Kurvenlängen schon belegt). Der Runner führt die MD-Befehle aus. Die separate Prüfung mit `md_quality_check` überspringt er.
 
 | Schritt | Ergebnis (live, Lauf `jacket-219a`, 91/91 Schritte) |
 | --- | --- |

@@ -1,13 +1,23 @@
 # T-Shirt (Praxistest, 2026-10-06)
 
-Vollständig per MCP gebautes T-Shirt auf dem FV2.1-Mannequin (MD 2026.1.149, macOS arm64), reproduzierbar mit
+## Vorbereitung für T-Shirt und Jacke
+
+Speichere dein aktuelles Projekt. Beide Rezepte öffnen ein leeres Projekt und legen Ergebnisse unter `artifacts/<lauf>/` ab. Verwende für jeden Lauf einen neuen Namen.
+
+Kopiere aus deiner eigenen Marvelous-Designer-Installation diese beiden Dateien nach [`artifacts/private-fixtures/`](../../artifacts/private-fixtures/). Die [Herkunftsliste](../../artifacts/private-fixtures/provenance.json) enthält die Quellpfade der geprüften Version.
+
+- `FV2.1_Mannequin.avt` ist der Avatar.
+- `V2_Woven_Poplin_1.zfab` ist der Stoff.
+
+Beide Originale bleiben lokal. Das leere Projekt und das UV-Prüfbild sind bereits enthalten. Öffne Marvelous Designer und richte die [Bridge](../setup/persistent-bridge.md) ein.
+
+## T-Shirt erstellen
 
 ```sh
 bin/node-runtime acceptance/run-flow.mjs acceptance/tshirt-recipe.json tshirt-run
 ```
 
-(MD muss laufen; die Bridge startet der Broker selbst, Ersatz **Plugins → Plug-in → Marvelous MCP Bridge**; `${WORKSPACE}` wird
-automatisch ersetzt, `${RUN}` durch das Präfix, sodass jeder Lauf eigene Dateien unter `artifacts/<Präfix>/` bekommt; Stoff/Avatar aus `artifacts/private-fixtures/`.)
+Der erste Lauf erfolgte mit MD 2026.1.149 auf macOS arm64. Der Abschnitt unter der Tabelle dokumentiert den erneuten Lauf mit 2026.1.219.
 
 | Schritt | Ergebnis (live) |
 | --- | --- |
@@ -23,7 +33,6 @@ automatisch ersetzt, `${RUN}` durch das Präfix, sodass jeder Lauf eigene Dateie
 **Nachprüfung MD 2026.1.219 (2026-10-06, Lauf `tshirt-219b`):** alle 44 Schritte erfolgreich, identisches Ergebnis
 (OBJ 71.882 Vertices / 127.345 Dreiecke, UV 0,004–0,996, `md_quality_check` bestanden), Simulation 6,8 s / 17,5 s.
 
-Grenzen: Knöpfe nur per Hand (API in diesem Build ohne Wirkung); Restbewegung ~5 mm nach 1.500 Schritten
-(feinere Konvergenz bei Bedarf mit weiteren `md_simulation_run`-Läufen).
+Nach 1.500 Schritten blieben rund 5 mm Restbewegung. Für feinere Konvergenz weitere `md_simulation_run`-Läufe ausführen.
 
-Weiterführend: [Härtetest Jacke](jacket.md) mit Kragen, Bündchen, Saumbund und per Teilnaht aufgesetzten Taschen.
+Weiterführend: [Härtetest Jacke](jacket.md) mit Kragen, Bündchen, sechs Knopfpaaren und aufgesetzten Taschen.

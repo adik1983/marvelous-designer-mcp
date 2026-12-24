@@ -1,20 +1,12 @@
 # Capability- und Vertragsregister
 
-`registry.json` bewahrt alle 656 beobachteten API-Namen, 132 Typ-/Aliaszeilen
-(65 Klassen, 549 Member), 587 Manualquellen und 140 Zusatzquellen. Diese Mengen
-sind verschiedene Register und ergeben keine Anzahl eindeutiger Bedienfunktionen.
-Der aktuelle implementierte Commandbestand und seine Bindings werden aus
-`bridge/commands.json` generiert; sie dürfen nicht mit Quelleninventar oder
-vollständiger autonomer Coverage gleichgesetzt werden.
+Das [Register](registry.json) ordnet den ausführbaren Befehlen die zugehörigen Funktionen der MD-API zu.
+Der Abschnitt `summary` zählt API-Namen, Klassen, Methoden und Quellen getrennt. Der [Befehlskatalog](../bridge/commands.json)
+liefert die Grundlage für die MCP-Werkzeuge. Ein Client kann den aktiven Katalog über `tools/list` abrufen.
 
-`contracts.json` zerlegt den beobachteten Runtimebestand quellengebunden in
-668 Funktionen, 781 Signaturen, 1.367 Parameteratome inklusive Receiver
-(1.345 ohne), 32 explizite Defaults und 781 Rückgabeatome. Rohe Typen/Defaults,
-Provenienz und unbekannte Semantik bleiben erhalten. Alle 727 Manual-/Zusatzartikel
-erscheinen einzeln mit noch offener atomarer Semantikextraktion.
-`runtime_signature_inventory_complete=true` bezeichnet die vorhandene
-Signaturstruktur; `atomic_semantic_inventory_complete=false` und
-`full_autonomous_coverage=false` bleiben gesetzt. [Vertragsbericht](../docs/reports/atomic-contracts.md).
+Die [Verträge](contracts.json) erfassen Signaturen, Parameter, explizite Standardwerte und Rückgaben mit ihren Quellen.
+Die Struktur ist erfasst. Die fachliche Bedeutung einzelner Parameter und die Laufzeitwirkung sind teilweise noch offen.
+Details stehen im [Vertragsbericht](../docs/reports/atomic-contracts.md).
 
 `execution-evidence.json` bindet konkrete erfolgreiche native Testfälle an
 Savedjob-Dateihash, Commandart, Schrittindex und originale Beobachtungsstufe.

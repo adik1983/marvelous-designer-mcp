@@ -16,12 +16,13 @@ __pycache__/
 *.p12
 *.pfx
 
-# Original assets copied from the installed MD distribution are local inputs.
-# Own garment outputs, previews, QA scripts/reports and provenance are versioned.
-artifacts/private-fixtures/*.avt
-artifacts/private-fixtures/*.zfab
-artifacts/private-fixtures/*.pos
-artifacts/md-templates/
+# Keep local MD assets, exports and recovery copies out of the public repository.
+/artifacts/*
+!/artifacts/private-fixtures/
+/artifacts/private-fixtures/*
+!/artifacts/private-fixtures/empty-project.zprj
+!/artifacts/private-fixtures/provenance.json
+!/artifacts/private-fixtures/uv-checker.png
 
 # Agent worktrees (local only)
 .claude/worktrees/
@@ -38,9 +39,3 @@ config/local.json
 /rrecovery-*/
 /revidence-*/
 /rexternal-*/
-/artifacts/atest-*/
-/artifacts/schema-images-*/
-
-# Optional local fit samples (OBJ of a draped garment and its avatar): test_fit_map and test_avatar_measure
-# skip their real-sample cases without them.
-/artifacts/fit-samples-1007/
