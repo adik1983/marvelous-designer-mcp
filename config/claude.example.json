@@ -1,7 +1,8 @@
 {
   "mcpServers": {
     "marvelous_designer": {
-      "command": "/Users/adrian/Desktop/Marvelous API/bin/marvelous-mcp"
+      "command": "/absolute/path/node",
+      "args": ["/absolute/workspace/dist/server.js"]
     }
   }
 }

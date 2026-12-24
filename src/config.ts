@@ -1,4 +1,5 @@
 import { fileURLToPath } from 'node:url';
+import { homedir } from 'node:os';
 import path from 'node:path';
 import { existsSync, readFileSync } from 'node:fs';
 
@@ -76,11 +77,11 @@ export function loadConfig(): Config {
   const local = loadLocalSettings(workspace);
   const runtimeDir = path.resolve(process.env.MD_RUNTIME_DIR ?? path.join(workspace, 'runtime'));
   if (!isWithin(runtimeDir, workspace)) throw new Error('MD_RUNTIME_DIR must remain inside this workspace');
-  const bundledPython = '/Users/adrian/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3';
+  const bundledPython = path.join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3');
   return {
     workspace, runtimeDir, socketPath: path.join(runtimeDir, 'broker.sock'),
     helperPath: path.join(workspace, 'build/md-helper'),
-    pythonPath: existsSync(bundledPython) ? bundledPython : '/usr/bin/python3',
+    pythonPath: existsSync(bundledPython) ? bundledPython : 'python3',
     host: loadHost(workspace), timeoutMs: 45000, allowedRoots: [workspace], unavailableCommands: loadUnavailableCommands(workspace), unavailableOptions: loadUnavailableOptions(workspace),
     helperMode: (process.env.MD_HELPER_MODE ?? local.helper_mode) === 'app' ? 'app' : 'direct',
     helperAppPath: path.join(workspace, 'build/MDHelper.app'),

@@ -1,7 +1,7 @@
 # Merge this explicit server entry into your Codex configuration when ready.
 # The project does not modify a global client configuration automatically.
 [mcp_servers.marvelous_designer]
-command = "/Users/adrian/Desktop/Marvelous API/bin/marvelous-mcp"
+command = "/absolute/workspace/bin/marvelous-mcp"
 startup_timeout_sec = 10
 tool_timeout_sec = 130
 

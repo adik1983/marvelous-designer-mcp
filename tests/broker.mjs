@@ -26,6 +26,32 @@ async function fixture(t, runnerFactory) {
 const response = envelope => ({ schema_version: '1', operation_id: envelope.operation_id, arguments_hash: envelope.arguments_hash, status: 'succeeded', result: { kind: envelope.command.kind }, after: { document_id: 'doc-test', observation_id: 'obs-test' }, verification: { level: 'verified', checks: ['mock-only'] } });
 const fake = config => async envelope => { await sleep(20); await atomicJSON(path.join(config.runtimeDir, 'outbox', `${envelope.operation_id}.json`), response(envelope)); };
 
+test('runtime discovery respects the active home directory and paths with spaces', async t => {
+  const home = await mkdtemp(path.join(os.tmpdir(), 'md user-'));
+  t.after(() => rm(home, { recursive: true, force: true }));
+  const deps = path.join(home, '.cache/codex-runtimes/codex-primary-runtime/dependencies');
+  const node = path.join(deps, 'node/bin/node');
+  const python = path.join(deps, 'python/bin/python3');
+  const options = { cwd: loadConfig().workspace, env: { HOME: home, PATH: home }, encoding: 'utf8' };
+  await mkdir(path.dirname(node), { recursive: true });
+  await writeFile(node, '#!/bin/sh\necho "bundled $1"\n', { mode: 0o700 });
+  const launched = spawnSync('./bin/node-runtime', ['example.js'], options);
+  assert.equal(launched.status, 0, launched.stderr);
+  assert.equal(launched.stdout.trim(), 'bundled example.js');
+
+  function pythonPath() {
+    const result = spawnSync(process.execPath, ['--input-type=module', '-e',
+      "import { loadConfig } from './dist/config.js'; console.log(loadConfig().pythonPath)",
+    ], options);
+    assert.equal(result.status, 0, result.stderr);
+    return result.stdout.trim();
+  }
+  assert.equal(pythonPath(), 'python3');
+  await mkdir(path.dirname(python), { recursive: true });
+  await symlink('/usr/bin/python3', python);
+  assert.equal(pythonPath(), python);
+});
+
 test('strict catalog rejects arbitrary commands and schema escape fields', async t => {
   const { broker } = await fixture(t, fake);
   await assert.rejects(broker.start({ commands: [{ kind: 'python.exec', code: 'print(1)' }] }), { code: 'UNSUPPORTED_COMMAND' });
