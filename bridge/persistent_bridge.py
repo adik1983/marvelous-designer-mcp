@@ -27,12 +27,12 @@ import atexit
 import builtins
 import contextlib
 import ctypes
-import importlib.util
 import io
 import json
 import os
 from pathlib import Path
 import re
+import runpy
 import threading
 import time
 import traceback
@@ -87,26 +87,31 @@ class PersistentBridge:
         self.served_at = None
         self.errors = 0
         self.stop_reason = None
-        self.dispatcher_module = None
+        self.loaded_main = None
+        self.dispatcher_sources = {}
         self.dispatcher_mtime = None
 
     # Dispatcher loading: reload only when the file changed; keep the last good module.
     def load_dispatcher_main(self):
         path = self.root / "bridge" / "dispatcher.py"
-        # Extension modules (bridge/ext/*.py) load with the dispatcher: any of their changes reloads it.
-        mtime = max([path.stat().st_mtime_ns] + [item.stat().st_mtime_ns for item in (self.root / "bridge" / "ext").glob("*.py")])
-        if self.dispatcher_module is None or mtime != self.dispatcher_mtime:
+        sources = {item: item.stat().st_mtime_ns for item in (path.parent / "ext").glob("*.py")
+                   if not item.name.startswith("_")}
+        sources[path] = path.stat().st_mtime_ns
+        if sources != self.dispatcher_sources:
             try:
-                spec = importlib.util.spec_from_file_location("marvelous_mcp_dispatcher", path)
-                module = importlib.util.module_from_spec(spec)
-                spec.loader.exec_module(module)
-                self.dispatcher_module, self.dispatcher_mtime = module, mtime
-                self.log("dispatcher loaded", mtime=mtime)
+                # A timestamp-based .pyc can match a same-size edit within one second.
+                # Read the fixed source path directly, including on the first load.
+                main = runpy.run_path(str(path), run_name="marvelous_mcp_dispatcher")["main"]
+                if not callable(main):
+                    raise TypeError("Dispatcher main must be callable")
+                self.loaded_main, self.dispatcher_sources = main, sources
+                self.dispatcher_mtime = max(sources.values())
+                self.log("dispatcher loaded", mtime=self.dispatcher_mtime)
             except Exception:
-                if self.dispatcher_module is None:
+                if self.loaded_main is None:
                     raise
                 self.log("dispatcher reload failed; keeping previous module", error=traceback.format_exc()[-1500:])
-        return self.dispatcher_module.main()
+        return self.loaded_main()
 
     def log(self, message, **details):
         try:

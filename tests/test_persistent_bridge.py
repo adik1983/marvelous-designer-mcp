@@ -10,6 +10,7 @@ import ctypes
 import importlib.util
 import json
 import os
+import shutil
 from pathlib import Path
 import sys
 import tempfile
@@ -311,14 +312,30 @@ class PersistentBridgeTest(unittest.TestCase):
         (root / "runtime").mkdir()
         source = root / "bridge/dispatcher.py"
         source.write_text("def main():\n    return {'status': 'v1'}\n")
+        os.utime(source, (1700000000, 1700000000.1))
         bridge = persistent.PersistentBridge(root)
         self.assertEqual(bridge.load_dispatcher_main(), {"status": "v1"})
-        time.sleep(0.01)
         source.write_text("def main(:\n")  # syntax error mid-edit
+        os.utime(source, (1700000000, 1700000000.2))
         self.assertEqual(bridge.load_dispatcher_main(), {"status": "v1"})
-        time.sleep(0.01)
         source.write_text("def main():\n    return {'status': 'v2'}\n")
+        os.utime(source, (1700000000, 1700000000.3))
         self.assertEqual(bridge.load_dispatcher_main(), {"status": "v2"})
+
+    def test_same_size_extension_edit_reloads_even_if_dispatcher_has_newer_timestamp(self):
+        root = Path(self.temp.name)
+        (root / "config").mkdir()
+        shutil.copyfile(ROOT / "config/host.json", root / "config/host.json")
+        (root / "bridge/ext").mkdir(parents=True)
+        source = root / "bridge/dispatcher.py"
+        source.write_text((ROOT / "bridge/dispatcher.py").read_text() + "\ndef main(): return Dispatcher.probe()\n")
+        os.utime(source, (1700000001, 1700000001))
+        ext = root / "bridge/ext/probe.py"
+        bridge = persistent.PersistentBridge(root)
+        for version in (1, 2):
+            ext.write_text(f"HANDLERS = {{}}\nclass Commands:\n    def probe(): return {version}\n")
+            os.utime(ext, (1700000000, 1700000000 + version / 10))
+            self.assertEqual(bridge.load_dispatcher_main(), version)
 
     def test_extension_change_reloads_the_dispatcher(self):
         root = Path(self.temp.name)

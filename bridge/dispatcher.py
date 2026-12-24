@@ -9,7 +9,6 @@ from __future__ import annotations
 from array import array
 import hashlib
 import importlib
-import importlib.util
 import inspect
 import json
 import math
@@ -922,23 +921,19 @@ def max_displacement(before, after):
 # `class Commands` (a mixin that uses the Dispatcher helpers) and `HANDLERS = {kind: method_name}`;
 # its manifest fragment bridge/ext/<name>.commands.json is merged into bridge/commands.json by
 # scripts/build_manifest.py. Module-level helpers of this file reach an extension as `core`.
-# Extensions load fresh with every dispatcher load: touch bridge/dispatcher.py after editing one so
-# the persistent bridge (which reloads on this file's mtime) picks it up.
+# The bridge tracks each extension. Read its source directly to avoid stale same-second .pyc hits.
 def _load_extensions():
     mixins, handlers = [], {}
     core = SimpleNamespace(**{key: value for key, value in globals().items() if not key.startswith("__")})
     for path in sorted((ROOT / "bridge" / "ext").glob("*.py")):
         if path.name.startswith("_"):
             continue
-        spec = importlib.util.spec_from_file_location("marvelous_mcp_ext_" + path.stem, path)
-        module = importlib.util.module_from_spec(spec)
-        module.core = core
-        spec.loader.exec_module(module)
-        duplicate = set(module.HANDLERS) & set(handlers)
+        extension = runpy.run_path(str(path), init_globals={"core": core}, run_name="marvelous_mcp_ext_" + path.stem)
+        duplicate = set(extension["HANDLERS"]) & set(handlers)
         if duplicate:
             raise RuntimeError("Extension %s redefines commands %s" % (path.name, sorted(duplicate)))
-        mixins.append(module.Commands)
-        handlers.update(module.HANDLERS)
+        mixins.append(extension["Commands"])
+        handlers.update(extension["HANDLERS"])
     return tuple(mixins), handlers
 
 
